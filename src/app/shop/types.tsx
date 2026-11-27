@@ -97,6 +97,8 @@ export interface ShopItem {
   featuredLabel?: string
   minimumPriceLabel?: string
   highlights?: string[]
+  /** Short marketing statement shown under "Why this offer stands out" */
+  standout?: string
   detailSections?: ShopItemDetailSection[]
   mapTitle?: string
   mapDescription?: string

@@ -5,6 +5,8 @@ import { buildHospitalCatalog } from "../data/hospital-catalog"
 // Original image URL -> local copy. Packshots have their background removed (uniform white);
 // infographics, brochures and lifestyle shots are kept as-is. All are served from /public/products.
 import productImageMap from "../data/product-image-map.json"
+// Marketing statement + cleaned-up product details, keyed by product slug
+import productCopy from "../data/product-copy.json"
 import type { ShopDefinition, ShopItem, ShopSlug } from "../types"
 
 export const shopDefinitions: Record<ShopSlug, ShopDefinition> = {
@@ -41,11 +43,14 @@ export const shopDefinitions: Record<ShopSlug, ShopDefinition> = {
 }
 
 const imageMap = productImageMap as Record<string, string>
+const copyMap = productCopy as Record<string, { standout?: string; details?: ShopItem["detailSections"] }>
 const localImage = (url: string) => imageMap[url] ?? url
 
 function withLocalImages(items: ShopItem[]): ShopItem[] {
   return items.map((item) => ({
     ...item,
+    standout: copyMap[item.slug]?.standout ?? item.standout,
+    detailSections: copyMap[item.slug]?.details?.length ? copyMap[item.slug].details : item.detailSections,
     image: localImage(item.image),
     imageGallery: item.imageGallery?.map((entry) => ({ ...entry, url: localImage(entry.url) })),
   }))

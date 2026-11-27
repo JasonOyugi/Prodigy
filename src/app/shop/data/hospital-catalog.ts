@@ -66,9 +66,6 @@ export function buildHospitalCatalog(inventory: ShopItem[], priceList: PriceList
         : match.image
     const image = `/products/hospital/${imageKey}.jpg`
     const pack = product.name.match(/\b(\d+(?:ML|L))$/)?.[1]
-    const photoNote = /^(DERMASEPT|BENZASAFE)/.test(product.name)
-      ? `Product photograph pending. No matching ${match.prefix} image was verified in the supplied album or existing catalog.`
-      : "Product photograph is representative. The product name and listed pack size define the quoted item; packaging may vary."
     return {
       ...original,
       id: original && slug === original.slug ? original.id : `hospital-${productSlug}`,
@@ -90,8 +87,6 @@ export function buildHospitalCatalog(inventory: ShopItem[], priceList: PriceList
       detailSections: [
         { title: "Composition", items: [product.composition] },
         { title: "Usage", items: [product.usage] },
-        { title: "Price reference", items: [priceList.title, priceList.notice, "Contact for availability."] },
-        { title: "Product photograph", items: [photoNote] },
       ],
     }
   })

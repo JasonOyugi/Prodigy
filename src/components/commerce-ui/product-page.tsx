@@ -296,7 +296,7 @@ export function ProductPage({
   const defaultVariant = item.variants?.[0];
   const [selectedVariant] = React.useState<string>(defaultVariant?.id ?? "");
   const [selectedPointId, setSelectedPointId] = React.useState<string>(item.mapPoints?.[0]?.id ?? "");
-  const [highlightsOpen, setHighlightsOpen] = React.useState(false);
+  const [highlightsOpen, setHighlightsOpen] = React.useState(true);
   const [detailsOpen, setDetailsOpen] = React.useState(false);
 
   const activeVariant = item.variants?.find((variant) => variant.id === selectedVariant) ?? defaultVariant;
@@ -399,24 +399,28 @@ export function ProductPage({
 
           <OrderContactPanel productName={item.name} />
 
-          {item.highlights?.length ? (
+          {item.standout || item.highlights?.length ? (
             <Collapsible open={highlightsOpen} onOpenChange={setHighlightsOpen}>
               <div className="theme-primary-border-hover rounded-2xl border border-transparent bg-transparent transition-shadow duration-300 hover:shadow-lg">
                 <CollapsibleTrigger className="flex w-full items-center justify-between px-4 py-3 text-left">
                   <div>
                     <h3 className="font-semibold">Why this offer stands out</h3>
-                    <p className="text-sm text-muted-foreground">{item.highlights.length} key points</p>
+                    <p className="text-sm text-muted-foreground">What makes it worth choosing</p>
                   </div>
                   <ChevronDown className={cn("h-4 w-4 transition-transform", highlightsOpen && "rotate-180")} />
                 </CollapsibleTrigger>
                 <CollapsibleContent>
                   <div className="space-y-3 border-t border-border px-4 py-4">
-                    {item.highlights.map((highlight) => (
-                      <div key={highlight} className="flex gap-3 py-1">
-                        <span className="mt-1 h-2 w-2 rounded-full bg-primary" />
-                        <p className="text-sm text-muted-foreground">{highlight}</p>
-                      </div>
-                    ))}
+                    {item.standout ? (
+                      <p className="border-l-2 border-primary pl-4 text-base leading-7 text-foreground/90">{item.standout}</p>
+                    ) : (
+                      item.highlights?.map((highlight, index) => (
+                        <div key={index} className="flex gap-3 py-1">
+                          <span className="mt-1 h-2 w-2 rounded-full bg-primary" />
+                          <p className="text-sm text-muted-foreground">{highlight}</p>
+                        </div>
+                      ))
+                    )}
                   </div>
                 </CollapsibleContent>
               </div>
@@ -429,7 +433,7 @@ export function ProductPage({
                 <CollapsibleTrigger className="flex w-full items-center justify-between px-4 py-3 text-left">
                   <div>
                     <h3 className="font-semibold">Product details</h3>
-                    <p className="text-sm text-muted-foreground">Directions, specifications, and product information</p>
+                    <p className="text-sm text-muted-foreground">What it is, key benefits and how to use it</p>
                   </div>
                   <ChevronDown className={cn("h-4 w-4 transition-transform", detailsOpen && "rotate-180")} />
                 </CollapsibleTrigger>
@@ -437,10 +441,19 @@ export function ProductPage({
                   <div className="space-y-5 border-t border-border px-4 py-4">
                     {item.detailSections.map((section) => (
                       <section key={section.title} className="space-y-2">
-                        <h4 className="font-medium">{section.title}</h4>
-                        {section.items.map((detail) => (
-                          <p key={detail} className="text-sm leading-6 text-muted-foreground">{detail}</p>
-                        ))}
+                        <h4 className="text-sm font-semibold uppercase tracking-[0.14em] text-primary">{section.title}</h4>
+                        {section.items.length > 1 ? (
+                          <ul className="space-y-1.5">
+                            {section.items.map((detail, index) => (
+                              <li key={index} className="flex gap-3 text-sm leading-6 text-foreground/80">
+                                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+                                <span>{detail}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p className="text-sm leading-6 text-foreground/80">{section.items[0]}</p>
+                        )}
                       </section>
                     ))}
                   </div>
