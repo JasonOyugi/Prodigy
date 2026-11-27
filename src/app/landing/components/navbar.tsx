@@ -20,15 +20,9 @@ import { getAppUrl } from "@/lib/utils"
 import { Logo } from "@/components/logo"
 
 const navigationItems = [
-  { name: "Home", href: "#hero" },
-  { name: "About", href: "#about" },
-  { name: "Care", href: "#features" },
-  { name: "Contact", href: "#contact" },
-] as const
-
-const shopToggleItems = [
   { name: "Personal Care", href: getAppUrl("/shop/wellness-products") },
-  { name: "Hospital Care", href: getAppUrl("/shop/hospital-services") },
+  { name: "Hospitals", href: getAppUrl("/shop/hospital-services") },
+  { name: "Contact", href: "#contact" },
 ] as const
 
 const smoothScrollTo = (targetId: string) => {
@@ -83,7 +77,8 @@ export function LandingNavbar() {
         {/* Logo */}
         <div className="flex items-center space-x-2">
           <a
-            href="#hero"
+            href={getAppUrl("/landing")}
+            aria-label="Prodigy home"
             className="flex items-center space-x-2 cursor-pointer"
           >
             <Logo variant="wordmark" size={36} />
@@ -96,11 +91,13 @@ export function LandingNavbar() {
             {navigationItems.map((item) => (
               <NavigationMenuItem key={item.name}>
                 <NavigationMenuLink
+                  href={item.href}
                   className="group inline-flex h-10 w-max items-center justify-center px-4 py-2 text-sm font-medium transition-colors hover:text-primary focus:text-primary focus:outline-none cursor-pointer"
                   onClick={(e) => {
-                    e.preventDefault()
-                    if (item.href.startsWith("#")) smoothScrollTo(item.href)
-                    else window.location.href = item.href
+                    if (item.href.startsWith("#")) {
+                      e.preventDefault()
+                      smoothScrollTo(item.href)
+                    }
                   }}
                 >
                   {item.name}
@@ -109,29 +106,6 @@ export function LandingNavbar() {
             ))}
           </NavigationMenuList>
         </NavigationMenu>
-
-        <div className="hidden xl:flex items-center gap-1 rounded-full border border-border/70 bg-background/70 p-1 shadow-sm backdrop-blur-sm">
-          {shopToggleItems.map((item) => (
-            <Button key={item.name} variant="ghost" size="sm" asChild className="rounded-full px-3 text-xs font-medium sm:text-sm">
-              <a href={item.href}>{item.name}</a>
-            </Button>
-          ))}
-        </div>
-
-        {/* Desktop CTA */}
-        <div className="hidden xl:flex items-center space-x-2">
-          <Button size="lg" className="text-base cursor-pointer" asChild>
-            <a
-              href={getAppUrl("/shop/wellness-products")}
-              className="group relative overflow-hidden"
-            >
-              <span className="pointer-events-none absolute inset-y-0 left-0 w-2/3 -translate-x-full bg-gradient-to-r from-emerald-400/25 via-emerald-400/10 to-transparent transition-transform duration-900 group-hover:translate-x-[220%]" />
-              <span className="relative z-10 inline-flex items-center group-hover:text-emerald-300">
-                Shop Now
-              </span>
-            </a>
-          </Button>
-        </div>
 
         {/* Mobile Menu */}
         <Sheet open={isOpen} onOpenChange={setIsOpen}>
@@ -150,9 +124,14 @@ export function LandingNavbar() {
               {/* Header */}
               <SheetHeader className="space-y-0 p-4 pb-2 border-b">
                 <div className="flex items-center gap-2">
-                  <div className="p-1">
+                  <a
+                    href={getAppUrl("/landing")}
+                    aria-label="Prodigy home"
+                    className="p-1"
+                    onClick={() => setIsOpen(false)}
+                  >
                     <Logo variant="wordmark" size={26} />
-                  </div>
+                  </a>
                   <SheetTitle className="sr-only">Prodigy Healthcare</SheetTitle>
 
                   <div className="ml-auto flex items-center gap-2">
@@ -190,37 +169,6 @@ export function LandingNavbar() {
                   ))}
                 </nav>
 
-                <div className="px-6 pb-6">
-                  <div className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                    Shop
-                  </div>
-                  <div className="grid gap-2">
-                    {shopToggleItems.map((item) => (
-                      <Button key={item.name} variant="outline" asChild className="justify-start rounded-full">
-                        <a href={item.href} onClick={() => setIsOpen(false)}>
-                          {item.name}
-                        </a>
-                      </Button>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              {/* Footer Actions */}
-              <div className="border-t p-6 space-y-4">
-                <div className="space-y-3">
-                  <Button size="lg" className="text-base cursor-pointer w-full" asChild>
-                    <a
-                      href={getAppUrl("/shop/wellness-products")}
-                      className="group relative overflow-hidden"
-                    >
-                      <span className="pointer-events-none absolute inset-y-0 left-0 w-2/3 -translate-x-full bg-gradient-to-r from-emerald-400/25 via-emerald-400/10 to-transparent transition-transform duration-900 group-hover:translate-x-[220%]" />
-                      <span className="relative z-10 inline-flex items-center group-hover:text-emerald-300">
-                        Shop Personal Care
-                      </span>
-                    </a>
-                  </Button>
-                </div>
               </div>
             </div>
           </SheetContent>

@@ -2,17 +2,17 @@
 
 import * as React from "react"
 import {
+  Hospital,
+  Mail,
   ShoppingCart,
 } from "lucide-react"
 import { Link } from "react-router-dom"
 import { Logo } from "@/components/logo"
 
 import { NavMain } from "@/components/nav-main"
-import { NavUser } from "@/components/nav-user"
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarHeader,
   SidebarMenu,
   SidebarMenuButton,
@@ -20,29 +20,24 @@ import {
 } from "@/components/ui/sidebar"
 
 const data = {
-  user: {
-    name: "Prodigy Healthcare",
-    email: "info@prodigyhealthcare.co.ke",
-    avatar: "",
-  },
   navGroups: [
     {
       label: "Shop",
       items: [
         {
-          title: "Prodigy Care",
-          url: "#",
+          title: "Personal Care",
+          url: "/shop/wellness-products",
           icon: ShoppingCart,
-          items: [
-            {
-              title: "Personal Care",
-              url: "/shop/wellness-products",
-            },
-            {
-              title: "Hospital Care",
-              url: "/shop/hospital-services",
-            },
-          ],
+        },
+        {
+          title: "Hospitals",
+          url: "/shop/hospital-services",
+          icon: Hospital,
+        },
+        {
+          title: "Contact",
+          url: "/landing#contact",
+          icon: Mail,
         },
       ],
     },
@@ -79,9 +74,6 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           />
         ))}
       </SidebarContent>
-      <SidebarFooter>
-        <NavUser user={data.user} />
-      </SidebarFooter>
     </Sidebar>
   )
 }
