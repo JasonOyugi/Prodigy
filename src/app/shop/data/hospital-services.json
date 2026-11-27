@@ -1,331 +1,2206 @@
 [
   {
-    "id": "hospital-dialysafe-001",
-    "slug": "dialysafe-part-a-b",
+    "id": "hospital-hospital-disinfectant-and-antiseptic-wipes-steriderm-antiseptic-wipes-80-s",
+    "slug": "hospital-disinfectant-and-antiseptic-wipes-steriderm-antiseptic-wipes-80-s",
     "shop": "hospital-services",
-    "name": "DIALYSAFE - Part A & Part B",
+    "name": "STERIDERM ANTISEPTIC WIPES 80'S",
     "kind": "product",
-    "unitLabel": "per 10L canister",
-    "price": 38,
-    "currency": "USD",
-    "description": "Acid concentrate (Part A) and sodium bicarbonate concentrate (Part B) for hemodialysis, formulated for consistent, reliable dialysate quality.",
-    "image": "/dialysafea.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Rapid, effective skin antisepsis before surgery — no bathing required. Broad Spectrum Action Long Lasting Protection. ✔ Broad-spectrum action: Kills 99.9% of bacteria, fungi, and many viruses. ✔ Long-lasting protection: Continues to reduce microbial regrowth after use. ✔ Convenient and gentle: Ready-to-use, fast-drying, and soft on skin. ✔ Clinically proven: Helps lower the risk of surgical site infections (SSI).",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6903063fb7dfe.png",
     "imageGallery": [
-      { "url": "/dialysafea.png", "title": "DIALYSAFE Part A concentrate" },
-      { "url": "/dialysafeb.png", "title": "DIALYSAFE Part B concentrate" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6903063fb7dfe.png",
+        "title": "STERIDERM ANTISEPTIC WIPES 80'S"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6903063fbf418.png",
+        "title": "STERIDERM ANTISEPTIC WIPES 80'S"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_690306409454a.png",
+        "title": "STERIDERM ANTISEPTIC WIPES 80'S"
+      }
     ],
-    "tags": ["featured", "popular", "dialysis-consumables"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "hospital-disinfectant-and-antiseptic-wipes",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
-    "featured": true,
-    "variants": [
-      { "id": "part-a", "label": "DIALYSAFE Part A", "count": 1, "price": 18, "unitLabel": "per 10L canister", "description": "Acid concentrate for hemodialysis." },
-      { "id": "part-b", "label": "DIALYSAFE Part B", "count": 1, "price": 20, "unitLabel": "per bag", "description": "Sodium bicarbonate concentrate for hemodialysis." }
-    ],
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-disinfectant-and-antiseptic-wipes",
     "highlights": [
-      "Consistent, quality-controlled dialysate concentrate",
-      "Supplied as a matched Part A / Part B pair",
-      "Bulk pricing available for dialysis centers and hospitals"
+      "Rapid, effective skin antisepsis before surgery — no bathing required.",
+      "Broad Spectrum Action Long Lasting Protection. ✔ Broad-spectrum action: Kills 99.9% of bacteria, fungi, and many viruses. ✔ Long-lasting protection: Continues to reduce microbial regrowth after use. ✔ Convenient and gentle: Ready-to-use, fast-drying, and soft on skin. ✔ Clinically proven: Helps lower the risk of surgical site infections (SSI)."
     ]
   },
   {
-    "id": "hospital-citrosafe-002",
-    "slug": "citrosafe-citric-acid-disinfectant",
+    "id": "hospital-hospital-disinfectant-and-antiseptic-wipes-cliniswipes-high-level-disinfectant-wipes",
+    "slug": "hospital-disinfectant-and-antiseptic-wipes-cliniswipes-high-level-disinfectant-wipes",
     "shop": "hospital-services",
-    "name": "CITROSAFE Citric Acid Disinfectant",
+    "name": "CLINISWIPES HIGH-LEVEL DISINFECTANT WIPES",
     "kind": "product",
-    "unitLabel": "per 5L container",
-    "price": 26,
-    "currency": "USD",
-    "description": "Citric acid based descaling disinfectant for heat disinfection of hemodialysis machines, available in three strengths.",
-    "image": "/products/citrosafe-21.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Alcohol- and aldehyde-free wipes designed for the cleaning and high-level disinfection of medical devices sensitive to alcohol. Cliniswipes Wipes are suitable for semi-critical medical devices such as transvaginal specula and ultrasound probes coming into contact with mucous membranes.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_690306ab505ec.png",
     "imageGallery": [
-      { "url": "/products/citrosafe-21.png", "title": "CITROSAFE 21" },
-      { "url": "/products/citrosafe-50.png", "title": "CITROSAFE 50" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_690306ab505ec.png",
+        "title": "CLINISWIPES HIGH-LEVEL DISINFECTANT WIPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_690306abc5743.png",
+        "title": "CLINISWIPES HIGH-LEVEL DISINFECTANT WIPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_690306ad70685.png",
+        "title": "CLINISWIPES HIGH-LEVEL DISINFECTANT WIPES"
+      }
     ],
-    "tags": ["featured", "popular", "dialysis-consumables"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "hospital-disinfectant-and-antiseptic-wipes",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
-    "featured": true,
-    "variants": [
-      { "id": "citrosafe-20", "label": "CITROSAFE 20%", "count": 1, "price": 24, "unitLabel": "per 5L", "description": "Citric acid." },
-      { "id": "citrosafe-21", "label": "CITROSAFE 21%", "count": 1, "price": 26, "unitLabel": "per 5L", "description": "Citric acid, malic acid, lactic acid, corrosion inhibitor." },
-      { "id": "citrosafe-50", "label": "CITROSAFE 50%", "count": 1, "price": 34, "unitLabel": "per 5L", "description": "Citric acid with corrosion inhibitors." }
-    ],
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-disinfectant-and-antiseptic-wipes",
     "highlights": [
-      "Formulated for heat disinfection cycles on hemodialysis machines",
-      "Corrosion-inhibited formulas protect equipment",
-      "Three strengths to match your machine's disinfection protocol"
+      "Alcohol- and aldehyde-free wipes designed for the cleaning and high-level disinfection of medical devices sensitive to alcohol.",
+      "Cliniswipes Wipes are suitable for semi-critical medical devices such as transvaginal specula and ultrasound probes coming into contact with mucous membranes."
     ]
   },
   {
-    "id": "hospital-purilsafe-003",
-    "slug": "purilsafe-peracetic-acid-disinfectant",
+    "id": "hospital-hospital-disinfectant-and-antiseptic-wipes-saniswipes-disinfectant-wipes",
+    "slug": "hospital-disinfectant-and-antiseptic-wipes-saniswipes-disinfectant-wipes",
     "shop": "hospital-services",
-    "name": "PURILSAFE Peracetic Acid Disinfectant",
+    "name": "SANISWIPES DISINFECTANT WIPES",
     "kind": "product",
-    "unitLabel": "per 5L container",
-    "price": 32,
-    "currency": "USD",
-    "description": "Stabilised peracetic acid concentrate for cold sterilization of dialysis machines and water purification plants.",
-    "image": "/products/purilsafe.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Sensitive Surface Wipes Advanced Disinfectant Wipes for High-Tech Medical Equipment For use on hard, non-porous surfaces in healthcare settings such as hospitals, clinics, and long-term care facilities. Specifically engineered for surfaces of non-invasive medical devices sensitive to harsh chemicals, including: Incubators & Warmers Dialysis Machines Infusion Pumps Vital Signs Monitors Computer Screens, Tablets, and Keyboards Ideal for daily disinfection and routine cleaning in patient areas.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_69030700378f3.png",
     "imageGallery": [
-      { "url": "/products/purilsafe.png", "title": "PURILSAFE Peracetic Acid Disinfectant" },
-      { "url": "/products/purilsafe-hd.png", "title": "PURILSAFE HD" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_69030700378f3.png",
+        "title": "SANISWIPES DISINFECTANT WIPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_690307007ad2f.png",
+        "title": "SANISWIPES DISINFECTANT WIPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_690307020664b.png",
+        "title": "SANISWIPES DISINFECTANT WIPES"
+      }
     ],
-    "tags": ["new", "dialysis-consumables"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "hospital-disinfectant-and-antiseptic-wipes",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
-    "variants": [
-      { "id": "purilsafe", "label": "PURILSAFE", "count": 1, "price": 32, "unitLabel": "per 5L", "description": "5% peracetic acid, 15% hydrogen peroxide, for dialysis machine cold sterilization." },
-      { "id": "purilsafe-hd", "label": "PURILSAFE HD", "count": 1, "price": 39, "unitLabel": "per 5L", "description": "15% peracetic acid, 25% hydrogen peroxide, 50% acetic acid, for water purification plant disinfection." }
-    ]
-  },
-  {
-    "id": "hospital-dialyclean-004",
-    "slug": "dialyclean-hd",
-    "shop": "hospital-services",
-    "name": "DialyClean™ HD Cold Disinfectant",
-    "kind": "product",
-    "unitLabel": "per 5L container",
-    "price": 29,
-    "currency": "USD",
-    "description": "Advanced cold disinfectant for hemodialysis systems, combining sodium hypochlorite and hydrogen peroxide for superior biofilm removal at a gentler pH than competing formulas.",
-    "image": "/products/dialyclean-1.png",
-    "imageGallery": [
-      { "url": "/products/dialyclean-1.png", "title": "DialyClean HD Cold Disinfectant" },
-      { "url": "/products/dialyclean-2.png", "title": "DialyClean technical overview" }
-    ],
-    "tags": ["new", "dialysis-consumables"],
-    "stockStatus": "in-stock",
-    "domain": "hospital",
-    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-disinfectant-and-antiseptic-wipes",
     "highlights": [
-      "Sodium hypochlorite (5%) and hydrogen peroxide (2%) formula",
-      "Virucidal efficacy (EN 14476)",
-      "Gentler pH 10.5, reducing equipment and staff risk",
-      "EDTA-stabilised for extended shelf life"
+      "Sensitive Surface Wipes Advanced Disinfectant Wipes for High-Tech Medical Equipment For use on hard, non-porous surfaces in healthcare settings such as hospitals, clinics, and long-term care facilities.",
+      "Specifically engineered for surfaces of non-invasive medical devices sensitive to harsh chemicals, including: Incubators & Warmers Dialysis Machines Infusion Pumps Vital Signs Monitors Computer Screens, Tablets, and Keyboards Ideal for daily disinfection and routine cleaning in patient areas."
     ]
   },
   {
-    "id": "hospital-cvc-kits-005",
-    "slug": "central-venous-catheter-kits",
+    "id": "hospital-dialysis-consumables-dialysafe-part-a-part-b",
+    "slug": "dialysis-consumables-dialysafe-part-a-part-b",
     "shop": "hospital-services",
-    "name": "Central Venous Catheter Kits",
+    "name": "DIALYSAFE - PART A & PART B",
     "kind": "product",
-    "unitLabel": "per kit",
-    "price": 46,
-    "currency": "USD",
-    "description": "Dual and triple lumen central venous catheter kits for vascular access in ICU and dialysis settings.",
-    "image": "/products/cvc-kit.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Acid Concentrate for Hemodialysis Sodium Bicarbonate Concentrate for hemodialysis",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_681ded6b3cd24.png",
     "imageGallery": [
-      { "url": "/products/cvc-kit.png", "title": "Central Venous Catheter Kits" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_681ded6b3cd24.png",
+        "title": "DIALYSAFE - PART A & PART B"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_681de81162fb9.png",
+        "title": "DIALYSAFE - PART A & PART B"
+      }
     ],
-    "tags": ["featured", "vascular-access-icu"],
-    "stockStatus": "in-stock",
-    "domain": "hospital",
-    "featured": true,
-    "variants": [
-      { "id": "dual-4fr-8cm", "label": "Dual Lumen CVC 4Fr 8cm", "count": 1, "price": 42, "unitLabel": "per kit" },
-      { "id": "dual-4fr-10cm", "label": "Dual Lumen CVC 4Fr 10cm", "count": 1, "price": 44, "unitLabel": "per kit" },
-      { "id": "dual-5fr-10cm", "label": "CVC 5Fr 10cm", "count": 1, "price": 46, "unitLabel": "per kit" },
-      { "id": "triple-5fr-13cm", "label": "Triple Lumen CVC 5Fr 13cm", "count": 1, "price": 55, "unitLabel": "per kit" }
-    ]
-  },
-  {
-    "id": "hospital-oncoera-006",
-    "slug": "oncoera-taxol-infusion-sets",
-    "shop": "hospital-services",
-    "name": "ONCOERA® Oncology Infusion Sets",
-    "kind": "product",
-    "unitLabel": "per set",
-    "price": 21,
-    "currency": "USD",
-    "description": "Chemotherapy infusion sets built for safe compounded-drug administration, protecting patients, personnel, and the environment.",
-    "image": "/products/oncoera.png",
-    "imageGallery": [
-      { "url": "/products/oncoera.png", "title": "ONCOERA Oncology Infusion Set" }
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
     ],
-    "tags": ["new", "vascular-access-icu"],
-    "stockStatus": "in-stock",
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
     "highlights": [
-      "Needle-free connectors maintain a closed system",
-      "UV-protected options for Paclitaxel-containing drugs",
-      "0.22 and 15 micron particle filter options available",
-      "DEHP-free construction"
+      "Acid Concentrate for Hemodialysis Sodium Bicarbonate Concentrate for hemodialysis"
     ]
   },
   {
-    "id": "hospital-cidesafe-007",
-    "slug": "cidesafe-opa",
+    "id": "hospital-dialysis-consumables-dialysol-part-a-powder-10l-mix",
+    "slug": "dialysis-consumables-dialysol-part-a-powder-10l-mix",
     "shop": "hospital-services",
-    "name": "CideSafe OPA High-Level Disinfectant",
+    "name": "DIALYSOL PART A POWDER 10L MIX",
     "kind": "product",
-    "unitLabel": "per 5L container",
-    "price": 44,
-    "currency": "USD",
-    "description": "0.55% Ortho-Phthalaldehyde solution for high-level disinfection of medical instruments, endoscopes, and other heat-sensitive devices.",
-    "image": "/products/cidesafe-opa.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Dry Citrate Type HD Solution BP Part-A",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82f013e27f7.png",
     "imageGallery": [
-      { "url": "/products/cidesafe-opa.png", "title": "CideSafe OPA High-Level Disinfectant" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82f013e27f7.png",
+        "title": "DIALYSOL PART A POWDER 10L MIX"
+      }
     ],
-    "tags": ["featured", "high-level-disinfectants"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
-    "featured": true,
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
     "highlights": [
-      "Ready-to-use, broad-spectrum efficacy including M. tuberculosis",
-      "Non-corrosive and glutaraldehyde-free",
-      "Low-odour, suitable for repeated use"
+      "Dry Citrate Type HD Solution BP Part-A"
     ]
   },
   {
-    "id": "hospital-nicu-shield-008",
-    "slug": "nicu-shield",
+    "id": "hospital-dialysis-consumables-dialysol-part-b-powder-5l-mix",
+    "slug": "dialysis-consumables-dialysol-part-b-powder-5l-mix",
     "shop": "hospital-services",
-    "name": "NICU-Shield Incubator Disinfectant",
+    "name": "DIALYSOL PART B POWDER 5L MIX",
     "kind": "product",
-    "unitLabel": "per bottle",
-    "price": 27,
-    "currency": "USD",
-    "description": "The only 1-minute, non-flammable disinfectant proven to protect neonatal incubators against viruses, bacteria, and fungi without compromising material integrity.",
-    "image": "/products/nicu-shield.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "High-Purity Bicarbonate Powder for Hemodialysis Concentrate Preparation",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82f0705b857.png",
     "imageGallery": [
-      { "url": "/products/nicu-shield.png", "title": "NICU-Shield Incubator Disinfectant" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82f0705b857.png",
+        "title": "DIALYSOL PART B POWDER 5L MIX"
+      }
     ],
-    "tags": ["new", "high-level-disinfectants"],
-    "stockStatus": "in-stock",
-    "domain": "hospital",
-    "featured": false
-  },
-  {
-    "id": "hospital-steriderm-009",
-    "slug": "steriderm-antiseptic-wipes",
-    "shop": "hospital-services",
-    "name": "STERIDERM Antiseptic Wipes (80's)",
-    "kind": "product",
-    "unitLabel": "per pack of 80",
-    "price": 19,
-    "currency": "USD",
-    "description": "Rapid, effective pre-surgical skin antisepsis wipes, no bathing required, with long-lasting protection between uses.",
-    "image": "/products/steriderm-wipes.png",
-    "imageGallery": [
-      { "url": "/products/steriderm-wipes.png", "title": "STERIDERM Antiseptic Wipes" },
-      { "url": "/products/steriderm-wipes-top.png", "title": "STERIDERM pack label" }
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
     ],
-    "tags": ["popular", "hospital-disinfectant-and-antiseptic-wipes"],
-    "stockStatus": "in-stock",
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
     "highlights": [
-      "Kills 99.9% of bacteria, fungi, and many viruses",
-      "Long-lasting protection, reduces microbial regrowth",
-      "Ready-to-use, fast-drying, and gentle on skin",
-      "Helps lower risk of surgical site infections (SSI)"
+      "High-Purity Bicarbonate Powder for Hemodialysis Concentrate Preparation"
     ]
   },
   {
-    "id": "hospital-povisafe-010",
-    "slug": "povisafe-povidone-iodine",
+    "id": "hospital-dialysis-consumables-citric-acid-disinfectant",
+    "slug": "dialysis-consumables-citric-acid-disinfectant",
     "shop": "hospital-services",
-    "name": "POVISAFE Povidone Iodine Antiseptic",
+    "name": "CITRIC ACID DISINFECTANT",
     "kind": "product",
-    "unitLabel": "per 500ml bottle",
-    "price": 9,
-    "currency": "USD",
-    "description": "Povidone iodine antiseptic solution and surgical scrub for skin preparation and wound antisepsis.",
-    "image": "/products/povisafe.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "For heat disinfection of hemodialysis machines CITROSAFE 21% (Citric Acid, Malic Acid, Lactic Acid, Corrosion Inhibitor) CITROSAFE 20% (Citric Acid) CITROSAFE 50% (Citric Acid, Corrosion Inhibitors)",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_686bd174d1e20.png",
     "imageGallery": [
-      { "url": "/products/povisafe.png", "title": "POVISAFE Povidone Iodine Antiseptic" },
-      { "url": "/products/povisafe-scrub.png", "title": "POVISAFE Scrub" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_686bd174d1e20.png",
+        "title": "CITRIC ACID DISINFECTANT"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_686f7571c00a6.png",
+        "title": "CITRIC ACID DISINFECTANT"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_677cc2ace8395.png",
+        "title": "CITRIC ACID DISINFECTANT"
+      }
     ],
-    "tags": ["antiseptics"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
-    "variants": [
-      { "id": "povisafe-10", "label": "POVISAFE 10% w/v", "count": 1, "price": 9, "unitLabel": "per 500ml" },
-      { "id": "povisafe-scrub", "label": "POVISAFE Scrub 7.5% w/v", "count": 1, "price": 11, "unitLabel": "per 500ml" }
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
+    "highlights": [
+      "For heat disinfection of hemodialysis machines CITROSAFE 21% (Citric Acid, Malic Acid, Lactic Acid, Corrosion Inhibitor) CITROSAFE 20% (Citric Acid) CITROSAFE 50% (Citric Acid, Corrosion Inhibitors)"
     ]
   },
   {
-    "id": "hospital-safesoap-011",
-    "slug": "safesoap-safesanitizer",
+    "id": "hospital-dialysis-consumables-purilsafe-peracetic-acid-based",
+    "slug": "dialysis-consumables-purilsafe-peracetic-acid-based",
     "shop": "hospital-services",
-    "name": "SAFESOAP Handwash & SAFESANITIZER",
+    "name": "PURILSAFE - PERACETIC ACID BASED",
     "kind": "product",
-    "unitLabel": "per 500ml bottle",
-    "price": 7,
-    "currency": "USD",
-    "description": "Thick antibacterial handwash and 70% alcohol hand rub for everyday hospital hand hygiene.",
-    "image": "/products/safesoap-1.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "PURILSAFE (Stabilised Peracetic Acid for Dialysis Machine cold sterilization. 5% Peracetic Acid; 15% Hydrogen Peroxide) PURILSAFE HD (Concentrate for disinfection of water purification plants 15% Peracetic Acid; 25% Hydrogen Peroxide; 50% Acetic Acid)",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644f5b375b35.png",
     "imageGallery": [
-      { "url": "/products/safesoap-1.png", "title": "SAFESOAP Handwash" },
-      { "url": "/products/safesanitizer.png", "title": "SAFESANITIZER Hand Rub" }
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644f5b375b35.png",
+        "title": "PURILSAFE - PERACETIC ACID BASED"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644f5b38248d.png",
+        "title": "PURILSAFE - PERACETIC ACID BASED"
+      }
     ],
-    "tags": ["new", "liquids-gels-soaps"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
-    "variants": [
-      { "id": "safesoap", "label": "SAFESOAP Handwash", "count": 1, "price": 7, "unitLabel": "per 500ml" },
-      { "id": "safesanitizer", "label": "SAFESANITIZER 70% Hand Rub", "count": 1, "price": 8, "unitLabel": "per 500ml" }
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
+    "highlights": [
+      "PURILSAFE (Stabilised Peracetic Acid for Dialysis Machine cold sterilization. 5% Peracetic Acid; 15% Hydrogen Peroxide) PURILSAFE HD (Concentrate for disinfection of water purification plants 15% Peracetic Acid; 25% Hydrogen Peroxide; 50% Acetic Acid)"
     ]
   },
   {
-    "id": "hospital-pharmapore-012",
-    "slug": "waterproof-post-operative-dressing",
+    "id": "hospital-dialysis-consumables-neutrasurf",
+    "slug": "dialysis-consumables-neutrasurf",
     "shop": "hospital-services",
-    "name": "PHARMAPORE Waterproof Post-Operative Dressing",
+    "name": "NeutraSurf",
     "kind": "product",
-    "unitLabel": "per dressing",
-    "price": 3,
-    "currency": "USD",
-    "description": "Waterproof, antibacterial post-surgery dressings with absorbent pads, ensuring wound protection and accelerated healing.",
-    "image": "/products/pharmapore-1.jpg",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "NeutraSurf is an alcohol-quaternary ammonium disinfectant specifically formulated for hemodialysis machines and medical devices. Its advanced, non-corrosive formula ensures broad-spectrum efficacy against bacteria, viruses, and fungi while protecting sensitive metals like aluminum and copper—unlike traditional PAA-based disinfectants.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_685d40d75c282.png",
     "imageGallery": [
-      { "url": "/products/pharmapore-1.jpg", "title": "PHARMAPORE Waterproof Post-Operative Dressing" },
-      { "url": "/products/pharmapore-2.jpg", "title": "PHARMAPORE dressing" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d40d75c282.png",
+        "title": "NeutraSurf"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d3d394eed5.png",
+        "title": "NeutraSurf"
+      }
     ],
-    "tags": ["popular", "wound-care"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
-    "variants": [
-      { "id": "pu-7x5", "label": "PU 7x5 cm", "count": 1, "price": 2, "unitLabel": "per dressing" },
-      { "id": "pu-10x15", "label": "PU 10x15 cm", "count": 1, "price": 3, "unitLabel": "per dressing" },
-      { "id": "pu-10x25", "label": "PU 10x25 cm", "count": 1, "price": 4, "unitLabel": "per dressing" },
-      { "id": "pu-10x35", "label": "PU 10x35 cm", "count": 1, "price": 5, "unitLabel": "per dressing" }
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
+    "highlights": [
+      "NeutraSurf is an alcohol-quaternary ammonium disinfectant specifically formulated for hemodialysis machines and medical devices.",
+      "Its advanced, non-corrosive formula ensures broad-spectrum efficacy against bacteria, viruses, and fungi while protecting sensitive metals like aluminum and copper—unlike traditional PAA-based disinfectants."
     ]
   },
   {
-    "id": "hospital-pharmapad-013",
-    "slug": "primary-absorbent-pad-dressings",
+    "id": "hospital-dialysis-consumables-dialyclean",
+    "slug": "dialysis-consumables-dialyclean",
     "shop": "hospital-services",
-    "name": "PHARMAPAD Absorbent Pad Dressings",
+    "name": "DialyClean",
     "kind": "product",
-    "unitLabel": "per dressing",
-    "price": 2,
-    "currency": "USD",
-    "description": "Non-adherent absorbent sterile dressings for effective wound exudate management, available with silver impregnation for infection prevention.",
-    "image": "/products/pharmapad-1.png",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "DialyClean™ HD is an advanced cold disinfectant specifically designed for hemodialysis systems. It combines sodium hypochlorite (5%) and hydrogen peroxide (2%) for superior biofilm removal and broad-spectrum pathogen control, including virucidal efficacy (EN 14476). With a gentler pH 10.5 (vs. competitors' corrosive pH 13.9), it reduces risks to equipment and staff while enhancing safety. Stabilized with EDTA for extended shelf life, DialyClean™ HD is the smarter, safer choice for dialysis disinfection.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_685d414683f2b.png",
     "imageGallery": [
-      { "url": "/products/pharmapad-1.png", "title": "PHARMAPAD Absorbent Pad Dressings" },
-      { "url": "/products/pharmapad-2.png", "title": "PHARMAPAD product range" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d414683f2b.png",
+        "title": "DialyClean"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d3d9857e58.png",
+        "title": "DialyClean"
+      }
     ],
-    "tags": ["new", "wound-care"],
-    "stockStatus": "in-stock",
+    "tags": [
+      "dialysis-consumables",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
     "domain": "hospital",
     "featured": false,
-    "variants": [
-      { "id": "pharmapad-10x10", "label": "PHARMAPAD 10x10 cm", "count": 1, "price": 2, "unitLabel": "per dressing" },
-      { "id": "pharmapad-20x20", "label": "PHARMAPAD 20x20 cm", "count": 1, "price": 4, "unitLabel": "per dressing" },
-      { "id": "pharmapad-silver-10x10", "label": "PHARMAPAD Silver 10x10 cm", "count": 1, "price": 3, "unitLabel": "per dressing", "description": "Hydrophilic 1% silver impregnated." },
-      { "id": "pharmapad-silver-20x20", "label": "PHARMAPAD Silver 20x20 cm", "count": 1, "price": 6, "unitLabel": "per dressing", "description": "Hydrophilic 1% silver impregnated." }
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/dialysis-consumables",
+    "highlights": [
+      "DialyClean™ HD is an advanced cold disinfectant specifically designed for hemodialysis systems.",
+      "It combines sodium hypochlorite (5%) and hydrogen peroxide (2%) for superior biofilm removal and broad-spectrum pathogen control, including virucidal efficacy (EN 14476).",
+      "With a gentler pH 10.5 (vs. competitors' corrosive pH 13.9), it reduces risks to equipment and staff while enhancing safety.",
+      "Stabilized with EDTA for extended shelf life, DialyClean™ HD is the smarter, safer choice for dialysis disinfection."
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-safeglut-safeglut-ready-to-use",
+    "slug": "high-level-disinfectants-safeglut-safeglut-ready-to-use",
+    "shop": "hospital-services",
+    "name": "SAFEGLUT & SAFEGLUT READY TO USE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Glutaraldehyde 2% w/v with separate activator Activated Glutaraldehyde 2% Ready to Use",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_66459cdb3d246.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_66459cdb3d246.png",
+        "title": "SAFEGLUT & SAFEGLUT READY TO USE"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_681e03053dcd1.png",
+        "title": "SAFEGLUT & SAFEGLUT READY TO USE"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6aa292835b4d5.png",
+        "title": "SAFEGLUT & SAFEGLUT READY TO USE"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Glutaraldehyde 2% w/v with separate activator Activated Glutaraldehyde 2% Ready to Use"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-hisept-foam",
+    "slug": "high-level-disinfectants-hisept-foam",
+    "shop": "hospital-services",
+    "name": "HISEPT FOAM",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Ready-to use foam cleaner and disinfectant for hemodialysis machines, medical equipment and surfaces Active Ingredient: N-(3-aminopropyl)-N-dodecylpropane-1,3-diamine",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb06aa45b37.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb06aa45b37.png",
+        "title": "HISEPT FOAM"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb07ccc810f.jpg",
+        "title": "HISEPT FOAM"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb07d0021cb.jpg",
+        "title": "HISEPT FOAM"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Ready-to use foam cleaner and disinfectant for hemodialysis machines, medical equipment and surfaces Active Ingredient: N-(3-aminopropyl)-N-dodecylpropane-1,3-diamine"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-hisept-rapid",
+    "slug": "high-level-disinfectants-hisept-rapid",
+    "shop": "hospital-services",
+    "name": "HISEPT RAPID",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Ready-to use alcoholic disinfectant for medical equipment and surfaces Active Ingredients: Ethanol & N-(3-aminopropyl)-N-dodecylpropane-1,3-diamine",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb09c8a98dd.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb09c8a98dd.png",
+        "title": "HISEPT RAPID"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb09e0bf60e.jpg",
+        "title": "HISEPT RAPID"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb09e19d17a.jpg",
+        "title": "HISEPT RAPID"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Ready-to use alcoholic disinfectant for medical equipment and surfaces Active Ingredients: Ethanol & N-(3-aminopropyl)-N-dodecylpropane-1,3-diamine"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-safecet-15",
+    "slug": "high-level-disinfectants-safecet-15",
+    "shop": "hospital-services",
+    "name": "SAFECET 15%",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Cetrimide 15%, Chlorhexidine 1.5%",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_66459f28ab4fb.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_66459f28ab4fb.png",
+        "title": "SAFECET 15%"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_66459f959721a.png",
+        "title": "SAFECET 15%"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Cetrimide 15%, Chlorhexidine 1.5%"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-hisept-septoneat",
+    "slug": "high-level-disinfectants-hisept-septoneat",
+    "shop": "hospital-services",
+    "name": "HISEPT SEPTONEAT",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Concentrated broad-spectrum disinfectant for medical surfaces Active Ingredient: N-(3-aminopropyl)-N-dodecylpropane-1,3-diamine",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0b3393e86.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0b3393e86.png",
+        "title": "HISEPT SEPTONEAT"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0b27cb463.jpg",
+        "title": "HISEPT SEPTONEAT"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0b27cb55a.jpg",
+        "title": "HISEPT SEPTONEAT"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Concentrated broad-spectrum disinfectant for medical surfaces Active Ingredient: N-(3-aminopropyl)-N-dodecylpropane-1,3-diamine"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-hibisafe",
+    "slug": "high-level-disinfectants-hibisafe",
+    "shop": "hospital-services",
+    "name": "HIBISAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Chlorhexidine gluconate 5% Concentrate",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_66459e7a44c93.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_66459e7a44c93.png",
+        "title": "HIBISAFE"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Chlorhexidine gluconate 5% Concentrate"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-safechlorite",
+    "slug": "high-level-disinfectants-safechlorite",
+    "shop": "hospital-services",
+    "name": "SAFECHLORITE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Sodium Hypochlorite 4% - 6% w/v",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645a66906a2a.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645a66906a2a.png",
+        "title": "SAFECHLORITE"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Sodium Hypochlorite 4% - 6% w/v"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-dermasafe",
+    "slug": "high-level-disinfectants-dermasafe",
+    "shop": "hospital-services",
+    "name": "DERMASAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "4% Chlohexidine Surgical Scrub",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_681e05c8212f6.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_681e05c8212f6.jpg",
+        "title": "DERMASAFE"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_681e05c83b7e2.jpg",
+        "title": "DERMASAFE"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_68774fcbdc7c1.png",
+        "title": "DERMASAFE"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "4% Chlohexidine Surgical Scrub"
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-neutrasurf",
+    "slug": "high-level-disinfectants-neutrasurf",
+    "shop": "hospital-services",
+    "name": "NeutraSurf",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "NeutraSurf is an alcohol-quaternary ammonium disinfectant specifically formulated for hemodialysis machines and medical devices. Its advanced, non-corrosive formula ensures broad-spectrum efficacy against bacteria, viruses, and fungi while protecting sensitive metals like aluminum and copper—unlike traditional PAA-based disinfectants.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_685d40b2a2aa7.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d40b2a2aa7.png",
+        "title": "NeutraSurf"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6853e071d020d.png",
+        "title": "NeutraSurf"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "NeutraSurf is an alcohol-quaternary ammonium disinfectant specifically formulated for hemodialysis machines and medical devices.",
+      "Its advanced, non-corrosive formula ensures broad-spectrum efficacy against bacteria, viruses, and fungi while protecting sensitive metals like aluminum and copper—unlike traditional PAA-based disinfectants."
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-cidesafe-opa",
+    "slug": "high-level-disinfectants-cidesafe-opa",
+    "shop": "hospital-services",
+    "name": "CideSafe OPA",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "CideSafe OPA 0.55% Ortho-Phthalaldehyde Solution High-Level Disinfectant for Medical Instruments and Surfaces Our 0.55% Ortho-Phthalaldehyde (OPA) solution is a ready-to-use, high-level disinfectant designed for effective reprocessing of medical and dental instruments, endoscopes, and other heat-sensitive devices. This broad-spectrum formulation offers rapid and reliable disinfection, with proven efficacy against bacteria, viruses, fungi, and mycobacteria — including Mycobacterium tuberculosis. Formulated with stabilizers, pH buffers, and surface-wetting agents, it maintains optimal activity over its shelf life and ensures thorough contact with complex instrument surfaces. It is non-corrosive, glutaraldehyde-free, and low-odor, making it ideal for repeated use in healthcare and laboratory environments.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_685d41fe7da9e.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d41fe7da9e.png",
+        "title": "CideSafe OPA"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d4273cba7f.png",
+        "title": "CideSafe OPA"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6853e0ca8f006.png",
+        "title": "CideSafe OPA"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "CideSafe OPA 0.55% Ortho-Phthalaldehyde Solution High-Level Disinfectant for Medical Instruments and Surfaces Our 0.55% Ortho-Phthalaldehyde (OPA) solution is a ready-to-use, high-level disinfectant designed for effective reprocessing of medical and dental instruments, endoscopes, and other heat-sensitive devices.",
+      "This broad-spectrum formulation offers rapid and reliable disinfection, with proven efficacy against bacteria, viruses, fungi, and mycobacteria — including Mycobacterium tuberculosis.",
+      "Formulated with stabilizers, pH buffers, and surface-wetting agents, it maintains optimal activity over its shelf life and ensures thorough contact with complex instrument surfaces.",
+      "It is non-corrosive, glutaraldehyde-free, and low-odor, making it ideal for repeated use in healthcare and laboratory environments."
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-nicu-shield",
+    "slug": "high-level-disinfectants-nicu-shield",
+    "shop": "hospital-services",
+    "name": "NICU-Shield",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "NICU-Shield is the only 1-minute, non-flammable disinfectant proven to protect neonatal incubators against viruses (EN 14476), bacteria, and fungi—without compromising safety or material integrity.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_685d3fe77d2c7.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d3fe77d2c7.png",
+        "title": "NICU-Shield"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6853e3b526ce1.png",
+        "title": "NICU-Shield"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "NICU-Shield is the only 1-minute, non-flammable disinfectant proven to protect neonatal incubators against viruses (EN 14476), bacteria, and fungi—without compromising safety or material integrity."
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-dialyclean",
+    "slug": "high-level-disinfectants-dialyclean",
+    "shop": "hospital-services",
+    "name": "DialyClean",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "DialyClean™ HD is an advanced cold disinfectant specifically designed for hemodialysis systems. It combines sodium hypochlorite (5%) and hydrogen peroxide (2%) for superior biofilm removal and broad-spectrum pathogen control, including virucidal efficacy (EN 14476). With a gentler pH 10.5 (vs. competitors' corrosive pH 13.9), it reduces risks to equipment and staff while enhancing safety. Stabilized with EDTA for extended shelf life, DialyClean™ HD is the smarter, safer choice for dialysis disinfection.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_685d4171ded5b.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_685d4171ded5b.png",
+        "title": "DialyClean"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6853e4204690f.png",
+        "title": "DialyClean"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "DialyClean™ HD is an advanced cold disinfectant specifically designed for hemodialysis systems.",
+      "It combines sodium hypochlorite (5%) and hydrogen peroxide (2%) for superior biofilm removal and broad-spectrum pathogen control, including virucidal efficacy (EN 14476).",
+      "With a gentler pH 10.5 (vs. competitors' corrosive pH 13.9), it reduces risks to equipment and staff while enhancing safety.",
+      "Stabilized with EDTA for extended shelf life, DialyClean™ HD is the smarter, safer choice for dialysis disinfection."
+    ]
+  },
+  {
+    "id": "hospital-high-level-disinfectants-sterisurf",
+    "slug": "high-level-disinfectants-sterisurf",
+    "shop": "hospital-services",
+    "name": "STERISURF",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Surface disinfectant for Alcohol Sensitive Equipment. *Contains Oxidiser*",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6879feeb348b2.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6879feeb348b2.png",
+        "title": "STERISURF"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6879feebadede.png",
+        "title": "STERISURF"
+      }
+    ],
+    "tags": [
+      "high-level-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/high-level-disinfectants",
+    "highlights": [
+      "Surface disinfectant for Alcohol Sensitive Equipment. *Contains Oxidiser*"
+    ]
+  },
+  {
+    "id": "hospital-hemodialysis-systems-disinfectants-citric-acid-based-disinfectants-with-corrosion-inhibitor",
+    "slug": "hemodialysis-systems-disinfectants-citric-acid-based-disinfectants-with-corrosion-inhibitor",
+    "shop": "hospital-services",
+    "name": "CITRIC ACID BASED DISINFECTANTS WITH CORROSION INHIBITOR",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "CITROSAFE 21% 5L Citric Acid, Malic Acid, Lactic Acid, Corrosion inhibitor, Buffer Cold Sterilization of Hemodialysis Machines CITROSAFE 50% 5L Citric Acid, Buffer, Corrosion Inhibitor Cold Sterilization of Hemodialysis Machines",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82c3ed8fe18.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82c3ed8fe18.png",
+        "title": "CITRIC ACID BASED DISINFECTANTS WITH CORROSION INHIBITOR"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82c3ed922d2.png",
+        "title": "CITRIC ACID BASED DISINFECTANTS WITH CORROSION INHIBITOR"
+      }
+    ],
+    "tags": [
+      "hemodialysis-systems-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hemodialysis-systems-disinfectants",
+    "highlights": [
+      "CITROSAFE 21% 5L Citric Acid, Malic Acid, Lactic Acid, Corrosion inhibitor, Buffer Cold Sterilization of Hemodialysis Machines CITROSAFE 50% 5L Citric Acid, Buffer, Corrosion Inhibitor Cold Sterilization of Hemodialysis Machines"
+    ]
+  },
+  {
+    "id": "hospital-hemodialysis-systems-disinfectants-cold-sterilization-of-hemodialysis-machines-with-chlorine",
+    "slug": "hemodialysis-systems-disinfectants-cold-sterilization-of-hemodialysis-machines-with-chlorine",
+    "shop": "hospital-services",
+    "name": "COLD STERILIZATION OF HEMODIALYSIS MACHINES WITH CHLORINE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "DIALYCLEAN HD 5L 5% Sodium Hypochlorite, Sodium Hydroxide, Chelator",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ca3664406.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ca3664406.png",
+        "title": "COLD STERILIZATION OF HEMODIALYSIS MACHINES WITH CHLORINE"
+      }
+    ],
+    "tags": [
+      "hemodialysis-systems-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hemodialysis-systems-disinfectants",
+    "highlights": [
+      "DIALYCLEAN HD 5L 5% Sodium Hypochlorite, Sodium Hydroxide, Chelator"
+    ]
+  },
+  {
+    "id": "hospital-hemodialysis-systems-disinfectants-stabilized-peracetic-acid-for-cold-sterilization",
+    "slug": "hemodialysis-systems-disinfectants-stabilized-peracetic-acid-for-cold-sterilization",
+    "shop": "hospital-services",
+    "name": "STABILIZED PERACETIC ACID FOR COLD STERILIZATION",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "PURILSAFE PAA 5L 5% Peracetic Acid; 15% Hydrogen Peroxide Stabilized Peracetic Acid for Dialysis Machine cold sterilization PURILSAFE PAA-HD 5L 15% Peracetic Acid; 25% Hydrogen Peroxide; 50% Acetic Acid Concentrate for disinfection of water purification plants",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82caa5ef466.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82caa5ef466.png",
+        "title": "STABILIZED PERACETIC ACID FOR COLD STERILIZATION"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82cab6ae99d.png",
+        "title": "STABILIZED PERACETIC ACID FOR COLD STERILIZATION"
+      }
+    ],
+    "tags": [
+      "hemodialysis-systems-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hemodialysis-systems-disinfectants",
+    "highlights": [
+      "PURILSAFE PAA 5L 5% Peracetic Acid; 15% Hydrogen Peroxide Stabilized Peracetic Acid for Dialysis Machine cold sterilization PURILSAFE PAA-HD 5L 15% Peracetic Acid; 25% Hydrogen Peroxide; 50% Acetic Acid Concentrate for disinfection of water purification plants"
+    ]
+  },
+  {
+    "id": "hospital-ready-to-use-surface-disinfectants-benzasafe-1l",
+    "slug": "ready-to-use-surface-disinfectants-benzasafe-1l",
+    "shop": "hospital-services",
+    "name": "BENZASAFE 1L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC Alcohol free surface disinfectant",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d32ac72ce.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d32ac72ce.png",
+        "title": "BENZASAFE 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d32ac9920.png",
+        "title": "BENZASAFE 1L"
+      }
+    ],
+    "tags": [
+      "ready-to-use-surface-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/ready-to-use-surface-disinfectants",
+    "highlights": [
+      "QAC Alcohol free surface disinfectant"
+    ]
+  },
+  {
+    "id": "hospital-ready-to-use-surface-disinfectants-neutrasurf",
+    "slug": "ready-to-use-surface-disinfectants-neutrasurf",
+    "shop": "hospital-services",
+    "name": "NEUTRASURF",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Alcohol Blend, Chelator, Stabilizer. Surface disinfectant for Hemodialysis Machines",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d5727021b.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d5727021b.png",
+        "title": "NEUTRASURF"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d5727243b.png",
+        "title": "NEUTRASURF"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d572739a7.png",
+        "title": "NEUTRASURF"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d57274d70.png",
+        "title": "NEUTRASURF"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d6aa1ad26.png",
+        "title": "NEUTRASURF"
+      }
+    ],
+    "tags": [
+      "ready-to-use-surface-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/ready-to-use-surface-disinfectants",
+    "highlights": [
+      "QAC, Alcohol Blend, Chelator, Stabilizer.",
+      "Surface disinfectant for Hemodialysis Machines"
+    ]
+  },
+  {
+    "id": "hospital-ready-to-use-surface-disinfectants-nicu-shield-1l",
+    "slug": "ready-to-use-surface-disinfectants-nicu-shield-1l",
+    "shop": "hospital-services",
+    "name": "NICU-SHIELD 1L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Citric Acid, Buffer, Stabilizer, Chelator, Corrosion Inhibitor, Biofilm Disruptor Surface disinfectant for pre-term incubators",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d8294deb8.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d8294deb8.png",
+        "title": "NICU-SHIELD 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d82950153.png",
+        "title": "NICU-SHIELD 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82d82952190.png",
+        "title": "NICU-SHIELD 1L"
+      }
+    ],
+    "tags": [
+      "ready-to-use-surface-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/ready-to-use-surface-disinfectants",
+    "highlights": [
+      "QAC, Citric Acid, Buffer, Stabilizer, Chelator, Corrosion Inhibitor, Biofilm Disruptor Surface disinfectant for pre-term incubators"
+    ]
+  },
+  {
+    "id": "hospital-ready-to-use-surface-disinfectants-rapidsafe-rtu-500ml",
+    "slug": "ready-to-use-surface-disinfectants-rapidsafe-rtu-500ml",
+    "shop": "hospital-services",
+    "name": "RAPIDSAFE RTU 500ML",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Ethanol, LAPD, Surfant, Humectant, Preservative, fragrance, deionized water Rapid Surface & Medical Equipment",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e432496c2.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e432496c2.png",
+        "title": "RAPIDSAFE RTU 500ML"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e4324bddb.png",
+        "title": "RAPIDSAFE RTU 500ML"
+      }
+    ],
+    "tags": [
+      "ready-to-use-surface-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/ready-to-use-surface-disinfectants",
+    "highlights": [
+      "Ethanol, LAPD, Surfant, Humectant, Preservative, fragrance, deionized water Rapid Surface & Medical Equipment"
+    ]
+  },
+  {
+    "id": "hospital-ready-to-use-surface-disinfectants-sanifoam-rtu-1l",
+    "slug": "ready-to-use-surface-disinfectants-sanifoam-rtu-1l",
+    "shop": "hospital-services",
+    "name": "SANIFOAM RTU 1L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Non-ionic surfactants, Foam stabilizers, Chelator, Fragrance, Foaming surface disinfectant cleaner",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82dedc39a0c.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82dedc39a0c.png",
+        "title": "SANIFOAM RTU 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82dedc3b88c.png",
+        "title": "SANIFOAM RTU 1L"
+      }
+    ],
+    "tags": [
+      "ready-to-use-surface-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/ready-to-use-surface-disinfectants",
+    "highlights": [
+      "QAC, Non-ionic surfactants, Foam stabilizers, Chelator, Fragrance, Foaming surface disinfectant cleaner"
+    ]
+  },
+  {
+    "id": "hospital-ready-to-use-surface-disinfectants-sterisurf-1l",
+    "slug": "ready-to-use-surface-disinfectants-sterisurf-1l",
+    "shop": "hospital-services",
+    "name": "STERISURF 1L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Hydrogen peroxide, Silver nitrate, Corrosion Inhibitor, Biofilm Disruptor, Surface disinfectantAlcohol Sensitive Equipment. *Contains Oxidiser*",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82df72bee31.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82df72bee31.png",
+        "title": "STERISURF 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82df72c0ed9.png",
+        "title": "STERISURF 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82df72c2776.png",
+        "title": "STERISURF 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82df72c42b1.png",
+        "title": "STERISURF 1L"
+      }
+    ],
+    "tags": [
+      "ready-to-use-surface-disinfectants",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/ready-to-use-surface-disinfectants",
+    "highlights": [
+      "QAC, Hydrogen peroxide, Silver nitrate, Corrosion Inhibitor, Biofilm Disruptor, Surface disinfectantAlcohol Sensitive Equipment. *Contains Oxidiser*"
+    ]
+  },
+  {
+    "id": "hospital-instrument-pre-cleaning-hexasafe-5l",
+    "slug": "instrument-pre-cleaning-hexasafe-5l",
+    "shop": "hospital-services",
+    "name": "HEXASAFE 5L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Amphoteric & non-ionic surfactants, chelator, pH stabilizers, Pre-disinfectant instrument cleaner",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e69dd5e74.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e69dd5e74.png",
+        "title": "HEXASAFE 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e69dd7d37.png",
+        "title": "HEXASAFE 5L"
+      }
+    ],
+    "tags": [
+      "instrument-pre-cleaning",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/instrument-pre-cleaning",
+    "highlights": [
+      "QAC, Amphoteric & non-ionic surfactants, chelator, pH stabilizers, Pre-disinfectant instrument cleaner"
+    ]
+  },
+  {
+    "id": "hospital-instrument-pre-cleaning-safe-excel-d-1l",
+    "slug": "instrument-pre-cleaning-safe-excel-d-1l",
+    "shop": "hospital-services",
+    "name": "SAFE EXCEL D 1L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, non-ionic surfactants, corrosion inhibitors, and co-active agents. Dental instruments pre-cleaning",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e802d7520.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e802d7520.png",
+        "title": "SAFE EXCEL D 1L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e802d9f4f.png",
+        "title": "SAFE EXCEL D 1L"
+      }
+    ],
+    "tags": [
+      "instrument-pre-cleaning",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/instrument-pre-cleaning",
+    "highlights": [
+      "QAC, non-ionic surfactants, corrosion inhibitors, and co-active agents.",
+      "Dental instruments pre-cleaning"
+    ]
+  },
+  {
+    "id": "hospital-instrument-pre-cleaning-safezyme-4",
+    "slug": "instrument-pre-cleaning-safezyme-4",
+    "shop": "hospital-services",
+    "name": "SAFEZYME 4",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Advanced 4-Enzyme Cleaning System Low Foam, Neutral pH, Non-Corrosive, Biodegradable Protease, amylase, lipase, &cellulase, surfactant, stabilizer,",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e95f5181d.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e95f5181d.png",
+        "title": "SAFEZYME 4"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e95f54f2b.png",
+        "title": "SAFEZYME 4"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e95f58de6.png",
+        "title": "SAFEZYME 4"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82e95f5dfc1.png",
+        "title": "SAFEZYME 4"
+      }
+    ],
+    "tags": [
+      "instrument-pre-cleaning",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/instrument-pre-cleaning",
+    "highlights": [
+      "Advanced 4-Enzyme Cleaning System Low Foam, Neutral pH, Non-Corrosive, Biodegradable Protease, amylase, lipase, &cellulase, surfactant, stabilizer,"
+    ]
+  },
+  {
+    "id": "hospital-hospital-surface-disinfectants-cleaners-sanisurf-pro-5l",
+    "slug": "hospital-surface-disinfectants-cleaners-sanisurf-pro-5l",
+    "shop": "hospital-services",
+    "name": "SANISURF PRO 5L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Non-ionic Surfactant, drying agents, pH adjusters, deionized water. A hospital-grade disinfectant concentrate for cleaning and disinfecting large surface areas such as hospital floors, corridors, and public spaces",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ebb126a9f.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ebb126a9f.png",
+        "title": "SANISURF PRO 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ebb12a1c5.png",
+        "title": "SANISURF PRO 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ebb12cb21.png",
+        "title": "SANISURF PRO 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ebb12efdc.png",
+        "title": "SANISURF PRO 5L"
+      }
+    ],
+    "tags": [
+      "hospital-surface-disinfectants-cleaners",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-surface-disinfectants-cleaners",
+    "highlights": [
+      "QAC, Non-ionic Surfactant, drying agents, pH adjusters, deionized water.",
+      "A hospital-grade disinfectant concentrate for cleaning and disinfecting large surface areas such as hospital floors, corridors, and public spaces"
+    ]
+  },
+  {
+    "id": "hospital-hospital-surface-disinfectants-cleaners-sanisurf-hld-5l",
+    "slug": "hospital-surface-disinfectants-cleaners-sanisurf-hld-5l",
+    "shop": "hospital-services",
+    "name": "SANISURF HLD 5L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "QAC, Alcohol, Aldehyde, , Non-ionic Surfactant, drying agents, pH adjusters, deionized water A Powerful High-Level Hospital Disinfectant Cleaner designed for high-risk hospital areas and high- touch surfaces, delivering rapid microbial control and effective cleaning.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ec5235dcd.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ec5235dcd.png",
+        "title": "SANISURF HLD 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ec5237deb.png",
+        "title": "SANISURF HLD 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ec5239944.png",
+        "title": "SANISURF HLD 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ec523b4a4.png",
+        "title": "SANISURF HLD 5L"
+      }
+    ],
+    "tags": [
+      "hospital-surface-disinfectants-cleaners",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-surface-disinfectants-cleaners",
+    "highlights": [
+      "QAC, Alcohol, Aldehyde, , Non-ionic Surfactant, drying agents, pH adjusters, deionized water A Powerful High-Level Hospital Disinfectant Cleaner designed for high-risk hospital areas and high- touch surfaces, delivering rapid microbial control and effective cleaning."
+    ]
+  },
+  {
+    "id": "hospital-hospital-surface-disinfectants-cleaners-safeox-sluice-biofilm-cleaner-5l",
+    "slug": "hospital-surface-disinfectants-cleaners-safeox-sluice-biofilm-cleaner-5l",
+    "shop": "hospital-services",
+    "name": "SAFEOX SLUICE & BIOFILM CLEANER 5L",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Oxidizing Environmental Cleaning Technology Powered by a peroxide-based oxidizing system designed for high-risk hospital utility areas. Helps reduce chlorine odor burden and surface damage associated with traditional bleach systems.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82edf7dbf95.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82edf7dbf95.png",
+        "title": "SAFEOX SLUICE & BIOFILM CLEANER 5L"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82edf7dec34.png",
+        "title": "SAFEOX SLUICE & BIOFILM CLEANER 5L"
+      }
+    ],
+    "tags": [
+      "hospital-surface-disinfectants-cleaners",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-surface-disinfectants-cleaners",
+    "highlights": [
+      "Oxidizing Environmental Cleaning Technology Powered by a peroxide-based oxidizing system designed for high-risk hospital utility areas.",
+      "Helps reduce chlorine odor burden and surface damage associated with traditional bleach systems."
+    ]
+  },
+  {
+    "id": "hospital-hospital-surface-disinfectants-cleaners-safechlorite-tablets-200-s",
+    "slug": "hospital-surface-disinfectants-cleaners-safechlorite-tablets-200-s",
+    "shop": "hospital-services",
+    "name": "SAFECHLORITE TABLETS 200'S",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Extra Strength Chlorine Disinfectant Tablets NADCC 2g SafeChlorite Tablets are fast- dissolving, they release free available chlorine predominantly as hypochlorous acid (HOCl) delivering powerful, broad-spectrum antimicrobial action with precise and repeatable dosing. Designed as a safer and more reliable alternative to sodium hypochlorite (bleach) for professional use.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ee99bdd76.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ee99bdd76.png",
+        "title": "SAFECHLORITE TABLETS 200'S"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ee99bfe88.png",
+        "title": "SAFECHLORITE TABLETS 200'S"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_6a82ee99c1532.png",
+        "title": "SAFECHLORITE TABLETS 200'S"
+      }
+    ],
+    "tags": [
+      "hospital-surface-disinfectants-cleaners",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/hospital-surface-disinfectants-cleaners",
+    "highlights": [
+      "Extra Strength Chlorine Disinfectant Tablets NADCC 2g SafeChlorite Tablets are fast- dissolving, they release free available chlorine predominantly as hypochlorous acid (HOCl) delivering powerful, broad-spectrum antimicrobial action with precise and repeatable dosing.",
+      "Designed as a safer and more reliable alternative to sodium hypochlorite (bleach) for professional use."
+    ]
+  },
+  {
+    "id": "hospital-wound-care-waterproof-post-operative-dressing",
+    "slug": "wound-care-waterproof-post-operative-dressing",
+    "shop": "hospital-services",
+    "name": "WATERPROOF POST-OPERATIVE DRESSING",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Waterproof Post-Operative Dressings: Superior waterproof antibacterial dressings with absorbent pads, ensuring optimal post-surgery wound protection and accelerated healing. PHARMAPORE PU 10x35 cm PHARMAPORE PU 10x30 cm PHARMAPORE PU 10x25 cm PHARMAPORE PU 10x20 cm PHARMAPORE PU 10x15 cm PHARMAPORE PU 10x10 cm PHARMAPORE PU 8x15 cm PHARMAPORE PU 8x10 cm PHARMAPORE PU 7x5 cm",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc25a82c106.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc25a82c106.jpg",
+        "title": "WATERPROOF POST-OPERATIVE DRESSING"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc25c61f1d6.jpg",
+        "title": "WATERPROOF POST-OPERATIVE DRESSING"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2688c2c0e.jpg",
+        "title": "WATERPROOF POST-OPERATIVE DRESSING"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc269b9b1f4.jpg",
+        "title": "WATERPROOF POST-OPERATIVE DRESSING"
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "Waterproof Post-Operative Dressings: Superior waterproof antibacterial dressings with absorbent pads, ensuring optimal post-surgery wound protection and accelerated healing.",
+      "PHARMAPORE PU 10x35 cm PHARMAPORE PU 10x30 cm PHARMAPORE PU 10x25 cm PHARMAPORE PU 10x20 cm PHARMAPORE PU 10x15 cm PHARMAPORE PU 10x10 cm PHARMAPORE PU 8x15 cm PHARMAPORE PU 8x10 cm PHARMAPORE PU 7x5 cm"
+    ]
+  },
+  {
+    "id": "hospital-wound-care-non-woven-post-operative-dressing",
+    "slug": "wound-care-non-woven-post-operative-dressing",
+    "shop": "hospital-services",
+    "name": "NON-WOVEN POST-OPERATIVE DRESSING.",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Reliable non-woven adherent wound dressings designed for secure and comfortable post-operative care, reducing infection risks. PHARMAPORE 10x25 cm PHARMAPORE 8x10 cm PHARMAPORE 7x5 cm",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc27cf34a0d.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc27cf34a0d.jpg",
+        "title": "NON-WOVEN POST-OPERATIVE DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc27cf40962.jpg",
+        "title": "NON-WOVEN POST-OPERATIVE DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2841a33e0.jpg",
+        "title": "NON-WOVEN POST-OPERATIVE DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc284fd53e8.jpg",
+        "title": "NON-WOVEN POST-OPERATIVE DRESSING."
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "Reliable non-woven adherent wound dressings designed for secure and comfortable post-operative care, reducing infection risks.",
+      "PHARMAPORE 10x25 cm PHARMAPORE 8x10 cm PHARMAPORE 7x5 cm"
+    ]
+  },
+  {
+    "id": "hospital-wound-care-transparent-iv-cannula-dressing",
+    "slug": "wound-care-transparent-iv-cannula-dressing",
+    "shop": "hospital-services",
+    "name": "TRANSPARENT IV CANNULA DRESSING.",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Transparent IV cannula dressings offering excellent securement and breathability, ideal for maintaining cannula site integrity. Transparent IV Cannula Dressing PU IV FS 9x7 cm Transparent IV Cannula Dressing PU IV FS 5x5.7 cm Transparent IV Cannula Dressing PU IV FS 7x6 cm",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2938497b4.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2938497b4.jpg",
+        "title": "TRANSPARENT IV CANNULA DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc293832f28.jpg",
+        "title": "TRANSPARENT IV CANNULA DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc29380e3b0.png",
+        "title": "TRANSPARENT IV CANNULA DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2a13e2832.jpg",
+        "title": "TRANSPARENT IV CANNULA DRESSING."
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2a21cd84b.jpg",
+        "title": "TRANSPARENT IV CANNULA DRESSING."
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "Transparent IV cannula dressings offering excellent securement and breathability, ideal for maintaining cannula site integrity.",
+      "Transparent IV Cannula Dressing PU IV FS 9x7 cm Transparent IV Cannula Dressing PU IV FS 5x5.7 cm Transparent IV Cannula Dressing PU IV FS 7x6 cm"
+    ]
+  },
+  {
+    "id": "hospital-wound-care-medical-adhesive-tapes",
+    "slug": "wound-care-medical-adhesive-tapes",
+    "shop": "hospital-services",
+    "name": "MEDICAL ADHESIVE TAPES",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "High-quality surgical tapes that provide reliable dressing and device securement, essential for medical and surgical applications. AIROPLAST 1.25 cm x 4.5 m (Similar to Transpore 1/2\"x 5 yards) AIROPLAST 2.5 cm x 4.5 m (Similar to Transpore 1\"x 5 yards) AIROPLAST 5 cm x 4.5 m (Similar to Transpore 1\"x 5 yards) AIROPLAST 7.5 cm x 4.5 m (Similar to Transpore 1\"x 5 yards) PHARMAMED 2.5 cm x 4.5 m (Dressing and Device Securement tape - Size 1”) PHARMAMED 5 cm x 4.5 m (Dressing and Device Securement tape - Size 2”) PHARMAMED 7.5 cm x 4.5 m (Dressing and Device Securement tape - Size 3”)",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2bb930233.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2bb930233.png",
+        "title": "MEDICAL ADHESIVE TAPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2bba25528.jpg",
+        "title": "MEDICAL ADHESIVE TAPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2bba4b541.jpg",
+        "title": "MEDICAL ADHESIVE TAPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2c9c4ead9.jpg",
+        "title": "MEDICAL ADHESIVE TAPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2cb1a13ed.jpg",
+        "title": "MEDICAL ADHESIVE TAPES"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2cb1e81db.jpg",
+        "title": "MEDICAL ADHESIVE TAPES"
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "High-quality surgical tapes that provide reliable dressing and device securement, essential for medical and surgical applications.",
+      "AIROPLAST 1.25 cm x 4.5 m (Similar to Transpore 1/2\"x 5 yards) AIROPLAST 2.5 cm x 4.5 m (Similar to Transpore 1\"x 5 yards) AIROPLAST 5 cm x 4.5 m (Similar to Transpore 1\"x 5 yards) AIROPLAST 7.5 cm x 4.5 m (Similar to Transpore 1\"x 5 yards) PHARMAMED 2.5 cm x 4.5 m (Dressing and Device Securement tape - Size 1”) PHARMAMED 5 cm x 4.5 m (Dressing and Device Securement tape - Size 2”) PHARMAMED 7.5 cm x 4.5 m (Dressing and Device Securement tape - Size 3”)"
+    ]
+  },
+  {
+    "id": "hospital-wound-care-gauze-dressings",
+    "slug": "wound-care-gauze-dressings",
+    "shop": "hospital-services",
+    "name": "GAUZE DRESSINGS",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Versatile paraffin gauze dressings with chlorhexidine and povidone options, delivering antimicrobial protection for various wound types. Paraffin Gauze Dressing 10x10 cm (Box of 10) Paraffin Gauze Dressing 10x40 cm (Box of 10) Pharmatull Plus Paraffin Gauze Dressing with Chlorhexidine 10x10 cm (Box of 10) Pharmatull Plus Paraffin Gauze Dressing with Chlorhexidine 10x20 cm (Box of 10) Pharmatull Plus Paraffin Gauze Dressing with Chlorhexidine 10x40 cm (Box of 10) Pharmatull Povi Gauze Paraffin Gauze Dressing with Povidone 10x10 cm (Box of 10)",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2d29e512a.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2d29e512a.jpg",
+        "title": "GAUZE DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2d37b8a82.jpg",
+        "title": "GAUZE DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2e0a94be3.png",
+        "title": "GAUZE DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2e0c03611.png",
+        "title": "GAUZE DRESSINGS"
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "Versatile paraffin gauze dressings with chlorhexidine and povidone options, delivering antimicrobial protection for various wound types.",
+      "Paraffin Gauze Dressing 10x10 cm (Box of 10) Paraffin Gauze Dressing 10x40 cm (Box of 10) Pharmatull Plus Paraffin Gauze Dressing with Chlorhexidine 10x10 cm (Box of 10) Pharmatull Plus Paraffin Gauze Dressing with Chlorhexidine 10x20 cm (Box of 10) Pharmatull Plus Paraffin Gauze Dressing with Chlorhexidine 10x40 cm (Box of 10) Pharmatull Povi Gauze Paraffin Gauze Dressing with Povidone 10x10 cm (Box of 10)"
+    ]
+  },
+  {
+    "id": "hospital-wound-care-primary-absorbent-pad-dressings",
+    "slug": "wound-care-primary-absorbent-pad-dressings",
+    "shop": "hospital-services",
+    "name": "PRIMARY ABSORBENT PAD DRESSINGS",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Non-adherent absorbent sterile dressings, available with silver impregnation, for effective wound exudate management and infection prevention. PHARMAPAD 10x10 cm (Similar to Melolin) PHARMAPAD 10x20 cm (Similar to Melolin) PHARMAPAD 20x20 cm (Similar to Melolin) PHARMAPAD Silver 10x10 cm (Hydrophilic 1% Silver Impregnated) PHARMAPAD Silver 20x20 cm (Hydrophilic 1% Silver Impregnated)",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2efa54181.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2efa54181.png",
+        "title": "PRIMARY ABSORBENT PAD DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2f1335a61.png",
+        "title": "PRIMARY ABSORBENT PAD DRESSINGS"
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "Non-adherent absorbent sterile dressings, available with silver impregnation, for effective wound exudate management and infection prevention.",
+      "PHARMAPAD 10x10 cm (Similar to Melolin) PHARMAPAD 10x20 cm (Similar to Melolin) PHARMAPAD 20x20 cm (Similar to Melolin) PHARMAPAD Silver 10x10 cm (Hydrophilic 1% Silver Impregnated) PHARMAPAD Silver 20x20 cm (Hydrophilic 1% Silver Impregnated)"
+    ]
+  },
+  {
+    "id": "hospital-wound-care-specialty-dressings",
+    "slug": "wound-care-specialty-dressings",
+    "shop": "hospital-services",
+    "name": "SPECIALTY DRESSINGS",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Advanced specialty dressings, including hydrocolloid, charcoal, and silver hydrofiber options, tailored for complex wound care needs. PHARMAPAD Carbon 10x10 cm (Charcoal Impregnated, Box of 10) Pharmacoll Thick 15x15 cm (Hydrocolloid Protective Sheets, Box of 10) Pharmacoll Thick 20x20 cm (Hydrocolloid Protective Sheets, Box of 10) Fibrosal Ag 10x10 cm (Hydrofibre with silver sheet, Box of 10) Fibrosal Ag 20x30 cm (Hydrofibre with silver sheet, Box of 10)",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2fe1606f6.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2fe1606f6.png",
+        "title": "SPECIALTY DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc2fe1608f6.png",
+        "title": "SPECIALTY DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc32317bbb6.png",
+        "title": "SPECIALTY DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc3231e16f5.png",
+        "title": "SPECIALTY DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc332abda57.png",
+        "title": "SPECIALTY DRESSINGS"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66cc332b0109e.png",
+        "title": "SPECIALTY DRESSINGS"
+      }
+    ],
+    "tags": [
+      "wound-care",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/wound-care",
+    "highlights": [
+      "Advanced specialty dressings, including hydrocolloid, charcoal, and silver hydrofiber options, tailored for complex wound care needs.",
+      "PHARMAPAD Carbon 10x10 cm (Charcoal Impregnated, Box of 10) Pharmacoll Thick 15x15 cm (Hydrocolloid Protective Sheets, Box of 10) Pharmacoll Thick 20x20 cm (Hydrocolloid Protective Sheets, Box of 10) Fibrosal Ag 10x10 cm (Hydrofibre with silver sheet, Box of 10) Fibrosal Ag 20x30 cm (Hydrofibre with silver sheet, Box of 10)"
+    ]
+  },
+  {
+    "id": "hospital-antiseptics-methylsafe",
+    "slug": "antiseptics-methylsafe",
+    "shop": "hospital-services",
+    "name": "METHYLSAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "70% Methylated spirit",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644ddfebeea1.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644ddfebeea1.png",
+        "title": "METHYLSAFE"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dd8e559c1.png",
+        "title": "METHYLSAFE"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dd8e2ad8e.png",
+        "title": "METHYLSAFE"
+      }
+    ],
+    "tags": [
+      "antiseptics",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/antiseptics",
+    "highlights": [
+      "70% Methylated spirit"
+    ]
+  },
+  {
+    "id": "hospital-antiseptics-povisafe",
+    "slug": "antiseptics-povisafe",
+    "shop": "hospital-services",
+    "name": "POVISAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Povidone Iodine 10% w/v",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dfe18c532.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dfe18c532.png",
+        "title": "POVISAFE"
+      }
+    ],
+    "tags": [
+      "antiseptics",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/antiseptics",
+    "highlights": [
+      "Povidone Iodine 10% w/v"
+    ]
+  },
+  {
+    "id": "hospital-antiseptics-povisafe-scrub",
+    "slug": "antiseptics-povisafe-scrub",
+    "shop": "hospital-services",
+    "name": "POVISAFE SCRUB",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Povidone Iodine 7.5% w/v Surgical Scrub",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dfd7705b1.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dfd7705b1.png",
+        "title": "POVISAFE SCRUB"
+      }
+    ],
+    "tags": [
+      "antiseptics",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/antiseptics",
+    "highlights": [
+      "Povidone Iodine 7.5% w/v Surgical Scrub"
+    ]
+  },
+  {
+    "id": "hospital-antiseptics-safeperox",
+    "slug": "antiseptics-safeperox",
+    "shop": "hospital-services",
+    "name": "SAFEPEROX",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Hydrogen Peroxide 6% w/v 20 vols stabilized",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644df34d9250.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644df34d9250.png",
+        "title": "SAFEPEROX"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644df33b8a12.png",
+        "title": "SAFEPEROX"
+      }
+    ],
+    "tags": [
+      "antiseptics",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/antiseptics",
+    "highlights": [
+      "Hydrogen Peroxide 6% w/v 20 vols stabilized"
+    ]
+  },
+  {
+    "id": "hospital-antiseptics-surgisafe",
+    "slug": "antiseptics-surgisafe",
+    "shop": "hospital-services",
+    "name": "SURGISAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "70% Surgcial Spirit",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644ded1657d7.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644ded1657d7.png",
+        "title": "SURGISAFE"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644ded16407d.png",
+        "title": "SURGISAFE"
+      }
+    ],
+    "tags": [
+      "antiseptics",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/antiseptics",
+    "highlights": [
+      "70% Surgcial Spirit"
+    ]
+  },
+  {
+    "id": "hospital-antiseptics-xylensafe",
+    "slug": "antiseptics-xylensafe",
+    "shop": "hospital-services",
+    "name": "XYLENSAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Chloroxylenol 4.8%",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dafba343f.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644dafba343f.png",
+        "title": "XYLENSAFE"
+      }
+    ],
+    "tags": [
+      "antiseptics",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/antiseptics",
+    "highlights": [
+      "Chloroxylenol 4.8%"
+    ]
+  },
+  {
+    "id": "hospital-vascular-access-icu-central-venous-catheter-kits",
+    "slug": "vascular-access-icu-central-venous-catheter-kits",
+    "shop": "hospital-services",
+    "name": "CENTRAL VENOUS CATHETER KITS",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "DUAL LUMEN CVC 4Fr 10cm; CVC 4Fr 8cm; CVC 5Fr 10 cm; TRIPLE LUMEN CVC 5Fr 13cm; CENTRAL VENOUS CATHETER KIT 5.5FR 13CM",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644e52b13c8e.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644e52b13c8e.png",
+        "title": "CENTRAL VENOUS CATHETER KITS"
+      }
+    ],
+    "tags": [
+      "vascular-access-icu",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/vascular-access-icu",
+    "highlights": [
+      "DUAL LUMEN CVC 4Fr 10cm; CVC 4Fr 8cm; CVC 5Fr 10 cm; TRIPLE LUMEN CVC 5Fr 13cm; CENTRAL VENOUS CATHETER KIT 5.5FR 13CM"
+    ]
+  },
+  {
+    "id": "hospital-vascular-access-icu-plasmart-600-plasma-filters",
+    "slug": "vascular-access-icu-plasmart-600-plasma-filters",
+    "shop": "hospital-services",
+    "name": "PLASMART 600 PLASMA FILTERS",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "VersatileTM-PES is the new MEDICA hollow fiber membrane specially developed for plasma separation, it is a polyethersulfone membrane which is used for plasmapheresis and blood donation. The asymmetric structure of VersatileTM-PES offers excellent filtration performances. VersatileTM-PES MEDICA membrane has been designed to obtain: • An optimized diameter and wall thickness to ensure a remarkable fiber mechanical resistance and the highest filtering surface in the minimum space; • Very smooth internal membrane surface, ensures less damage to red blood cells in the blood stream and minimizes hemolysis risk. VersatileTM-PES is a trade mark of MEDICA S.p.A. • An optimized membrane cut off resulting in the possibility to use a significant TMP value: • A high separation performances, in term of plasma proteins crossing the membrane (over 90%); Medica guarantees a maximum TMP of 100 mmHg without any hemolysis risk.",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6644e5739521f.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6644e5739521f.png",
+        "title": "PLASMART 600 PLASMA FILTERS"
+      }
+    ],
+    "tags": [
+      "vascular-access-icu",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/vascular-access-icu",
+    "highlights": [
+      "VersatileTM-PES is the new MEDICA hollow fiber membrane specially developed for plasma separation, it is a polyethersulfone membrane which is used for plasmapheresis and blood donation.",
+      "The asymmetric structure of VersatileTM-PES offers excellent filtration performances.",
+      "VersatileTM-PES MEDICA membrane has been designed to obtain: • An optimized diameter and wall thickness to ensure a remarkable fiber mechanical resistance and the highest filtering surface in the minimum space; • Very smooth internal membrane surface, ensures less damage to red blood cells in the blood stream and minimizes hemolysis risk.",
+      "VersatileTM-PES is a trade mark of MEDICA S.p.A. • An optimized membrane cut off resulting in the possibility to use a significant TMP value: • A high separation performances, in term of plasma proteins crossing the membrane (over 90%); Medica guarantees a maximum TMP of 100 mmHg without any hemolysis risk."
+    ]
+  },
+  {
+    "id": "hospital-vascular-access-icu-target-i-port-cvp-port-size-9-6fr-chemoport",
+    "slug": "vascular-access-icu-target-i-port-cvp-port-size-9-6fr-chemoport",
+    "shop": "hospital-services",
+    "name": "TARGET-I PORT CVP PORT SIZE 9.6FR CHEMOPORT",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "ARGET Ports –family of power Injectable ports for repeated treatments like chemotherapy and Compatible with C.T. The TARGET ports are constructed of a MRI compatible, lightweight engineering plastic that allows up to 5cc/sec power injection of contrast media for CECT scans. Key features A) TARGET–I IMPLANTABLE C.T PORT – ( FOR ADULT PATIENT) INTERMEDIATE SIZE PORT WITH 9.6F SILICON CATHETER IDEAL FOR ADULT PATIENT PORTS ARE APPROVED FOR BOTH CECT INJECTION ( UP TO 5CC/SEC AT 300PSI) AND INFUSION THERAPY LARGE SEPTUM WITH RAISED RIM – ITS EASY TO PALPATE AND PROVIDES EASY ACCESS DURING NEEDLE INSERTION SILICON –FILLED SUTURE HOLES- REDUCE THE RISK OF TISSUE IN GROWTH AND FACILITATE PORT REMOVAL UNIQUE PRINTING ALLOWS “CT” TO BE VISIBLE UNDER X –RAY SET CONTAIN : CT Implantable Port with attachable catheter – 1 unit Catheter Locks – 1unit Introducer Needle .18g x 7cm- 1 unit Nitinol Guide wire with advancer ( 0.035 x60cm ), dual ended , J tip Peelable Introducer with dilator Tunneler Huber Needle -22G Blunt tip Needle Syringe -10cc Scalpel Port IFU Patient Id sticker",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645b87384ec7.jpg",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645b87384ec7.jpg",
+        "title": "TARGET-I PORT CVP PORT SIZE 9.6FR CHEMOPORT"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645bf9be80e4.png",
+        "title": "TARGET-I PORT CVP PORT SIZE 9.6FR CHEMOPORT"
+      }
+    ],
+    "tags": [
+      "vascular-access-icu",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/vascular-access-icu",
+    "highlights": [
+      "ARGET Ports –family of power Injectable ports for repeated treatments like chemotherapy and Compatible with C.T.",
+      "The TARGET ports are constructed of a MRI compatible, lightweight engineering plastic that allows up to 5cc/sec power injection of contrast media for CECT scans.",
+      "Key features A) TARGET–I IMPLANTABLE C.T PORT – ( FOR ADULT PATIENT) INTERMEDIATE SIZE PORT WITH 9.6F SILICON CATHETER IDEAL FOR ADULT PATIENT PORTS ARE APPROVED FOR BOTH CECT INJECTION ( UP TO 5CC/SEC AT 300PSI) AND INFUSION THERAPY LARGE SEPTUM WITH RAISED RIM – ITS EASY TO PALPATE AND PROVIDES EASY ACCESS DURING NEEDLE INSERTION SILICON –FILLED SUTURE HOLES- REDUCE THE RISK OF TISSUE IN GROWTH AND FACILITATE PORT REMOVAL UNIQUE PRINTING ALLOWS “CT” TO BE VISIBLE UNDER X –RAY SET CONTAIN : CT Implantable Port with attachable catheter – 1 unit Catheter Locks – 1unit Introducer Needle .18g x 7cm- 1 unit Nitinol Guide wire with advancer ( 0.035 x60cm ), dual ended , J tip Peelable Introducer with dilator Tunneler Huber Needle -22G Blunt tip Needle Syringe -10cc Scalpel Port IFU Patient Id sticker"
+    ]
+  },
+  {
+    "id": "hospital-vascular-access-icu-taxol-infusion-sets",
+    "slug": "vascular-access-icu-taxol-infusion-sets",
+    "shop": "hospital-services",
+    "name": "TAXOL INFUSION SETS",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Antineoplastic drugs used in cancer treatment should be prepared, administered and disposed under special conditions due to their toxic effects. Administration of the compounded drugs at the right speed and at the right dose is extremely important for the effectiveness of the treatment. ONCOERA® Oncology Infusion Sets are the safest solution used in chemotherapy administration and prioritizing patient comfort. Sets contain needle-free connectors that ensure the continuity of the closed system. Supports closed system. Protects compounded drug, personnel, and environment. UV protected set options are available. Set options with 0.22 micron filters are available, for drugs containing Paclitaxel. Integrated valve options are available to prevent free flow. Removes particles from the system with a 15 µm particle filter in the drip chamber. Multiple infusions of fluids can be done quickly and safely through a single set. Reduces the workload significantly and saves time and cost. DEHP-Free",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645bf26edf18.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645bf26edf18.png",
+        "title": "TAXOL INFUSION SETS"
+      }
+    ],
+    "tags": [
+      "vascular-access-icu",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/vascular-access-icu",
+    "highlights": [
+      "Antineoplastic drugs used in cancer treatment should be prepared, administered and disposed under special conditions due to their toxic effects.",
+      "Administration of the compounded drugs at the right speed and at the right dose is extremely important for the effectiveness of the treatment.",
+      "ONCOERA® Oncology Infusion Sets are the safest solution used in chemotherapy administration and prioritizing patient comfort.",
+      "Sets contain needle-free connectors that ensure the continuity of the closed system.",
+      "Supports closed system.",
+      "Protects compounded drug, personnel, and environment.",
+      "UV protected set options are available.",
+      "Set options with 0.22 micron filters are available, for drugs containing Paclitaxel.",
+      "Integrated valve options are available to prevent free flow.",
+      "Removes particles from the system with a 15 µm particle filter in the drip chamber.",
+      "Multiple infusions of fluids can be done quickly and safely through a single set.",
+      "Reduces the workload significantly and saves time and cost."
+    ]
+  },
+  {
+    "id": "hospital-liquids-gels-soaps-hisept-enzomedic-17",
+    "slug": "liquids-gels-soaps-hisept-enzomedic-17",
+    "shop": "hospital-services",
+    "name": "HISEPT ENZOMEDIC 17",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Dual enzymatic cleaner for endoscopes & surgical instruments Dual enzymatic cleaner: Protease (subtilisin) & Amylase",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0c58064ed.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0c58064ed.png",
+        "title": "HISEPT ENZOMEDIC 17"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0ca0e3082.jpg",
+        "title": "HISEPT ENZOMEDIC 17"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0cb73c05a.jpg",
+        "title": "HISEPT ENZOMEDIC 17"
+      }
+    ],
+    "tags": [
+      "liquids-gels-soaps",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/liquids-gels-soaps",
+    "highlights": [
+      "Dual enzymatic cleaner for endoscopes & surgical instruments Dual enzymatic cleaner: Protease (subtilisin) & Amylase"
+    ]
+  },
+  {
+    "id": "hospital-liquids-gels-soaps-puresafe",
+    "slug": "liquids-gels-soaps-puresafe",
+    "shop": "hospital-services",
+    "name": "PURESAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Deionised purified water with conductivity less than 2",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645caddc73b4.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645caddc73b4.png",
+        "title": "PURESAFE"
+      }
+    ],
+    "tags": [
+      "liquids-gels-soaps",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/liquids-gels-soaps",
+    "highlights": [
+      "Deionised purified water with conductivity less than 2"
+    ]
+  },
+  {
+    "id": "hospital-liquids-gels-soaps-hisept-instru",
+    "slug": "liquids-gels-soaps-hisept-instru",
+    "shop": "hospital-services",
+    "name": "HISEPT INSTRU",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Concentrated disinfectant for critical medical and dental instruments before sterilization Active Ingredients: Polyhexamethylene biguanide hydrochloride, Didecydimethyl ammonium chloride",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0bbc7d046.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0bbc7d046.png",
+        "title": "HISEPT INSTRU"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0beb1079f.jpg",
+        "title": "HISEPT INSTRU"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/2000_66bb0bec093fe.jpg",
+        "title": "HISEPT INSTRU"
+      }
+    ],
+    "tags": [
+      "liquids-gels-soaps",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/liquids-gels-soaps",
+    "highlights": [
+      "Concentrated disinfectant for critical medical and dental instruments before sterilization Active Ingredients: Polyhexamethylene biguanide hydrochloride, Didecydimethyl ammonium chloride"
+    ]
+  },
+  {
+    "id": "hospital-liquids-gels-soaps-detergesafe",
+    "slug": "liquids-gels-soaps-detergesafe",
+    "shop": "hospital-services",
+    "name": "DETERGESAFE",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Concentrated Thick Multipurpose Detergent for Hospital use",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cb94de002.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cb94de002.png",
+        "title": "DETERGESAFE"
+      }
+    ],
+    "tags": [
+      "liquids-gels-soaps",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/liquids-gels-soaps",
+    "highlights": [
+      "Concentrated Thick Multipurpose Detergent for Hospital use"
+    ]
+  },
+  {
+    "id": "hospital-liquids-gels-soaps-safesoap",
+    "slug": "liquids-gels-soaps-safesoap",
+    "shop": "hospital-services",
+    "name": "SAFESOAP",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "Thick Antibacterial Handwash",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cc04d322b.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cc04d322b.png",
+        "title": "SAFESOAP"
+      },
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cc0548bd4.png",
+        "title": "SAFESOAP"
+      }
+    ],
+    "tags": [
+      "liquids-gels-soaps",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/liquids-gels-soaps",
+    "highlights": [
+      "Thick Antibacterial Handwash"
+    ]
+  },
+  {
+    "id": "hospital-liquids-gels-soaps-safesanitizer",
+    "slug": "liquids-gels-soaps-safesanitizer",
+    "shop": "hospital-services",
+    "name": "SAFESANITIZER",
+    "kind": "product",
+    "unitLabel": "Contact for pricing",
+    "price": 0,
+    "currency": "KES",
+    "description": "70% Alcohol hand rub",
+    "image": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cc758250a.png",
+    "imageGallery": [
+      {
+        "url": "https://images.cdn-files-a.com/uploads/7631520/2000_6645cc758250a.png",
+        "title": "SAFESANITIZER"
+      }
+    ],
+    "tags": [
+      "liquids-gels-soaps",
+      "quote-request"
+    ],
+    "stockStatus": "quote",
+    "domain": "hospital",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/hospital/liquids-gels-soaps",
+    "highlights": [
+      "70% Alcohol hand rub"
     ]
   }
 ]
-

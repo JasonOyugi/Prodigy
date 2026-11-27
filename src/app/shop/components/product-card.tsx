@@ -42,7 +42,7 @@ export function ProductCard({
             variant={item.stockStatus === "in-stock" ? "default" : "secondary"}
             className="shrink-0 bg-white/90 text-slate-900 backdrop-blur"
           >
-            {item.stockStatus === "quote" ? "Quote" : item.stockStatus}
+            {item.stockStatus === "quote" ? item.price > 0 ? "Check availability" : "Quote" : item.stockStatus}
           </Badge>
         </div>
       </div>
@@ -69,7 +69,7 @@ export function ProductCard({
         </div>
 
         <div className="text-2xl font-semibold text-white">
-          {formatCurrency(item.price, item.currency)}
+          {item.stockStatus === "quote" && item.price <= 0 ? "Contact for a quote" : formatCurrency(item.price, item.currency)}
         </div>
       </CardContent>
 

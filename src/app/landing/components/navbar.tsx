@@ -23,7 +23,6 @@ const navigationItems = [
   { name: "Home", href: "#hero" },
   { name: "About", href: "#about" },
   { name: "Care", href: "#features" },
-  { name: "Team", href: "#team" },
   { name: "Contact", href: "#contact" },
 ] as const
 
@@ -87,8 +86,7 @@ export function LandingNavbar() {
             href="#hero"
             className="flex items-center space-x-2 cursor-pointer"
           >
-            <Logo size={32} />
-            <span className="font-bold">Prodigy</span>
+            <Logo variant="wordmark" size={36} />
           </a>
         </div>
 
@@ -152,10 +150,10 @@ export function LandingNavbar() {
               {/* Header */}
               <SheetHeader className="space-y-0 p-4 pb-2 border-b">
                 <div className="flex items-center gap-2">
-                  <div className="p-2 rounded-lg">
-                    <Logo size={16} />
+                  <div className="p-1">
+                    <Logo variant="wordmark" size={26} />
                   </div>
-                  <SheetTitle className="text-sm">Prodigy</SheetTitle>
+                  <SheetTitle className="sr-only">Prodigy Healthcare</SheetTitle>
 
                   <div className="ml-auto flex items-center gap-2">
                     <Button

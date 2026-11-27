@@ -1,172 +1,3961 @@
 [
   {
-    "id": "wellness-multivitamin-001",
-    "slug": "daily-multivitamin",
+    "id": "wellness-salicylic-acid-refreshing-acne-soap",
+    "slug": "salicylic-acid-refreshing-acne-soap",
     "shop": "wellness-products",
-    "name": "Daily Multivitamin Complex",
+    "name": "Salicylic Acid Refreshing Acne Soap",
     "kind": "product",
-    "unitLabel": "per bottle",
-    "price": 18.99,
-    "currency": "USD",
-    "description": "A balanced daily multivitamin supporting energy, immunity, and general wellbeing.",
-    "image": "/products/daily-multivitamin.png",
+    "unitLabel": "per item",
+    "price": 600.0,
+    "currency": "KES",
+    "description": "Salicylic Acid Refreshing Acne Soap helps unclog pores and reduce breakouts for clearer-looking skin. Use daily on face or body to remove excess oil and impurities. A cost-effective cleansing bar for consistent acne-care results at home.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eb65d4d5f.png",
     "imageGallery": [
-      { "url": "/products/daily-multivitamin.png", "title": "Daily Multivitamin Complex" },
-      { "url": "/nutritionist1.jpg", "title": "Daily nutrition support" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eb65d4d5f.png",
+        "title": "Salicylic Acid Refreshing Acne Soap"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eb65d6b49.png",
+        "title": "Salicylic Acid Refreshing Acne Soap"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eb65d97c6.png",
+        "title": "Salicylic Acid Refreshing Acne Soap"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eb819985a.png",
+        "title": "Salicylic Acid Refreshing Acne Soap"
+      }
     ],
-    "tags": ["featured", "popular", "supplements"],
+    "tags": [
+      "acne-pimples"
+    ],
     "stockStatus": "in-stock",
     "domain": "wellness",
-    "featured": true,
-    "variants": [
-      { "id": "small", "label": "30 capsules", "count": 30, "price": 18.99, "unitLabel": "per 30 capsules" },
-      { "id": "medium", "label": "60 capsules", "count": 60, "price": 32.99, "unitLabel": "per 60 capsules" },
-      { "id": "large", "label": "90 capsules", "count": 90, "price": 45.99, "unitLabel": "per 90 capsules" }
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/salicylic-acid-refreshing-acne-soap",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "What lt ls",
+          "A soap with 1% salicylic acid and centella asiatica that controls oil and helps fight acne.",
+          "Product Benefits",
+          "Cleansing, Anti-Acne, Oil Control",
+          "Skin Type",
+          "Acne-prone, Oily, Dry",
+          "Key ingredients",
+          "Salicylic Acid, Shea Butter, Vitamin E",
+          "Salicylic Acid Refreshing Acne Soap - Deep cleanses and controls oil, purifies pores without irritation. - Fights acne and brightens skin, prevents recurrence at the source. - Soothes and repairs, regulates oil balance.",
+          "Ingredients",
+          "sorbitol solution, sucrose, stearic acid, peg-400, cocamidopropyl betaine, sodium dodecyl sulfate, glycerin, water, lauric acid, sodium hydroxide, trisodium citrate dihydrate, butyrospermum parkii (shea butter), salicylic acid, goat fat, tocopherol"
+        ]
+      }
     ]
   },
   {
-    "id": "wellness-omega3-002",
-    "slug": "omega-3-fish-oil",
+    "id": "wellness-salicylic-acid-refreshing-scrub-cleanser",
+    "slug": "salicylic-acid-refreshing-scrub-cleanser",
     "shop": "wellness-products",
-    "name": "Omega-3 Fish Oil",
+    "name": "Salicylic Acid Refreshing Scrub Cleanser",
     "kind": "product",
-    "unitLabel": "per bottle",
-    "price": 21.5,
-    "currency": "USD",
-    "description": "High-strength omega-3 supplement supporting heart and metabolic health.",
-    "image": "/heartan.jpg",
+    "unitLabel": "per item",
+    "price": 890.0,
+    "currency": "KES",
+    "description": "Achieve a cleaner-looking, more even texture with Salicylic Acid Refreshing Scrub Cleanser. The exfoliating scrub lifts impurities while salicylic acid targets clogged pores. Ideal for oily or acne-prone skin; rinse off for a fresh, shine-controlled finish.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68ed59de5a8.png",
     "imageGallery": [
-      { "url": "/heartan.jpg", "title": "Omega-3 Fish Oil" },
-      { "url": "/diabetic1.jpg", "title": "Heart health support" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68ed59de5a8.png",
+        "title": "Salicylic Acid Refreshing Scrub Cleanser"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68ed59e111f.png",
+        "title": "Salicylic Acid Refreshing Scrub Cleanser"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68ed59e3849.png",
+        "title": "Salicylic Acid Refreshing Scrub Cleanser"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68ed59e5dab.png",
+        "title": "Salicylic Acid Refreshing Scrub Cleanser"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68ed59e819d.png",
+        "title": "Salicylic Acid Refreshing Scrub Cleanser"
+      }
     ],
-    "tags": ["featured", "supplements"],
+    "tags": [
+      "acne-pimples"
+    ],
     "stockStatus": "in-stock",
     "domain": "wellness",
-    "featured": true
-  },
-  {
-    "id": "wellness-vitaminc-serum-003",
-    "slug": "vitamin-c-serum",
-    "shop": "wellness-products",
-    "name": "Vitamin C Brightening Serum",
-    "kind": "product",
-    "unitLabel": "per bottle",
-    "price": 24.0,
-    "currency": "USD",
-    "description": "A lightweight facial serum formulated to brighten and even out skin tone.",
-    "image": "/skin2.jpg",
-    "imageGallery": [
-      { "url": "/skin2.jpg", "title": "Vitamin C Brightening Serum" },
-      { "url": "/skin1.jpg", "title": "Brightening skincare routine" }
-    ],
-    "tags": ["new", "skincare"],
-    "stockStatus": "in-stock",
-    "domain": "wellness",
-    "featured": false
-  },
-  {
-    "id": "wellness-moisturizer-004",
-    "slug": "hydrating-daily-moisturizer",
-    "shop": "wellness-products",
-    "name": "Hydrating Daily Moisturizer",
-    "kind": "product",
-    "unitLabel": "per jar",
-    "price": 19.5,
-    "currency": "USD",
-    "description": "Everyday facial moisturizer for all skin types, formulated with ceramides and hyaluronic acid.",
-    "image": "/products/moisturizer-main.png",
-    "imageGallery": [
-      { "url": "/products/moisturizer-main.png", "title": "Hydrating Daily Moisturizer" },
-      { "url": "/products/moisturizer-1.jpg", "title": "Nuage Ceramide moisturizer" }
-    ],
-    "tags": ["new", "skincare"],
-    "stockStatus": "in-stock",
-    "domain": "wellness",
-    "featured": false
-  },
-  {
-    "id": "wellness-protein-shake-005",
-    "slug": "meal-replacement-shake",
-    "shop": "wellness-products",
-    "name": "Meal Replacement Shake",
-    "kind": "product",
-    "unitLabel": "per tub",
-    "price": 29.99,
-    "currency": "USD",
-    "description": "A balanced protein shake designed to support healthy weight management goals.",
-    "image": "/products/replace-main.png",
-    "imageGallery": [
-      { "url": "/products/replace-main.png", "title": "Meal Replacement Shake" },
-      { "url": "/products/replace-1.png", "title": "Replace Classic nutritional shake" }
-    ],
-    "tags": ["popular", "weight-management"],
-    "stockStatus": "in-stock",
-    "domain": "wellness",
-    "featured": false
-  },
-  {
-    "id": "wellness-probiotics-006",
-    "slug": "daily-probiotic",
-    "shop": "wellness-products",
-    "name": "Daily Probiotic Blend",
-    "kind": "product",
-    "unitLabel": "per bottle",
-    "price": 22.99,
-    "currency": "USD",
-    "description": "A multi-strain probiotic supporting digestive and metabolic health.",
-    "image": "/mealplan.jpg",
-    "imageGallery": [
-      { "url": "/mealplan.jpg", "title": "Daily Probiotic Blend" },
-      { "url": "/veggie.png", "title": "Digestive wellness nutrition" }
-    ],
-    "tags": ["supplements"],
-    "stockStatus": "in-stock",
-    "domain": "wellness",
-    "featured": false
-  },
-  {
-    "id": "wellness-vitilsi-gel-007",
-    "slug": "vitilsi-gel",
-    "shop": "wellness-products",
-    "name": "Vitilsi Gel",
-    "kind": "product",
-    "unitLabel": "per tube",
-    "price": 24.5,
-    "currency": "USD",
-    "description": "A targeted topical gel from Prodigy Healthcare's skincare range, formulated to even out skin tone and support scar and dark spot management.",
-    "image": "/products/vitilsi-gel.png",
-    "imageGallery": [
-      { "url": "/products/vitilsi-gel.png", "title": "Vitilsi Gel" },
-      { "url": "/skin2.jpg", "title": "Targeted skincare routine" }
-    ],
-    "tags": ["featured", "popular", "skincare"],
-    "stockStatus": "in-stock",
-    "domain": "wellness",
-    "featured": true,
-    "variants": [
-      { "id": "vitilsi-15g", "label": "15g tube", "count": 1, "price": 24.5, "unitLabel": "per 15g tube" },
-      { "id": "vitilsi-40g", "label": "40g tube", "count": 1, "price": 43.0, "unitLabel": "per 40g tube" }
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/salicylic-acid-refreshing-scrub-cleanser",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "What lt ls:",
+          "Multi-action cleanser that gently exfoliates, clears pores, and smooths skin with natural scrub particles and a hydrating formula.",
+          "Product Benefits:",
+          "Cleansing, Acne Care, Exfoliation.",
+          "Skin Type:",
+          "Oily, Dry, Combination",
+          "Key ingredients:",
+          "Salicylic Acid, Niacinamide, Ceramide, Calendula Extract",
+          "-Salicylic Acid Refreshing Scrub Cleanser gently exfoliates, deeply cleanses pores, controls oil, soothes, and brightens skin texture. properties -Formulated with 1% salicylic acid that’s milder than conventional formulas, it effectively removes dead skin cells and unclogs pores without irritation. Leaves skin smoother, clearer, and refreshed."
+        ]
+      }
     ]
   },
   {
-    "id": "wellness-lifegain-008",
-    "slug": "lifegain-nutritional-supplement-shake",
+    "id": "wellness-centella-skin-soothing-serum",
+    "slug": "centella-skin-soothing-serum",
+    "shop": "wellness-products",
+    "name": "Centella Skin Soothing Serum",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 890.0,
+    "currency": "KES",
+    "description": "Centella Skin Soothing Serum calms visible redness and irritation while supporting a healthier-looking skin barrier. Use morning and night after cleansing for fast-absorbing hydration and comfort. Ideal for sensitive skin; great value with daily, gentle performance.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eeeaa7343.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eeeaa7343.png",
+        "title": "Centella Skin Soothing Serum"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eeeaa9895.png",
+        "title": "Centella Skin Soothing Serum"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eeeaaba3b.png",
+        "title": "Centella Skin Soothing Serum"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eeeaae68b.png",
+        "title": "Centella Skin Soothing Serum"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68eeeab03e5.png",
+        "title": "Centella Skin Soothing Serum"
+      }
+    ],
+    "tags": [
+      "acne-pimples"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/centella-skin-soothing-serum",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "What lt ls",
+          "A serum enriched with pure, wild-harvested Centella Asiatica from Madagascar, soothing and repairing the skin while enhancing its overall health and radiance.",
+          "Product Benefits",
+          "Soothing, Hydrating",
+          "Skin Type",
+          "Normal, Sensitive, Combination",
+          "Key ingredients",
+          "Centella Asiatica Extract, Vitamin C, Ceramide",
+          "SKINEVER Centella Skin Soothing Serum deeply soothes acne-prone skin, locks in moisture, protects the skin from damage, improves skin tone, and leaves the skin smoother and more refined. Sustainably sourced from wild Centella Asiatica grown in the pristine, unpolluted environment of Madagascar. Four natural active ingredients from Centella Asiatica: Centella Asiatica extract, Asiaticoside, Madecassic acid, and Asiatic acid. These are compounded and highly purified for enhanced activity, gently soothing the skin and strengthening its natural defense."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-solante-acnes-spf-50-lotion",
+    "slug": "solante-acnes-spf-50-lotion",
+    "shop": "wellness-products",
+    "name": "Solante acnes SPF 50+ Lotion",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3800.0,
+    "currency": "KES",
+    "description": "Keep breakouts and sun damage in check with Solante Acnes SPF 50+ Lotion. High SPF protection helps prevent dark marks from worsening while maintaining a comfortable, matte feel. Apply every morning and reapply outdoors. Reliable everyday acne-friendly sunscreen.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6af4ce4e29f.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6af4ce4e29f.jpg",
+        "title": "Solante acnes SPF 50+ Lotion"
+      }
+    ],
+    "tags": [
+      "acne-pimples",
+      "sunscreen"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/solante-acnes-spf-50-lotion",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "While this special sunscreen protects oily and acne-prone skin at a high level from the harmful sun rays (UVA / UVB), with its special content it helps to protect skin health and to give the skin a healthy and smooth appearance. Oil free, non-comedogenic, hypoallergenic, paraben free, water resistant formula."
+        ]
+      },
+      {
+        "title": "Very High UVA / UVB Protection",
+        "items": [
+          "With its modern and stable filters, it protects the skin from the harmful sun rays (UVA / UVB) very strongly."
+        ]
+      },
+      {
+        "title": "Special Skin Protection",
+        "items": [
+          "This advanced formulation helps to prevent permanent damage to the skin caused by sun rays thanks to its special content, as well as powerful sun protection filters."
+        ]
+      },
+      {
+        "title": "Special Antioxidant Content",
+        "items": [
+          "Solante products are rich in antioxidants. Thanks to this feature, it helps to protect the health of the skin."
+        ]
+      },
+      {
+        "title": "Lactobacillus Ferment",
+        "items": [
+          "Lactobacillus Ferment contained in Solante® helps to protect the skin from the harmful sun rays; thanks to this special ingredient, it offers special benefits to oily and acne-prone skin."
+        ]
+      },
+      {
+        "title": "Highly Moisturizing",
+        "items": [
+          "It moisturizes the skin at an advanced level and helps to meet the daily moisturizing need. It soothes and nourishes the skin. It gives freshness, vitality and silky softness."
+        ]
+      },
+      {
+        "title": "Special for Oily and Acne Prone Skin",
+        "items": [
+          "This special sunscreen product helps to balance the oil production of the skin and open the pores, while protecting oily and acne-prone skin from the sun at a high level. Thus, it supports the protection of skin health and gives to skin healthy and smooth appearance."
+        ]
+      },
+      {
+        "title": "Matting Effect",
+        "items": [
+          "The oil absorbing particles in this product absorb excess oil on the skin and improve the oily appearance of the skin. Provides a clean and healthy skin appearance all day long."
+        ]
+      },
+      {
+        "title": "Perfume Free",
+        "items": [
+          "It can be used safely on all skin types, including sensitive skin. Its special scent is obtained through the herbal extracts it contains."
+        ]
+      },
+      {
+        "title": "Use",
+        "items": [
+          "Apply sunscreen 15 minutes before going out. Since Solante products are produced with superior liposome technology, “long-term” sun protection is provided. However, in accordance with the recommendations of national and international health authorities, it is recommended to apply all sunscreen products every 3-4 hours, especially after physical activities such as excessive sweating, swimming and drying.",
+          "Perfume free.",
+          "Paraben free.",
+          "Safefor marine life and reefs.",
+          "Produced with vegan formula.",
+          "Not tested on animals.",
+          "Dermatologically tested."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-depigmenta-cream",
+    "slug": "depigmenta-cream",
+    "shop": "wellness-products",
+    "name": "Depigmenta® Cream",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3900.0,
+    "currency": "KES",
+    "description": "Depigmenta® Cream offers targeted support for the look of discoloration, helping skin appear brighter and more uniform over time. Apply as part of your evening routine, then follow with moisturizer. Great value for focused spot-correcting care.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f1ec55d27.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f1ec55d27.jpg",
+        "title": "Depigmenta® Cream"
+      }
+    ],
+    "tags": [
+      "anti-dark-spots"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/depigmenta-cream",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-blue-cap-bath-shower-gel-150ml",
+    "slug": "blue-cap-bath-shower-gel-150ml",
+    "shop": "wellness-products",
+    "name": "BLUE-CAP Bath &amp; Shower Gel 150ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3400.0,
+    "currency": "KES",
+    "description": "Gentle and hydrating gel for dry skin. BLUE-CAP Bath &amp; Shower Gel leaves skin feeling nourished and soft.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640add32bb359.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640add32bb359.png",
+        "title": "BLUE-CAP Bath &amp; Shower Gel 150ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/blue-cap-bath-shower-gel-150ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "It is indicated for daily skin hygiene. Reduces itching and eliminates peeling of the skin. Leaves skin hydrated, softer, more elastic and silky. It is indicated as a complement to Blue Cap Lotion and Blue Cap Cream.",
+          "Apply a small amount of product on the body, previously moistened, rubbing until foam is formed. Rinse with plenty of water.",
+          "Avoid contact with the eyes. If this occurs, wash the eyes with plenty of water. Keep out of reach of children.",
+          "Composition",
+          "Aqua s.q.f.",
+          "Sodium Laureth Sulfate",
+          "Cocamidopropyl Betaine",
+          "Sodium Cocoamphoacetate",
+          "Glycol Distearate-Steareth-4",
+          "PEG/ PPG-20/ 6 Dimethycone",
+          "Acrylates Copolymer",
+          "Zinc Pyrithione",
+          "Citric Acid",
+          "Diazolidinyl urea",
+          "Ceramide 3-Ceramide 6II-Ceramide-Phytosphingosine-Cholesterol-Sodium Lauroyl Lactylate-Xanthan Gum",
+          "Sodium Benzoate",
+          "Potassium Sorbate",
+          "Sodium Hydroxide",
+          "Parfum, Hexyl cinnamal, d-Limonene/Dipentene/l-Limonene, Benzyl Salicylate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-blue-cap-cream-50g",
+    "slug": "blue-cap-cream-50g",
+    "shop": "wellness-products",
+    "name": "BLUE-CAP Cream 50g",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3200.0,
+    "currency": "KES",
+    "description": "Deeply nourishing cream to improve the quality of dry skin. BLUE-CAP Cream for intense hydration.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640adf3f45304.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640adf3f45304.png",
+        "title": "BLUE-CAP Cream 50g"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/blue-cap-cream-50g",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "It is a formula specially indicated for the hydration of dry and peeling skin associated with various dermatological processes.",
+          "Apply twice a day to the affected area. Leave on for 15 minutes.",
+          "Topical use. Avoid contact with eyes. Keep out of the reach of children.",
+          "Composition",
+          "Aqua s.q.f.",
+          "Isopropyl Palmitate",
+          "Diethylhexyl Carbonate",
+          "Sucrose Cocoate",
+          "Polyglyceryl-3 Methylglucose Distearate",
+          "Glycerin",
+          "Cyclopentasiloxane",
+          "Ceramide 3-Ceramide 6II- Ceramide 1",
+          "-Phytosphingosine- Cholesterol",
+          "-Sodium Lauroyl Lactylate-Xanthan Gum",
+          "Glyceryl Stearate",
+          "Propyleneglycol-Diazolidinyl urea-Methylparaben-Propylparaben",
+          "Stearyl Alcohol",
+          "Bisabolol",
+          "Methyl Gluceth-20",
+          "BHT",
+          "Carbomer",
+          "Zinc Pyrithione",
+          "Methylparaben",
+          "Propylparaben",
+          "Tocopheryl Acetate",
+          "Parfum",
+          "CINNAMYL ALCOHOL, BENZYL BENZOATE, COUMARIN, ISOEUGENOL, HEXYL CINNAMAL, BUTYLPHENYL METHYLPROPIONAL, LINALOOL, CITRONELLOL, GERANIOL, ALPHA-ISOMETHYL IONONE, BENZYL SALICYLATE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-blue-cap-foam-100ml",
+    "slug": "blue-cap-foam-100ml",
+    "shop": "wellness-products",
+    "name": "BLUE-CAP Foam 100ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2500.0,
+    "currency": "KES",
+    "description": "Instant relief for dry skin. BLUE-CAP Foam 100ml helps hydrate &amp; soothe.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ae06a3d507.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ae06a3d507.png",
+        "title": "BLUE-CAP Foam 100ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/blue-cap-foam-100ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "It is a formula specially indicated for the hydration of dry and peeling skin associated with various dermatological processes.",
+          "Apply twice a day to the affected area. Leave on for 15 minutes. Then rinse.",
+          "Topical use. Avoid contact with eyes. Keep out of the reach of children.",
+          "Composition",
+          "Aqua s.q.f.",
+          "Isopropyl Palmitate",
+          "Diethylhexyl Carbonate",
+          "Sucrose Cocoate",
+          "Polyglyceryl-3 Methylglucose Distearate",
+          "Glycerin",
+          "Cyclopentasiloxane",
+          "Ceramide 3-Ceramide 6II- Ceramide 1",
+          "-Phytosphingosine- Cholesterol",
+          "-Sodium Lauroyl Lactylate-Xanthan Gum",
+          "Glyceryl Stearate",
+          "Propyleneglycol-Diazolidinyl urea-Methylparaben-Propylparaben",
+          "Stearyl Alcohol",
+          "Bisabolol",
+          "Methyl Gluceth-20",
+          "BHT",
+          "Carbomer",
+          "Zinc Pyrithione",
+          "Methylparaben",
+          "Propylparaben",
+          "Tocopheryl Acetate",
+          "Parfum",
+          "CINNAMYL ALCOHOL, BENZYL BENZOATE, COUMARIN, ISOEUGENOL, HEXYL CINNAMAL, BUTYLPHENYL METHYLPROPIONAL, LINALOOL, CITRONELLOL, GERANIOL, ALPHA-ISOMETHYL IONONE, BENZYL SALICYLATE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-blue-cap-shampoo-150ml",
+    "slug": "blue-cap-shampoo-150ml",
+    "shop": "wellness-products",
+    "name": "BLUE-CAP SHAMPOO 150ML",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3800.0,
+    "currency": "KES",
+    "description": "Experience the ultimate hydration with BLUE-CAP SHAMPOO 150ML. This specially formulated shampoo is designed to combat dry skin and nourish your scalp for healthy, beautiful hair. Enriched with moisturizing ingredients, this shampoo helps to hydrate and nourish your scalp, reducing dryness and leaving your hair feeling soft and smooth. It also soothes and calms any irritation or itching caused by dryness, making it perfect for those with sensitive or dry scalp. The 150ml bottle is compact and travel-friendly, so you can take it with you wherever you go. Say hello to hydrated, healthy hair with BLUE-CAP SHAMPOO 150ML.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64fefe2e460de.jpg",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64fefe2e460de.jpg",
+        "title": "BLUE-CAP SHAMPOO 150ML"
+      }
+    ],
+    "tags": [
+      "dry-skin",
+      "severe-dandruff"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/blue-cap-shampoo-150ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Blue Cap Shampoo, with a 150ml capacity, is ideal for taking care of a scalp that has been affected by dandruff, seborrhea or dry seborrhea. With its ability to reduce itching and flaking, it is the perfect remedy for dandruff. It also normalizes the activity of scalp cells, which in turn promotes hair growth. Blue Cap Shampoo can be used in conjunction with Blue Cap Lotion for the best results. It is also effective in treating Seborrheic Dermatitis. When dealing with dry seborrhea, it is recommended to mix the shampoo and lotion for application. On the other hand, for oily seborrhea, shampooing alone is sufficient."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-coal-tar-cream",
+    "slug": "cr-c3-a8me-classique-coal-tar-cream",
+    "shop": "wellness-products",
+    "name": "Crème Classique Coal Tar Cream",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4500.0,
+    "currency": "KES",
+    "description": "Creme Classique Coal Tar Cream offers effective relief and prevention for Psoriasis and Eczema. Harnessing the time-tested benefits of coal tar, this cream has been a trusted remedy for years. Apply twice daily for optimal results in soothing and managing skin conditions.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645e6201e915.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645e6201e915.png",
+        "title": "Crème Classique Coal Tar Cream"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-coal-tar-cream",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Aqua (Water), Ceteareth-20, Cetearyl Alcohol, Coal Tar (6%), Imidiazolidinyl Urea, Methylparaben, Paraffinium Liquidum (Mineral Oil), Petrolatum, Propylparaben, Triclosan 2%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-psoriasis-eczema-ointment-250g",
+    "slug": "cr-c3-a8me-classique-psoriasis-eczema-ointment-250g",
+    "shop": "wellness-products",
+    "name": "Crème Classique Psoriasis &amp; Eczema Ointment 250g",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4000.0,
+    "currency": "KES",
+    "description": "Say goodbye to dry skin, cracked heels, and winter dryness with our soothing ointment. Formulated to provide relief and prevention for atopic seborrheic eczema and psoriasis, it replenishes moisture and calms inflammation. Enriched with cetomacrogol, it not only hydrates the skin but also acts as a barrier against further eczema and psoriasis flare-ups.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645f0038bb38.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645f0038bb38.png",
+        "title": "Crème Classique Psoriasis &amp; Eczema Ointment 250g"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-psoriasis-eczema-ointment-250g",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Ceteareth-20, Cetearyl Alcohol, Paraffinum Liquidum (Mineral Oil), Petrolatum, Triclosan 2%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-psoriasis-eczema-ointment-copy-1",
+    "slug": "cr-c3-a8me-classique-psoriasis-eczema-ointment-copy-1",
+    "shop": "wellness-products",
+    "name": "Crème Classique Psoriasis &amp; Eczema Ointment - Copy",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4000.0,
+    "currency": "KES",
+    "description": "Say goodbye to dry skin, cracked heels, and winter dryness with our soothing ointment. Formulated to provide relief and prevention for atopic seborrheic eczema and psoriasis, it replenishes moisture and calms inflammation. Enriched with cetomacrogol, it not only hydrates the skin but also acts as a barrier against further eczema and psoriasis flare-ups.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645f0038bb38.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645f0038bb38.png",
+        "title": "Crème Classique Psoriasis &amp; Eczema Ointment - Copy"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-psoriasis-eczema-ointment-copy-1",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Ceteareth-20, Cetearyl Alcohol, Paraffinum Liquidum (Mineral Oil), Petrolatum, Triclosan 2%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-psoriasis-eczema-ointment-500g",
+    "slug": "cr-c3-a8me-classique-psoriasis-eczema-ointment-500g",
+    "shop": "wellness-products",
+    "name": "Crème Classique Psoriasis &amp; Eczema Ointment 500g",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 5000.0,
+    "currency": "KES",
+    "description": "Say goodbye to dry skin, cracked heels, and winter dryness with our soothing ointment. Formulated to provide relief and prevention for atopic seborrheic eczema and psoriasis, it replenishes moisture and calms inflammation. Enriched with cetomacrogol, it not only hydrates the skin but also acts as a barrier against further eczema and psoriasis flare-ups.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_67e290909f333.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67e290909f333.jpg",
+        "title": "Crème Classique Psoriasis &amp; Eczema Ointment 500g"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-psoriasis-eczema-ointment-500g",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Ceteareth-20, Cetearyl Alcohol, Paraffinum Liquidum (Mineral Oil), Petrolatum, Triclosan 2%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-bath-oil",
+    "slug": "cr-c3-a8me-classique-bath-oil",
+    "shop": "wellness-products",
+    "name": "Crème Classique Bath Oil",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3000.0,
+    "currency": "KES",
+    "description": "Discover the luxurious relief of Creme Classique Bath Oil, tailored for those with eczema and psoriasis, particularly beneficial during harsh weather. Immerse yourself in a soothing bath experience that nourishes and hydrates troubled skin, providing much-needed comfort and moisture for sensitive conditions.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645ee4aee7a9.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645ee4aee7a9.png",
+        "title": "Crème Classique Bath Oil"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-bath-oil",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Benzalkonium Chloride, C12-13 Parath 3, Lavender, Mineral Oil, Paraffinium Liquidum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nuag-c3-a9-fragrance-free-aqueous-cream-170ml",
+    "slug": "nuag-c3-a9-fragrance-free-aqueous-cream-170ml",
+    "shop": "wellness-products",
+    "name": "Nuagé Fragrance Free Aqueous Cream 170ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 400.0,
+    "currency": "KES",
+    "description": "Nuagé Aqueous Cream 500ml is a deep moisturizing cream designed specifically for dry skin. Its unique formula provides long-lasting hydration, leaving your skin feeling soft and smooth.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_670d03380c19d.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d03380c19d.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 170ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d030dcbcf2.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 170ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d13d694452.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 170ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d13d694182.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 170ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nuag%C3%A9-fragrance-free-aqueous-cream-170ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "ESSENTIAL SKIN CARE: Nuage Aqueous Cream is essential to any home. The hydrating capability along with the light, non-greasy formulation helps dry skin all year round.",
+          "GENTLE: Dermatologically tested, lanolin free and fragrance free, the aqueous cream is effectively ointment and water combined to produce a moisturiser for everyone to use.",
+          "SKIN COMFORT: Nuage Aqueous Cream is a non-greasy moisturiser. Perfect for treating very dry skin; particularly dermatitis, eczema, chapped sore skin especially during winter months.",
+          "LIPS & SKIN: Suitable for use on the body and to treat and prevent dry chapped lips.",
+          "ABOUT THE PRODUCT: Large, contains 500ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nuag-c3-a9-fragrance-free-aqueous-cream-350ml",
+    "slug": "nuag-c3-a9-fragrance-free-aqueous-cream-350ml",
+    "shop": "wellness-products",
+    "name": "Nuagé Fragrance Free Aqueous Cream 350ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 700.0,
+    "currency": "KES",
+    "description": "Nuagé Aqueous Cream 500ml is a deep moisturizing cream designed specifically for dry skin. Its unique formula provides long-lasting hydration, leaving your skin feeling soft and smooth.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_670d02a803b80.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d02a803b80.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 350ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d030dcbcf2.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 350ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d141f55ebc.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 350ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d141f45922.png",
+        "title": "Nuagé Fragrance Free Aqueous Cream 350ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nuag%C3%A9-fragrance-free-aqueous-cream-350ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "ESSENTIAL SKIN CARE: Nuage Aqueous Cream is essential to any home. The hydrating capability along with the light, non-greasy formulation helps dry skin all year round.",
+          "GENTLE: Dermatologically tested, lanolin free and fragrance free, the aqueous cream is effectively ointment and water combined to produce a moisturiser for everyone to use.",
+          "SKIN COMFORT: Nuage Aqueous Cream is a non-greasy moisturiser. Perfect for treating very dry skin; particularly dermatitis, eczema, chapped sore skin especially during winter months.",
+          "LIPS & SKIN: Suitable for use on the body and to treat and prevent dry chapped lips.",
+          "ABOUT THE PRODUCT: Large, contains 500ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nuag-c3-a9-aqueous-fragrance-free-lotion-250ml",
+    "slug": "nuag-c3-a9-aqueous-fragrance-free-lotion-250ml",
+    "shop": "wellness-products",
+    "name": "Nuagé Aqueous Fragrance Free Lotion 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 850.0,
+    "currency": "KES",
+    "description": "Say goodbye to dry skin with Nuage Aqueous Lotion 250ml. Designed specifically for parched and irritated skin, this lotion offers deep hydration and protection. Enriched with a blend of soothing ingredients, it penetrates quickly and locks in moisture, ensuring your skin stays hydrated throughout the day. Experience the comfort of well-nourished skin with every application.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_670d07c778e73.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d07c778e73.png",
+        "title": "Nuagé Aqueous Fragrance Free Lotion 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d13a40eedf.png",
+        "title": "Nuagé Aqueous Fragrance Free Lotion 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d13a4416fa.png",
+        "title": "Nuagé Aqueous Fragrance Free Lotion 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d13f95239f.jpg",
+        "title": "Nuagé Aqueous Fragrance Free Lotion 250ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nuag%C3%A9-aqueous-fragrance-free-lotion-250ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "DESCRIPTION",
+          "Nuage Aqueous Lotion 250ml is designed to provide optimum hydration for dry and sensitive skin. This non-greasy formula absorbs quickly, leaving your skin feeling refreshed and moisturized.",
+          "Ideal for daily use, Nuage Aqueous Lotion can be applied to the face and body. Its gentle formulation is free from harsh chemicals, making it suitable for even the most delicate skin types.",
+          "BENEFITS",
+          "Intensely hydrates dry and sensitive skin",
+          "Non-greasy and quick-absorbing",
+          "Suitable for face and body",
+          "Free from harsh chemicals",
+          "Gentle formulation for daily use",
+          "DIRECTIONS",
+          "Apply a generous amount of lotion to clean, dry skin. Massage gently until fully absorbed.",
+          "WARNINGS",
+          "For external use only."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nuag-c3-a9-ceramide-hydrating-moisturiser-for-face-and-body-with-vitamin-e-cocoa-butter-200ml",
+    "slug": "nuag-c3-a9-ceramide-hydrating-moisturiser-for-face-and-body-with-vitamin-e-cocoa-butter-200ml",
+    "shop": "wellness-products",
+    "name": "Nuagé Ceramide Hydrating Moisturiser for Face and body with vitamin E, COCOA BUTTER 200ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1300.0,
+    "currency": "KES",
+    "description": "For those with dry skin, Nuage Ceramide Hydrating Moisturiser for Face and body with vitamin E, COCOA BUTTER 200ml provides a luxurious solution. The lightweight formula absorbs quickly and provides long-lasting hydration, while the added vitamin E helps to protect the skin from environmental stressors. Say goodbye to dry, flaky skin with this replenishing moisturizer.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_670d130f4b2db.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d130f4b2db.png",
+        "title": "Nuagé Ceramide Hydrating Moisturiser for Face and body with vitamin E, COCOA BUTTER 200ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d130f55220.png",
+        "title": "Nuagé Ceramide Hydrating Moisturiser for Face and body with vitamin E, COCOA BUTTER 200ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d130f6311d.png",
+        "title": "Nuagé Ceramide Hydrating Moisturiser for Face and body with vitamin E, COCOA BUTTER 200ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d130f63cd0.png",
+        "title": "Nuagé Ceramide Hydrating Moisturiser for Face and body with vitamin E, COCOA BUTTER 200ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nuag%C3%A9-ceramide-hydrating-moisturiser-for-face-and-body-with-vitamin-e-cocoa-butter-200ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Product Information",
+          "Ceramide Face & Body hydrating moisturiser locks in moisture for hydrated skin",
+          "Features",
+          "A hydrating Moisturiser which locks in moisture to hydrate skin",
+          "Warnings or Restrictions",
+          "Keep out of reach of Chilldren. For external use only. Avoid Contact with Eyes. If irritation occurs discontinue use",
+          "Product Specification",
+          "Cocoa Butter, Vitamin E",
+          "Size (200) Unit (ML)",
+          "Product Uses",
+          "Use daily as needed. Twist open jar and place required amount onto hands. Massage onto the face, neck & Body. To be used after Nuage Ceramide Gentle Cleanser"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nuag-c3-a9-ceramide-face-cream-with-hyaluronic-acid-daily-moisturising-cream-250ml",
+    "slug": "nuag-c3-a9-ceramide-face-cream-with-hyaluronic-acid-daily-moisturising-cream-250ml",
+    "shop": "wellness-products",
+    "name": "Nuagé Ceramide Face Cream With Hyaluronic Acid Daily Moisturising Cream 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1300.0,
+    "currency": "KES",
+    "description": "Enriched with ceramides and hyaluronic acid, this 250ml face cream helps replenish moisture and restore the skin&#039;s natural barrier, leaving your skin feeling soft and supple.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_670d12545c20a.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d12545c20a.png",
+        "title": "Nuagé Ceramide Face Cream With Hyaluronic Acid Daily Moisturising Cream 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d1254e423d.png",
+        "title": "Nuagé Ceramide Face Cream With Hyaluronic Acid Daily Moisturising Cream 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d1254e4157.png",
+        "title": "Nuagé Ceramide Face Cream With Hyaluronic Acid Daily Moisturising Cream 250ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nuag%C3%A9-ceramide-face-cream-with-hyaluronic-acid-daily-moisturising-cream-250ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Nuage Ceramide daily moisturiser 250ml.",
+          "Nuage Ceramide daily face moisturiser with hyaluronic acid offers comprehensive hydration and nourishment for your skin, ensuring a healthy and radiant complexion. With its advanced formula enriched with ceramides and hyaluronic acid, this moisturizer provides intensive moisture retention, skin barrier support, and anti-aging benefits.",
+          "Hydration Boost: Formulated with hyaluronic acid, a powerful humectant, this moisturizer delivers deep hydration to the skin, attracting and retaining moisture for long-lasting suppleness and softness. It replenishes dehydrated skin cells and helps restore the skin's natural moisture balance, leaving it plump and revitalised.",
+          "Ceramide Complex: Ceramides are essential lipids naturally found in the skin's outermost layer, responsible for maintaining hydration and strengthening the skin barrier. The inclusion of ceramides in this moisturiser helps reinforce the skin's protective barrier, preventing moisture loss and shielding it from environmental stressors such as pollution and UV radiation.",
+          "Anti-Aging Properties: Ceramides and hyaluronic acid work synergistically to improve skin elasticity, smooth fine lines and wrinkles, and promote a more youthful appearance. By enhancing skin hydration and barrier function, this moisturiser helps diminish signs of aging, including dryness, dullness, and uneven texture, for a firmer and more radiant complexion.",
+          "Lightweight and Fast Absorbing: The lightweight, non-greasy formula of Nuage Ceramide Daily Face Moisturiser ensures quick absorption into the skin, providing instant relief from dryness and discomfort without leaving a heavy or sticky residue. Its fast-absorbing texture makes it suitable for all skin types, including sensitive and acne-prone skin, allowing for effortless application and comfortable wear throughout the day."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nuag-c3-a9-gentle-cleanser-ceramide-250ml",
+    "slug": "nuag-c3-a9-gentle-cleanser-ceramide-250ml",
+    "shop": "wellness-products",
+    "name": "Nuagé Gentle Cleanser Ceramide 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1300.0,
+    "currency": "KES",
+    "description": "This gentle cleanser is free from harsh chemicals and is dermatologist tested, making it suitable for even the most sensitive dry skin types.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_670d10d828640.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d10d828640.png",
+        "title": "Nuagé Gentle Cleanser Ceramide 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_670d11848b2ae.png",
+        "title": "Nuagé Gentle Cleanser Ceramide 250ml"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nuag%C3%A9-gentle-cleanser-ceramide-250ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Product Information",
+          "Ceramide Gentle Cleanser. For a glowing complexion, gentle cleansing, hydrates & Soothes skin. Contains Vitamin E",
+          "Features",
+          "Gentle Cleansing which hydrates & soothes for a glowing complexion",
+          "Warnings or Restrictions",
+          "keep out of reach of chikdren. For external use only. Avoid contact with eyes. If irritation occurs discontinue use.",
+          "Product Specification",
+          "Hyaluronic Acid, Vitamin E",
+          "Size (250) Unit (ML)",
+          "Product Uses",
+          "For use on wet or dry skin. Turn clockwise to unlock the pump. Press down and pump required amount onto hands. Massage into face avoiding eye area and rinse thoroughly with water."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-molien-75-ml-cream",
+    "slug": "molien-75-ml-cream",
+    "shop": "wellness-products",
+    "name": "Molien® 75 ml Cream",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2600.0,
+    "currency": "KES",
+    "description": "Molien® 75 ml Cream is a rich, everyday moisturizer designed to relieve dry, tight skin and restore lasting comfort. Apply to clean skin morning and night, focusing on rough areas. Great value for daily hydration in a convenient tube.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b0ca5f4198.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b0ca5f4198.jpg",
+        "title": "Molien® 75 ml Cream"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/molien-75-ml-cream",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-molien-100-ml-lotion",
+    "slug": "molien-100-ml-lotion",
+    "shop": "wellness-products",
+    "name": "Molien® 100 ml Lotion",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3000.0,
+    "currency": "KES",
+    "description": "Support smoother, more comfortable skin with Molien® 100 ml Lotion. Its lightweight feel absorbs quickly, helping reduce dryness and tightness without a greasy finish. Use morning and evening on dry areas for lasting hydration and everyday skin confidence.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b0d2653581.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b0d2653581.jpg",
+        "title": "Molien® 100 ml Lotion"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/molien-100-ml-lotion",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-molien-baby-300-ml-lotion",
+    "slug": "molien-baby-300-ml-lotion",
+    "shop": "wellness-products",
+    "name": "Molien® Baby 300 ml Lotion",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3900.0,
+    "currency": "KES",
+    "description": "Keep your baby’s skin soft and comfortable with Molien® Baby 300 ml Lotion for dry skin. Smooth onto clean, dry skin morning and night for long-lasting moisture. A practical, family-sized bottle for consistent use.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b0e37541ec.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b0e37541ec.jpg",
+        "title": "Molien® Baby 300 ml Lotion"
+      }
+    ],
+    "tags": [
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/molien-baby-300-ml-lotion",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-gold-bond-medicated-diabetics-dry-skin-relief-foot-cream-for-dry-to-extra-dry-skin-34-oz-96-g",
+    "slug": "gold-bond-medicated-diabetics-dry-skin-relief-foot-cream-for-dry-to-extra-dry-skin-34-oz-96-g",
+    "shop": "wellness-products",
+    "name": "Gold Bond, Medicated, Diabetics&#039; Dry Skin Relief Foot Cream, For Dry to Extra Dry Skin, 3.4 oz (96 g)",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2500.0,
+    "currency": "KES",
+    "description": "Restore comfort to dry, cracked feet with Gold Bond Diabetics’ Foot Cream. The medicated formula hydrates deeply, relieves dryness discomfort, and improves skin texture with regular use. Apply morning and night for best results. Great value in a travel-friendly tube.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c30e9b9db8.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c30e9b9db8.png",
+        "title": "Gold Bond, Medicated, Diabetics&#039; Dry Skin Relief Foot Cream, For Dry to Extra Dry Skin, 3.4 oz (96 g)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c30e9bce81.png",
+        "title": "Gold Bond, Medicated, Diabetics&#039; Dry Skin Relief Foot Cream, For Dry to Extra Dry Skin, 3.4 oz (96 g)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c30e9bef2d.png",
+        "title": "Gold Bond, Medicated, Diabetics&#039; Dry Skin Relief Foot Cream, For Dry to Extra Dry Skin, 3.4 oz (96 g)"
+      }
+    ],
+    "tags": [
+      "diabetes-care",
+      "dry-skin"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "diabetes",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/gold-bond-medicated-diabetics-dry-skin-relief-foot-cream-for-dry-to-extra-dry-skin-34-oz-96-g",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "7 Moisturizers + 3 Vitamins",
+          "Skin Protectant",
+          "Dimethicone 3%",
+          "White Petrolatum 30%",
+          "#1 For Diabetics' Dry Skin*",
+          "Relieves Dry, Cracked Skin & Soothes Skin Discomfort",
+          "Protects Skin to Seal in Vital Moisture",
+          "Hypoallergenic",
+          "Dry Skin Relief for People with Diabetes",
+          "With diabetes, skin can become dry, cracked, rough and generally uncomfortable.",
+          "Diabetics' Dry Skin Relief Foot Cream is specifically formulated to hydrate and soothe diabetics' dry skin with a protective layer of moisture.",
+          "Intensive Foot Care",
+          "Rich Formula Soothes & Moisturizes",
+          "Cracked skin",
+          "Rough patches",
+          "Ashy skin",
+          "Uses :",
+          "Helps relieve, prevent and temporarily protect chafed, chapped or cracked skin",
+          "Temporarily protect minor: burns, cuts, scrapes",
+          "Helps protect from the drying effects of wind and cold weather",
+          "*Nielsen L52 xAOC Diabetics 2.20.21"
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 03/2022",
+          "Shipping weight: 0.13 kg",
+          "Product code: GLD-05400",
+          "UPC: 041167054000",
+          "Package quantity: 96 g",
+          "Dimensions: 17.3 x 6.6 x 4.3 cm, 0.12 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Apply generously to affected area as needed."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "For external use only.",
+          "When using this product avoid contact with eyes.",
+          "Stop use and ask a doctor if",
+          "condition worsens",
+          "symptoms persist for more than 7 days or clear up and occur again within a few days",
+          "Do not use on",
+          "deep or puncture wounds",
+          "animal bites",
+          "serious burns",
+          "Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center immediately.",
+          "Sold by weight not volume."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-mom2b-pregnancy-shake",
+    "slug": "mom2b-pregnancy-shake",
+    "shop": "wellness-products",
+    "name": "mom2B Pregnancy Shake",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Our mom2B Pregnancy Shake is designed to provide essential vitamins, minerals, and protein to support a healthy pregnancy.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6641fdc94ee17.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6641fdc94ee17.png",
+        "title": "mom2B Pregnancy Shake"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6642014396631.png",
+        "title": "mom2B Pregnancy Shake"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed495d40799.png",
+        "title": "mom2B Pregnancy Shake"
+      }
+    ],
+    "tags": [
+      "supplements",
+      "fertility-pregnancy"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/mom2b-pregnancy-shake",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "It is essential to maintain a nutritious diet during pregnancy and while breastfeeding, not only for the mothers’ health but also for the health of the baby.",
+          "Mom2B® Pregnancy Shakes provides expectant and breastfeeding mothers and their babies with advanced nutritional support during pregnancy and after birth. It contains a range of essential nutrients, vitamins and minerals that may support the development of the baby as well as the general well-being of the mother.",
+          "With Mom2B® SA’s No1* Pregnancy Shakes you can rest assured that you and your baby are getting essential nutrients during pregnancy and breastfeeding.",
+          "This delicious Shake is easy to prepare, while scientifically formulated to cater for the dietary needs of mom as well as support the development of baby.",
+          "Mom2B® Pregnancy Shake is: • Good for mom and baby • Packed with 20 Vitamins and Minerals • Very high in Folic Acid, Vitamin B5, Vitamin B6, Vitamin B12, Biotin and Zinc • High in Energy. High in nutrients that reduce tiredness & fatigue. • High in Protein • Manage Nausea – Very high in Vitamin B6, high in protein & low in fat for nausea support 1,2 • Breastfeeding Support – High in protein, vitamins & minerals to offer breastfeeding support 3-5 • High in Fibre as packed • Low in fat • With Prebiotics • High in Iodine, Iron and Magnesium • Source of Calcium and Phosphorus • Available in 3 delicious flavours Mom2B® an ALL-IN-ONE convenient solution to get the nutrition that mom & baby need.",
+          "Nutrient Information: • Protein is an essential part of a pregnancy diet, to support the growth of the baby as well as the health and wellbeing of the mother • Fibre promotes healthy bowel movement • Folic Acid reduces the risk of neural tube defects in the unborn baby • B-Complex vitamins unlocks and metabolise the energy and nutrients in food for sustained energy • Calcium and magnesium supports and maintains normal healthy bones and teeth • Vitamin D3, vitamin C, vitamin E (Antioxidants), Zinc and iron maintain a healthy Immune System",
+          "* BabyYumYum Product of the year 2023 1. Jin J. Treatments for Nausea and Vomiting During Pregnancy. 2016. [Cited 2023 Jun 23]. Available from: https://jamanetwork.com/journals/jama/fullarticle/2565291 2. Smith Y. Natural Options for Morning Sickness 2023 Jan 1. [Cited 2023 Jun 23]. Available from: https://www.news-medical.net/health/Natural-Options-for-Morning-Sickness.aspx 3. Rasmussen BB, Ennis M, Pencharz P & Ball R. Protein Requirements of Healthy Lactating Women Are Higher Than the Current Recommendations. 2020 May 29. [Cited 2023 Jun 23]. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7257931/ 4. Breast-feeding During Pregnancy and Risk of Miscarriage. Perspectives on Sexual and Reproductive Health, 2019, 51(3) :153–163, doi:10.1363/psrh.12120 5. Kominiarek MA, Rajan P. Nutrition Recommendations in Pregnancy and Lactation. Med Clin North Am. 2016 Nov. [Cited 2023 Jun 23]. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5104202/pdf/nihms-816355.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-lil-lets-non-applicator-ultra-tampons-pack-of-10",
+    "slug": "lil-lets-non-applicator-ultra-tampons-pack-of-10",
+    "shop": "wellness-products",
+    "name": "Lil-Lets Non-Applicator Ultra Tampons, Pack of 10",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 790.0,
+    "currency": "KES",
+    "description": "Super absorbent, non-applicator tampons. Perfect for comfort and convenience. 8h absorption.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6425aa83ac8e8.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6425aa83ac8e8.png",
+        "title": "Lil-Lets Non-Applicator Ultra Tampons, Pack of 10"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6425b0ab90906.png",
+        "title": "Lil-Lets Non-Applicator Ultra Tampons, Pack of 10"
+      }
+    ],
+    "tags": [
+      "intimate-care"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/lil-lets-non-applicator-ultra-tampons-pack-of-10",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Non-Applicator SmartFit Tampons expand all the way round for great comfort, fit and protection",
+          "Ultra absorbency for extremely heavy flow (18-21g). With absorbency coloured string (orange) for easy identification in bag or purse",
+          "Super smooth for easy insertion. Perfect protection against leaks. Small and discreet",
+          "100% free from fragrance and chlorine bleach",
+          "Lil-Lets non-applicator tampons contain up to 96% less plastic* With 100% plant-based absorbent core and wrapper"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-coal-tar-shampoo",
+    "slug": "cr-c3-a8me-classique-coal-tar-shampoo",
+    "shop": "wellness-products",
+    "name": "Crème Classique Coal Tar Shampoo",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4500.0,
+    "currency": "KES",
+    "description": "Experience relief from scalp psoriasis and eczema with Creme Classique Coal Tar Shampoo. Harnessing the efficacy of coal tar, a time-honored remedy, this shampoo offers gentle yet effective treatment. With its minimal odor and non-staining formula, it ensures hassle-free application and usage",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645e9c1ebaaf.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645e9c1ebaaf.png",
+        "title": "Crème Classique Coal Tar Shampoo"
+      }
+    ],
+    "tags": [
+      "severe-dandruff"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-coal-tar-shampoo",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Aqua (Water), Citric Acid, Coal Tar, Cocamide, DEA, Imidiazolidinyl Urea, Methylparaben, Polysorbate 20, Propylene Glycol, Propylparaben, Sodium Chloride, Sodium Laurel Sulphate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-cr-c3-a8me-classique-zinc-pyrithione-shampoo",
+    "slug": "cr-c3-a8me-classique-zinc-pyrithione-shampoo",
+    "shop": "wellness-products",
+    "name": "Crème Classique Zinc Pyrithione Shampoo",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4000.0,
+    "currency": "KES",
+    "description": "Elevate your hair care routine with Creme Classique Zinc Pyrithione Shampoo, enriched with conditioner for optimal results. Suitable for all hair types, including dry, normal, and oily, this formula harnesses the power of zinc pyrithione to combat pityrosporum growth, addressing dandruff, itchy scalp, and seborrheic eczema concerns. Experience not only relief but also stimulated hair growth with regular use.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645ea60ea05a.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6645ea60ea05a.png",
+        "title": "Crème Classique Zinc Pyrithione Shampoo"
+      }
+    ],
+    "tags": [
+      "severe-dandruff"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cr%C3%A8me-classique-zinc-pyrithione-shampoo",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Allium Sativum Extract, Anthemis Nobilis Flower Extract, Aqua (Water), Arctium Lappa Root Extract, Arnica Montana Flower Extract, Butylene Glycol and Water, Cocamide DEA, Cocamidopropyl Betain, Ethylhexylglycerin, Fragrance, Hedera Helix Extract, Lamium Album Flower Extract (and), Nasturtium Officinale Extract, Phenoxyethanol, Pinus Sylvestris Cone Extract, Propylene Glycol, Rosmarinus Officinalis (Rosemary) Leaf Extract, Sodium Chloride, Zinc Pyrithione 1%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-sebovium-forte-shampoo",
+    "slug": "sebovium-forte-shampoo",
+    "shop": "wellness-products",
+    "name": "Sebovium® Forte Shampoo",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2400.0,
+    "currency": "KES",
+    "description": "Restore scalp balance with Sebovium® Forte Shampoo for severe dandruff. Regular use helps minimize recurring flakes and supports a healthier-looking scalp and hair. Apply 2-3 times weekly, lather well, and rinse thoroughly for lasting freshness and confidence.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c23afcc640.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c23afcc640.png",
+        "title": "Sebovium® Forte Shampoo"
+      }
+    ],
+    "tags": [
+      "severe-dandruff"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/sebovium-forte-shampoo",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-cicatrix-cream-30ml",
+    "slug": "cicatrix-cream-30ml",
+    "shop": "wellness-products",
+    "name": "Cicatrix Cream 30ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 6000.0,
+    "currency": "KES",
+    "description": "Scar removal cream! Cicatrix Cream, 30ml. Erase scars and regain skin confidence.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ae1f593684.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ae1f593684.png",
+        "title": "Cicatrix Cream 30ml"
+      }
+    ],
+    "tags": [
+      "scar-removal"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/cicatrix-cream-30ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Reduces hypertrophic scars, recent and old scars, acne and burn marks, stretch marks and keloids. Promotes, protects and accelerates healing. It facilitates the correct epithelization of the skin and contributes to its reconstruction. Skin repair after mechanical, chemical, thermal, cold or freeze damage and also post traumatic and post surgery.",
+          "Apply and massage the affected area. Use at least twice a day.",
+          "Topical use. Avoid contact with eyes. Do not apply to open wounds. Keep out of the reach of children.",
+          "Composition",
+          "Aqua",
+          "Cyclopentasiloxane",
+          "Glycerin",
+          "Cetearyl Alcohol",
+          "PPG-11 Stearyl Ether",
+          "Steareth-2",
+          "Cyclohexasiloxane",
+          "Ceramide NP",
+          "Ceramide AP",
+          "Ceramide EOP",
+          "Phytosphingosine",
+          "Cholesterol",
+          "Sodium Lauroyl Lactylate",
+          "Carbomer",
+          "Xanthan Gum",
+          "Methylparaben",
+          "Propylparaben",
+          "Centella Asiatica Extract",
+          "Potassium Sorbate",
+          "Sodium Benzoate",
+          "Stearic Acid",
+          "Palmitic Acid",
+          "Phenoxyethanol",
+          "Ethylhexylglycerin",
+          "C12-C15 Alkyl Benzoate",
+          "Steareth-20",
+          "Pinus Sylvestris Bud Extract",
+          "Sodium Hyaluronate",
+          "Diazolydinil Urea",
+          "Sodium Hydroxide",
+          "Parfum (Coumarin, Hexyl Cinnamal, Linalool, Limonene",
+          "Geraniol, Hydroxycitronellal)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-silistar-gel",
+    "slug": "silistar-gel",
+    "shop": "wellness-products",
+    "name": "Silistar® Gel",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2950.0,
+    "currency": "KES",
+    "description": "Silistar® Gel helps reduce the appearance of scars from surgery, burns, acne, and injuries by softening and smoothing raised or discolored areas. Apply a thin layer to clean, dry skin as directed for consistent results and improved confidence.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f25411e6c.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f25411e6c.jpg",
+        "title": "Silistar® Gel"
+      }
+    ],
+    "tags": [
+      "scar-removal"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/silistar-gel",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-water-light-serum-sunscreen",
+    "slug": "water-light-serum-sunscreen",
+    "shop": "wellness-products",
+    "name": "Water Light Serum Sunscreen",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 700.0,
+    "currency": "KES",
+    "description": "Water Light Serum Sunscreen delivers broad-spectrum protection in a lightweight, fast-absorbing serum feel. Helps prevent sunburn and premature aging while leaving no heavy residue. Ideal for daily use under makeup; smooth on as the last skincare step.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f05686b84.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f05686b84.png",
+        "title": "Water Light Serum Sunscreen"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f05689957.png",
+        "title": "Water Light Serum Sunscreen"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f0568b1e1.png",
+        "title": "Water Light Serum Sunscreen"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f0568ca55.png",
+        "title": "Water Light Serum Sunscreen"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a68f0568e2a0.png",
+        "title": "Water Light Serum Sunscreen"
+      }
+    ],
+    "tags": [
+      "sunscreen"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/water-light-serum-sunscreen",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "What lt ls",
+          "A multi-functional sunscreen with high SPF 50+ protection that not only effectively defends against UV damage but also brightens dullness and evens out skin tone.",
+          "Product Benefits",
+          "Sun Protection, Brightening, Hydrating",
+          "Skin Type",
+          "Normal, Sensitive, Combination",
+          "Key ingredients",
+          "VC, Niacinamide, Sodium Hyaluronate",
+          "-360° Broad-Spectrum Protection",
+          "SPF50+/PA++++ with physical + chemical filters to block UVA/UVB.",
+          "- Sweat & Water-Resistant Shield",
+          "3D mesh film for long-lasting wear, perfect for sports and swimming.",
+          "-Triple Brightening Complex",
+          "Niacinamide, Glutathione, and Licorice to visibly reduce dullness.",
+          "-Skin Barrier Boost",
+          "Hyaluronic acid, Ceramide, and Panthenol hydrate and soothe sensitive skin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-natural-factors-zinc-citrate-50-mg-90-tablets",
+    "slug": "natural-factors-zinc-citrate-50-mg-90-tablets",
+    "shop": "wellness-products",
+    "name": "Natural Factors, Zinc Citrate, 50 mg, 90 Tablets",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1200.0,
+    "currency": "KES",
+    "description": "Supplements formulated to help boost immunity &amp; promote wellness.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640713608e80f.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640713608e80f.png",
+        "title": "Natural Factors, Zinc Citrate, 50 mg, 90 Tablets"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6407136bebb3c.png",
+        "title": "Natural Factors, Zinc Citrate, 50 mg, 90 Tablets"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/natural-factors-zinc-citrate-50-mg-90-tablets",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Dietary Supplement",
+          "Healthy Skin & Immune Function",
+          "True Zn Elemental Content",
+          "Suitable for Vegetarians/Vegans",
+          "Purity & Potency Guaranteed",
+          "Zinc is a trace mineral that is found in virtually every cell of the body and is a component in over 200 enzymes. Zinc is especially important in proper immune function, support for healthy cell growth and healthy skin, prostate and reproductive health as well as our sense of smell, taste and vision. Zinc citrate is an excellent form of zinc as citrates are extremely well-absorbed and well-tolerated by the body.",
+          "Isura:",
+          "Non-GMO: Documentation ✔",
+          "Mass Spec: Lab Tested ✔"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "1 tablet per day or as directed by a health professional."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Microcrystalline cellulose, magnesium stearate (vegetable grade).",
+          "Contains no artificial colors, preservatives, or sweeteners; no dairy, starch, sugar, wheat, gluten, yeast, soy, corn, egg, fish, shellfish, animal products, salt, tree nuts, or GMOs.",
+          "Manufactured by Natural Factors to ensure safety and potency in accordance with Good Manufacturing Practices (GMP) of the FDA and Health Canada."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "As with any supplement, consult your health professional before use if you are pregnant, breastfeeding or trying to conceive, or if you are taking medication, have a medical condition or anticipate a surgery. Keep out of the reach of children.",
+          "Sealed for your protection. Do not use if seal is broken. For freshness, store in a cool, dry place."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-now-foods-melatonin-3-mg-60-veg-capsules",
+    "slug": "now-foods-melatonin-3-mg-60-veg-capsules",
+    "shop": "wellness-products",
+    "name": "NOW Foods, Melatonin, 3 mg, 60 Veg Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1500.0,
+    "currency": "KES",
+    "description": "Promote a consistent sleep routine with NOW Foods Melatonin 3 mg. Easy-to-swallow veg capsules help you fall asleep faster and wake feeling more refreshed. A practical supplement choice on www.prodigyhealthcare.co.ke for everyday wellness support.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2eea2ed1f.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2eea2ed1f.png",
+        "title": "NOW Foods, Melatonin, 3 mg, 60 Veg Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2eea316f7.png",
+        "title": "NOW Foods, Melatonin, 3 mg, 60 Veg Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2eea32d7d.png",
+        "title": "NOW Foods, Melatonin, 3 mg, 60 Veg Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2eea3423c.png",
+        "title": "NOW Foods, Melatonin, 3 mg, 60 Veg Capsules"
+      }
+    ],
+    "tags": [
+      "sleep-relaxation",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/now-foods-melatonin-3-mg-60-veg-capsules",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "Healthy Sleep Cycle",
+          "Free Radical Scavenger",
+          "Gastrointestinal Support",
+          "Non-GMO",
+          "A Dietary Supplement",
+          "Vegetarian/Vegan",
+          "General Health",
+          "Family Owned Since 1968",
+          "GMP Quality Assured",
+          "Melatonin is a potent free radical scavenger naturally produced in the pineal gland and present in high amounts in the gastrointestinal tract. It is involved in many of the body, brain and glandular biological functions including regulation of normal sleep/wake cycles, regulation of the immune system and maintenance of a healthy gastrointestinal lining."
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 04/2008",
+          "Shipping weight: 0.05 kg",
+          "Product code: NOW-03255",
+          "UPC: 733739032553",
+          "Package quantity: 60 count",
+          "Dimensions: 8.9 x 4.8 x 4.8 cm, 0.05 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 1 capsule near bedtime with water."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Rice flour and hypromellose (cellulose capsule).",
+          "Not manufactured with wheat, gluten, soy, corn, milk, egg, fish, shellfish or tree nut ingredients. Produced in a GMP facility that processes other ingredients containing these allergens."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "For adults only at bed time. Not for pregnant or nursing women. May cause drowsiness. Do not use in conjunction with alcoholic beverages, when driving a vehicle, or while operating machinery. Consult physician if taking medication (especially sedatives and anti-depressants) or have a medical condition (including depression, high blood pressure and epilepsy). Keep out of reach of children.",
+          "Store in a cool, dry place after opening.",
+          "Natural color variation may occur in this product."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-now-foods-vitamin-d-3-high-potency-1-000-iu-180-softgels",
+    "slug": "now-foods-vitamin-d-3-high-potency-1-000-iu-180-softgels",
+    "shop": "wellness-products",
+    "name": "NOW Foods, Vitamin D-3, High Potency, 1,000 IU, 180 Softgels",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2000.0,
+    "currency": "KES",
+    "description": "Boost your energy and bone health with Vitamin D-3!",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c302f3ccdb.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c302f3ccdb.png",
+        "title": "NOW Foods, Vitamin D-3, High Potency, 1,000 IU, 180 Softgels"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c302f3ed1c.png",
+        "title": "NOW Foods, Vitamin D-3, High Potency, 1,000 IU, 180 Softgels"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c302f40f56.png",
+        "title": "NOW Foods, Vitamin D-3, High Potency, 1,000 IU, 180 Softgels"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c302f43c40.png",
+        "title": "NOW Foods, Vitamin D-3, High Potency, 1,000 IU, 180 Softgels"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/now-foods-vitamin-d-3-high-potency-1-000-iu-180-softgels",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "125 mcg (5,000 IU)",
+          "Structural Support",
+          "Helps Maintain Strong Bones",
+          "Supports Immune System",
+          "Non-GMO",
+          "A Dietary Supplement",
+          "Kosher- Contains Gelatin",
+          "Vitamins",
+          "Family Owned Since 1968",
+          "GMP Quality Assured",
+          "NOW Vitamin D-3 softgels supply this key vitamin in a highly-absorbable liquid softgel form. Vitamin D is normally obtained from the diet or produced by the skin from the ultraviolet energy of the sun. However, is it not abundant in food. As more people avoid sun exposure, Vitamin D supplementation becomes even more necessary to ensure that your body receives and adequate supply."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 1 softgel every 2 days with a fat-containing meal, or as directed by your healthcare practitioner."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Softgel capsule (bovine gelatin, water, glycerin) and extra virgin olive oil.",
+          "Not manufactured with yeast, wheat, gluten, soy, corn, milk, egg, fish or shellfish ingredients. Produced in a GMP facility that processes other ingredients containing this allergens."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Caution: For adults only. Do not exceed the recommended dose. Consult physician if pregnant/nursing, taking medications (especially topical psoriasis medications or thiazide diuretics), or have a medical condition (especially hypercalcemia, kidney disease, or hyperparathyroidism). Keep out of reach of children.",
+          "Natural color variation may occur in this product.",
+          "Store in a cool, dry place after opening."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-now-foods-l-methionine-500-mg-100-capsules",
+    "slug": "now-foods-l-methionine-500-mg-100-capsules",
+    "shop": "wellness-products",
+    "name": "NOW Foods, L-Methionine, 500 mg, 100 Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3499.0,
+    "currency": "KES",
+    "description": "L-Methionine: 500 mg, 100 caps. Supports detox &amp; metabolism.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071c9b949d9.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071c9b949d9.png",
+        "title": "NOW Foods, L-Methionine, 500 mg, 100 Capsules"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071ce26ef2b.png",
+        "title": "NOW Foods, L-Methionine, 500 mg, 100 Capsules"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "quote",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/now-foods-l-methionine-500-mg-100-capsules",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Essential Amino Acid",
+          "Supports Detox Mechanisms",
+          "Sulfur Amino Acid",
+          "With Vitamin B-6",
+          "Non-GMO",
+          "A Dietary Supplement",
+          "Amino Acids",
+          "Family Owned since 1968",
+          "L-Methionine is an essential amino acid, which means that it cannot be manufactured by the body and must be obtained through the diet or by supplementation. L-Methionine supports the production of the cellular radical scavenger glutathione, and thereby assists in natural detoxification processes. In the body, L-Methionine can also be converted into SAMe (S-Adenosyl Methionine), a compound that supports healthy joints. Furthermore, the human body relies on ingested sulfur amino acids, such as L-Methionine, for the synthesis of protein, as well as for biologically active sulfur."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 2 capsules daily as needed, preferably on an empty stomach. Do not exceed the recommended daily dose."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Gelatin (capsule), magnesium stearate (vegetable source) and silica.",
+          "Not manufactured with wheat, gluten, soy, milk, egg, fish, shellfish, or tree nut ingredients. Produced in a GMP facility that processes other ingredients containing these allergens."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Do not eat freshness packet. Keep in bottle.",
+          "Natural color variation may occur in this product.",
+          "For adults only. Consult physician if pregnant/nursing, taking medication, or have a medical condition. L-Methionine may increase the blood levels of homocysteine in some individuals. Keep out of reach of children."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-natrol-dhea-50-mg-60-tablets",
+    "slug": "natrol-dhea-50-mg-60-tablets",
+    "shop": "wellness-products",
+    "name": "Natrol, DHEA, 50 mg, 60 Tablets",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3950.0,
+    "currency": "KES",
+    "description": "Feel your best with Natrol DHEA. A daily supplement for a healthier you.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_681b3c3c9cacd.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_681b3c3c9cacd.png",
+        "title": "Natrol, DHEA, 50 mg, 60 Tablets"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_681b3c3f8f7b4.png",
+        "title": "Natrol, DHEA, 50 mg, 60 Tablets"
+      }
+    ],
+    "tags": [
+      "sleep-relaxation",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/natrol-dhea-50-mg-60-tablets",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Mood & Stress",
+          "Promotes Balanced Hormone Levels That Decline With Age",
+          "Supports A Healthy Mood",
+          "Vegetarian",
+          "Dietary Supplement"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 1 tablet, one time daily, with a meal."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Microcrystalline cellulose, silicon dioxide, stearic acid, cellulose gum, magnesium stearate, maltodextrin, gum arabic.",
+          "No: Milk, egg, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, yeast, artificial colors or flavors, added sugar or preservatives."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Important! Read all information and warnings before use.",
+          "Not for use by individuals under the age of 18 years. Do not use if pregnant or nursing. Consult a physician or licensed, qualified healthcare professional before using this product if you have, or have a family history of breast cancer, prostate cancer, prostate enlargement, heart disease or low \"good\" cholesterol (HDL); or if you are using any other dietary supplement, prescription drug or over-the-counter drug. Do not exceed recommended serving. Exceeding recommended serving may cause serious adverse health effects. Possible side effects include acne, hair loss, hair growth on the face (in women), aggressiveness, irritability, and increased levels of estrogen. Discontinue use and call a physician or licensed, qualified healthcare, professional immediately if you experience rapid heartbeat, dizziness, blurred vision or similar symptoms.",
+          "Store in a cool, dry place.",
+          "Keep out of reach of children."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-now-foods-probiotic-10-bifido-boost-25-billion-50-veg-capsules",
+    "slug": "now-foods-probiotic-10-bifido-boost-25-billion-50-veg-capsules",
+    "shop": "wellness-products",
+    "name": "NOW Foods, Probiotic-10 &amp; Bifido Boost, 25 Billion, 50 Veg Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3799.0,
+    "currency": "KES",
+    "description": "Probiotic blend of 10 strains to support gut health.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071707706f7.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071707706f7.png",
+        "title": "NOW Foods, Probiotic-10 &amp; Bifido Boost, 25 Billion, 50 Veg Capsules"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6407174e4f3b3.png",
+        "title": "NOW Foods, Probiotic-10 &amp; Bifido Boost, 25 Billion, 50 Veg Capsules"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "quote",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/now-foods-probiotic-10-bifido-boost-25-billion-50-veg-capsules",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Healthy Intestinal Flora",
+          "10 Strains, 25 Billion CFU Per Serving",
+          "Plus PreticX XOS Prebiotic",
+          "Promotes Regularity",
+          "PreticX™ Optimize Your Flora",
+          "A Dietary Supplement",
+          "Vegetarian/Vegan",
+          "Strain Verified",
+          "Non-GMO",
+          "Digestive",
+          "Family Owned Since 1968",
+          "GMP Quality Assured",
+          "Probiotic-10 & Bifido Boost reinforces existing gut microflora with ten acid-resistant probiotic strains and nourishes them with PreticX, a unique xylooligosaccharides (XOS) prebiotic complex. PreticX specifically feeds and encourages the growth of Bifidobacteria and other probiotic organisms found in the GI tract, resulting in a healthy, balanced ratio of microflora that promotes intestinal comfort, regularity and healthy immune system function."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 3 capsules 1 to 2 times daily, preferably on an empty stomach.",
+          "Refrigerate to maintain potency."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Hypromellose (cellulose capsule), microcrystalline cellulose, fos (fructooligosaccharides), stearic acid (vegetable source) and silicon dioxide.",
+          "Not manufactured with wheat, gluten, soy, milk, egg, fish, shellfish or tree nut ingredients. Produced in a gmp facility that processes other ingredients containing these allergens."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Consult physician if pregnant/nursing, taking medication (especially immune-suppressing drugs), or have a medical condition (especially if immune system is compromised). Keep out of reach of children.",
+          "The probiotic strains in this product have been identity-verified using DNA-fingerprinting technology."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-now-foods-acetyl-l-carnitine-500-mg-100-veg-capsules",
+    "slug": "now-foods-acetyl-l-carnitine-500-mg-100-veg-capsules",
+    "shop": "wellness-products",
+    "name": "NOW Foods, Acetyl-L-Carnitine, 500 mg, 100 Veg Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 5989.0,
+    "currency": "KES",
+    "description": "Boost metabolism &amp; brain power with NOW Acetyl-L Carnitine 500 mg.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071dd73fcd2.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071dd73fcd2.png",
+        "title": "NOW Foods, Acetyl-L-Carnitine, 500 mg, 100 Veg Capsules"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071e11bcf72.png",
+        "title": "NOW Foods, Acetyl-L-Carnitine, 500 mg, 100 Veg Capsules"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/now-foods-acetyl-l-carnitine-500-mg-100-veg-capsules",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Brain and Nerve Cell Function",
+          "Transports Fatty Acids",
+          "Boosts Cellular Energy",
+          "Non-GMO",
+          "A Dietary Supplement",
+          "Vegetarian/Vegan",
+          "Kosher",
+          "Amino Acids",
+          "Family Owned Since 1968",
+          "GMP Quality Assured",
+          "Acetyl-L-Carnitine (ALC) is a modified amino acid that supports cellular energy production by assisting in the transport of fat into the mitochondria where it is converted into ATP (cellular fuel). ALC is a highly bioavailable form of carnitine that can cross the blood-brain barrier, where it helps to neutralize free radicals, supports mitochondrial function and helps to maintain normal neurotransmitter activity. Clinical studies suggest that ALC helps to maintain optimal neurological health."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 1-2 capsules 1 to 2 times daily as needed."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Hypromellose (cellulose capsule), rice flour, stearic acid (vegetable source) and silicon dioxide.",
+          "Not manufactured with yeast, wheat, gluten, soy, milk, egg, fish, shellfish or tree nut ingredients. Produced in a GMP facility that processes other ingredients containing these allergens."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "For adults only. Consult physician if pregnant/nursing, taking medication, or have a medical condition. Keep out of reach of children.",
+          "Natural color variation may occur in this product.",
+          "Store in a cool, dry place after opening."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-now-foods-coq10-30-mg-240-veg-capsules",
+    "slug": "now-foods-coq10-30-mg-240-veg-capsules",
+    "shop": "wellness-products",
+    "name": "NOW Foods, CoQ10, 30 mg, 240 Veg Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 5980.0,
+    "currency": "KES",
+    "description": "Powerful antioxidant to support cardiovascular &amp; neurological health.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071effdeb9e.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071effdeb9e.png",
+        "title": "NOW Foods, CoQ10, 30 mg, 240 Veg Capsules"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_64071effdeb01.png",
+        "title": "NOW Foods, CoQ10, 30 mg, 240 Veg Capsules"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/now-foods-coq10-30-mg-240-veg-capsules",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Cardiovascular Health",
+          "Supports Heart Function",
+          "Cellular Energy Production",
+          "Non-GMO Project Verified",
+          "A Dietary Supplement",
+          "Kosher",
+          "Vegetarian / Vegan",
+          "General Health",
+          "Family Owned since 1968",
+          "GMP Quality Assured",
+          "Coenzyme Q10 (CoQ10) is a vitamin-like compound that plays a central role in cellular energy production. CoQ10 is found throughout the body, but is especially concentrated in the heart, liver, and kidney and production has been found to decline with age. CoQ10 works as a potent free radical scavenger in cell membranes, as well as within blood vessels. Years of scientific research have shown that CoQ10 helps to maintain a healthy heart and vascular system."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 1 capsule 1 to 3 times daily with food."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Rice flour and hypromellose (cellulose capsule).",
+          "Not manufactured with wheat, gluten, soy, corn, milk, egg, fish, shellfish or tree nut ingredients. Produced in a GMP facility that processes other ingredients containing theses allergens.",
+          "NOW® CoQ10 is a pharmaceutical grade. NOW CoQ10 products contain only the natural, all-trans form of CoQ10 produced by fermentation."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "For adults only. Consult physician if pregnant/nursing, taking medication, or have a medical condition. Keep out of reach of children.",
+          "Natural color variation may occur in this product.",
+          "Store in a cool, dry place after opening."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-natrol-dhea-25-mg-180-tablets",
+    "slug": "natrol-dhea-25-mg-180-tablets",
+    "shop": "wellness-products",
+    "name": "Natrol, DHEA, 25 mg, 180 Tablets",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4500.0,
+    "currency": "KES",
+    "description": "Increase energy and vitality with Natrol DHEA 25mg. 180 tablets.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6407204ab3c7a.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6407204ab3c7a.png",
+        "title": "Natrol, DHEA, 25 mg, 180 Tablets"
+      },
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_6407204b0562a.png",
+        "title": "Natrol, DHEA, 25 mg, 180 Tablets"
+      }
+    ],
+    "tags": [
+      "sleep-relaxation",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/natrol-dhea-25-mg-180-tablets",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Mood & Stress",
+          "Promotes Balanced Hormone Levels that Decline with Age",
+          "Supports a Healthy Mood",
+          "Value Size",
+          "Vegetarian",
+          "Dietary Supplement",
+          "Natrol® DHEA 25 mg:",
+          "Promotes balanced DHEA levels that decline with age to help support a healthy mood."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "Take 1 tablet, one time daily, with a meal.",
+          "Important! Read all information and warnings before use."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Microcrystalline cellulose, silicon dioxide, magnesium stearate, stearic acid, cellulose gum, maltodextrin, gum arabic.",
+          "No: Milk, egg, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, yeast, artificial colors or flavors, added sugar or preservatives."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Not for use by individuals under the age of 18 years. Do not use if pregnant or nursing. Consult a physician or licensed, qualified healthcare professional before using this product if you have, or have a family history of breast cancer, prostate cancer, prostate enlargement, heart disease or low \"good\" cholesterol (HDL); or if you are using any other dietary supplement, prescription drug or over-the-counter drug. Do not exceed recommended serving. Exceeding recommended serving may cause serious adverse health effects. Possible side effects include acne, hair loss, hair growth on the face (in women), aggressiveness, irritability and increased levels of estrogen. Discontinue use and call a physician or licensed, qualified healthcare professional immediately if you experience rapid heartbeat, dizziness, blurred vision, or similar symptoms.",
+          "Store in a cool, dry place.",
+          "Keep out of reach of children."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-viusid-oral-solution-100ml",
+    "slug": "viusid-oral-solution-100ml",
+    "shop": "wellness-products",
+    "name": "Viusid Oral Solution 100ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2100.0,
+    "currency": "KES",
+    "description": "Tonic for a healthy immune system. Viusid Oral Solution 100ml.",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ae8beb3c2f.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ae8beb3c2f.png",
+        "title": "Viusid Oral Solution 100ml"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/viusid-oral-solution-100ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Food supplement based on Amino Acids, Monoammonium Glycyrrhizinate, Vitamins and Zinc. With sweetener.",
+          "Recommended dose",
+          "100ml oral solution:",
+          "Children: 1 teaspoon of coffee (5ml), 3 times a day",
+          "Adults: 1 tablespoon (10ml), 3 times a day",
+          "Vials :",
+          "Children: ½ vial a day (15ml)",
+          "Adults: 1 vial a day (30ml)",
+          "Warnings",
+          "Food supplements should not be used as a substitute for a varied and balanced diet and a healthy lifestyle. Do not exceed the expressly recommended daily dose. Keep out of the reach of little kids. Not recommended for children under 3 years old. Do not use for more than 6 weeks without medical advice. Contains sweetener.",
+          "Benefits",
+          "Vitamin C contributes to the normal functioning of the immune system and to the protection of cells against oxidative damage."
+        ]
+      },
+      {
+        "title": "Composition",
+        "items": [
+          "Malic Acid",
+          "L-Arginine",
+          "L-Glycine",
+          "Licorice Extract (Glycyrrhiza glabra L.)",
+          "Sodium benzoate",
+          "Potassium sorbate",
+          "Vitamin C (L-ascorbic acid)",
+          "Lemon scent",
+          "Sucralose",
+          "Zinc sulfate",
+          "Pantothenic Acid (Calcium D-Pantothenate)",
+          "Vitamin B6 (pyridoxine hydrochloride)",
+          "Folic Acid (Pteroylmonoglutamic Acid)",
+          "Vitamin B12 (Cyanocobalamin)",
+          "Water q.s.p.",
+          "*Allergens : Contains shellfish"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-viusid-21-sachets",
+    "slug": "viusid-21-sachets",
+    "shop": "wellness-products",
+    "name": "Viusid 21 Sachets",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 5000.0,
+    "currency": "KES",
+    "description": "Combat colds &amp; flu with Viusid 21 sachets. Boost immunity &amp; restore energy!",
+    "image": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ec98ec237f.png",
+    "imageGallery": [
+      {
+        "url": "https://static.s123-cdn-static-d.com/uploads/7631520/normal_640ec98ec237f.png",
+        "title": "Viusid 21 Sachets"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/viusid-21-sachets",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Description",
+          "Food supplement based on Amino Acids, Plants, Vitamins and Zinc. With sweetener.",
+          "Recommended dose",
+          "Children: 1 dose every 12 hours",
+          "Adults: 1 dose every 8 hours",
+          "Warnings",
+          "Food supplements should not be used as a substitute for a varied and balanced diet and a healthy lifestyle. Do not exceed the expressly recommended daily dose. Keep out of the reach of little kids. Not recommended for children under 3 years old. Do not use for more than 6 weeks without medical advice. Contains sweetener.",
+          "Benefits",
+          "Vitamin C contributes to the normal function of the immune system and to the protection of cells against oxidative damage.",
+          "Composition",
+          "Maltodextrin",
+          "L-Arginine",
+          "Malic Acid",
+          "Orange scent",
+          "Citric acid",
+          "Alfalfa (Medicago sativa L.) extract",
+          "Licorice Extract (Glycyrrhiza glabra L.)",
+          "Vitamin C (L-ascorbic acid)",
+          "Aspartame",
+          "Zinc sulfate",
+          "Honey",
+          "Sodium benzoate",
+          "Potassium Sorbate",
+          "Pantothenic Acid (Calcium D-Pantothenate)",
+          "Vitamin B6 (pyridoxine hydrochloride)",
+          "Folic Acid (Pteroylmonoglutamic Acid)",
+          "Vitamin B12 (Cyanocobalamin)",
+          "*Allergens : Contains shellfish"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-classic-chocolate",
+    "slug": "replace-classic-chocolate",
+    "shop": "wellness-products",
+    "name": "Replace® Classic Chocolate",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Replace® Classic is a high-quality supplement designed to support overall wellness and vitality.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_67781d97a53ef.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67781d97a53ef.jpg",
+        "title": "Replace® Classic Chocolate"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade5ad23980.png",
+        "title": "Replace® Classic Chocolate"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade5ad0049b.png",
+        "title": "Replace® Classic Chocolate"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-classic-chocolate",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "YOUR MEAL IN A GLASS At times, your busy lifestyle and on-the-run eating habits can leave you feeling tired and weak when you are not getting sufficient levels of the right nutrients your body needs. If you have a poor appetite or cannot eat properly or at all, it is also difficult to get the right balance of nutrients your body needs. We’re all looking for convenient solutions that simplify our lives and help us to stay healthy and on top of our game.",
+          "Replace ® is your convenient meal in a glass nutritional supplement. That helps you be proactive about your wellbeing. Replace ® is a meal replacement or a nutritional supplement and is a great, tasty way to get the energy and strength that you need to live a healthy lifestyle. Restoring and maintaining essential nutrients in the right amounts, is now quick and easy with Replace ® .",
+          "Replace ® Classic is: • High in Energy • High in Protein • High in Omega-3 fatty acids • Contains 26 Vitamins & Minerals • Source of Fibre as packed • Lactose & Gluten Free • Cholesterol Free Replace ® Your Meal in a Glass to stay ON-THE-GO!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-classic-strawberry",
+    "slug": "replace-classic-strawberry",
+    "shop": "wellness-products",
+    "name": "Replace® Classic Strawberry",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Replace® Classic is a high-quality supplement designed to support overall wellness and vitality.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_67781d578c210.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67781d578c210.jpg",
+        "title": "Replace® Classic Strawberry"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade5c3c5823.png",
+        "title": "Replace® Classic Strawberry"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade5c3a17cf.png",
+        "title": "Replace® Classic Strawberry"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-classic-strawberry",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "YOUR MEAL IN A GLASS At times, your busy lifestyle and on-the-run eating habits can leave you feeling tired and weak when you are not getting sufficient levels of the right nutrients your body needs. If you have a poor appetite or cannot eat properly or at all, it is also difficult to get the right balance of nutrients your body needs. We’re all looking for convenient solutions that simplify our lives and help us to stay healthy and on top of our game.",
+          "Replace ® is your convenient meal in a glass nutritional supplement. That helps you be proactive about your wellbeing. Replace ® is a meal replacement or a nutritional supplement and is a great, tasty way to get the energy and strength that you need to live a healthy lifestyle. Restoring and maintaining essential nutrients in the right amounts, is now quick and easy with Replace ® .",
+          "Replace ® Classic is: • High in Energy • High in Protein • High in Omega-3 fatty acids • Contains 26 Vitamins & Minerals • Source of Fibre as packed • Lactose & Gluten Free • Cholesterol Free Replace ® Your Meal in a Glass to stay ON-THE-GO!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-diabetic-shake",
+    "slug": "replace-diabetic-shake",
+    "shop": "wellness-products",
+    "name": "Replace® Diabetic Shake",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2450.0,
+    "currency": "KES",
+    "description": "Replace® Diabetic Shake is a tasty and convenient supplement designed to support the nutritional needs of individuals managing diabetes.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed5a2b33471.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed5a2b33471.png",
+        "title": "Replace® Diabetic Shake"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade48639fb4.png",
+        "title": "Replace® Diabetic Shake"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade486489eb.png",
+        "title": "Replace® Diabetic Shake"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-diabetic-shake",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Planning meals can be challenging in our modern day and age with our busy lifestyles and easy access to fast foods that often do not provide our bodies with the sufficient nutrition.",
+          "Managing your nutrition is now oh so easy with",
+          "Replace® Diabetic Meal in a Glass.",
+          "You can enjoy Replace® Diabetic knowing that this diabetic shake is packed full of the right nutrients to help you to manage your blood sugar levels.",
+          "Replace® Diabetic is also quick and easy to prepare, smooth, satisfying and offers 3 flavours that taste delicious!",
+          "BENEFITS OF REPLACE® DIABETIC",
+          "Replace® Diabetic is a low GI meal replacement endorsed by the GI Foundation. Low GI foods are digested slowly and gradually release glucose into your blood stream.",
+          "Blood Sugar Regulation Support:",
+          "• Isomaltulose (PalatinoseTM) is a slow-release carbohydrate",
+          "• NUTRIOSE® Fibre induces a lower glycaemic response",
+          "• High in Fibre as packed",
+          "• Very high in Chromium Picolinate, a mineral for glycaemic control support",
+          "Immune Support:",
+          "• High in Vitamin C, E, Zinc & Selenium (Antioxidants)",
+          "• High in Vitamin B2, B6, B12 and Folic Acid",
+          "Heart Health Support:",
+          "• High in Vitamin B1 & Omega-3 fatty acids",
+          "• Trans fat free",
+          "• High in Protein",
+          "• Lactose & Gluten Free",
+          "• Vegetarian Friendly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-junior-strawberry",
+    "slug": "replace-junior-strawberry",
+    "shop": "wellness-products",
+    "name": "Replace® Junior Strawberry",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Our Replace® Junior supplement is specially formulated to support the overall health and development of young kids.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_67781d0e25099.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67781d0e25099.jpg",
+        "title": "Replace® Junior Strawberry"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade51baa917.png",
+        "title": "Replace® Junior Strawberry"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade51b790f5.png",
+        "title": "Replace® Junior Strawberry"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-junior-strawberry",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "HELPING JUNIORS TO GET THE RIGHT NUTRITION TO UNLOCK THEIR FULL POTENTIAL With your demanding, busy lifestyle as a parent, ensuring that your kids eat nutritious meals can be a challenge. Healthy nutrition requires meal and shopping planning and, let us face it, between work, getting kids to school, after school activities, helping with homework and more, it can be difficult to find the time. Kids can also be picky or fussy about what they want to eat, especially younger children. Picky eating can result in kids not getting the right amounts of specific nutrients that their bodies need. Replace® Junior offers optimised nutrition in a colourful, bright tin that helps kids to be excited about trying this delicious shake. Replace® Junior is the Meal in a Glass that offers a great solution for busy parents who are looking for a convenient, quick, and easy way to ensure that their children get the nutrients they need to support their wellbeing. This delicious shake has been specifically formulated for kids from 3 to 12 years of age and is available in three delicious flavours: Vanilla, Strawberry and Chocolate. With Replace® Junior you can relax knowing that your child is getting a nutritional supplement that provides the right mix of protein, carbohydrates, and fats as well as vitamins and minerals to support the needs of your growing child.",
+          "BENEFITS Optimum growth and development: • Very high in Omega-3 fatty acids",
+          "Supports Immune Function: • High in Vitamin B6, C & D • Source of Vitamin A & E, Iron, Selenium, and Zinc • High in Copper",
+          "Supports Brain Function: • Very high in Omega-3 fatty acids •Source of Calcium for maintaining healthy bones and teeth • High in vitamin B1, B2, B5, B12 • High in Protein • Lactose and Gluten free",
+          "Replace Junior is a Proud South African Product. So lekker coz its Local!",
+          "WHEN TO USE REPLACE® JUNIOR Replace® Junior can be used throughout the day as a convenient meal (full serving) or snack (half serving) for school going children. Replace Junior is: • Ideal for busy mornings • Breakfast Shake on the run • Great for easy Lunch • At home when you are busy • In the car on the way to after school activities • As an any time of the day snack • A great way to shake together an easy dinner when you are working late or during load shedding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-junior-vanilla",
+    "slug": "replace-junior-vanilla",
+    "shop": "wellness-products",
+    "name": "Replace® Junior Vanilla",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Our Replace® Junior supplement is specially formulated to support the overall health and development of young kids.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed62ef4b39f.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed62ef4b39f.png",
+        "title": "Replace® Junior Vanilla"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade54faa72c.png",
+        "title": "Replace® Junior Vanilla"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade54f8bf0c.png",
+        "title": "Replace® Junior Vanilla"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-junior-vanilla",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "HELPING JUNIORS TO GET THE RIGHT NUTRITION TO UNLOCK THEIR FULL POTENTIAL With your demanding, busy lifestyle as a parent, ensuring that your kids eat nutritious meals can be a challenge. Healthy nutrition requires meal and shopping planning and, let us face it, between work, getting kids to school, after school activities, helping with homework and more, it can be difficult to find the time. Kids can also be picky or fussy about what they want to eat, especially younger children. Picky eating can result in kids not getting the right amounts of specific nutrients that their bodies need. Replace® Junior offers optimised nutrition in a colourful, bright tin that helps kids to be excited about trying this delicious shake. Replace® Junior is the Meal in a Glass that offers a great solution for busy parents who are looking for a convenient, quick, and easy way to ensure that their children get the nutrients they need to support their wellbeing. This delicious shake has been specifically formulated for kids from 3 to 12 years of age and is available in three delicious flavours: Vanilla, Strawberry and Chocolate. With Replace® Junior you can relax knowing that your child is getting a nutritional supplement that provides the right mix of protein, carbohydrates, and fats as well as vitamins and minerals to support the needs of your growing child.",
+          "BENEFITS Optimum growth and development: • Very high in Omega-3 fatty acids",
+          "Supports Immune Function: • High in Vitamin B6, C & D • Source of Vitamin A & E, Iron, Selenium, and Zinc • High in Copper",
+          "Supports Brain Function: • Very high in Omega-3 fatty acids •Source of Calcium for maintaining healthy bones and teeth • High in vitamin B1, B2, B5, B12 • High in Protein • Lactose and Gluten free",
+          "Replace Junior is a Proud South African Product. So lekker coz its Local!",
+          "WHEN TO USE REPLACE® JUNIOR Replace® Junior can be used throughout the day as a convenient meal (full serving) or snack (half serving) for school going children. Replace Junior is: • Ideal for busy mornings • Breakfast Shake on the run • Great for easy Lunch • At home when you are busy • In the car on the way to after school activities • As an any time of the day snack • A great way to shake together an easy dinner when you are working late or during load shedding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-junior-chocolate",
+    "slug": "replace-junior-chocolate",
+    "shop": "wellness-products",
+    "name": "Replace® Junior Chocolate",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Our Replace® Junior supplement is specially formulated to support the overall health and development of young kids.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_67781c90b0f0a.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67781c90b0f0a.jpg",
+        "title": "Replace® Junior Chocolate"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade5f39e968.png",
+        "title": "Replace® Junior Chocolate"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade5f382610.png",
+        "title": "Replace® Junior Chocolate"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-junior-chocolate",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "HELPING JUNIORS TO GET THE RIGHT NUTRITION TO UNLOCK THEIR FULL POTENTIAL With your demanding, busy lifestyle as a parent, ensuring that your kids eat nutritious meals can be a challenge. Healthy nutrition requires meal and shopping planning and, let us face it, between work, getting kids to school, after school activities, helping with homework and more, it can be difficult to find the time. Kids can also be picky or fussy about what they want to eat, especially younger children. Picky eating can result in kids not getting the right amounts of specific nutrients that their bodies need. Replace® Junior offers optimised nutrition in a colourful, bright tin that helps kids to be excited about trying this delicious shake. Replace® Junior is the Meal in a Glass that offers a great solution for busy parents who are looking for a convenient, quick, and easy way to ensure that their children get the nutrients they need to support their wellbeing. This delicious shake has been specifically formulated for kids from 3 to 12 years of age and is available in three delicious flavours: Vanilla, Strawberry and Chocolate. With Replace® Junior you can relax knowing that your child is getting a nutritional supplement that provides the right mix of protein, carbohydrates, and fats as well as vitamins and minerals to support the needs of your growing child.",
+          "BENEFITS Optimum growth and development: • Very high in Omega-3 fatty acids",
+          "Supports Immune Function: • High in Vitamin B6, C & D • Source of Vitamin A & E, Iron, Selenium, and Zinc • High in Copper",
+          "Supports Brain Function: • Very high in Omega-3 fatty acids •Source of Calcium for maintaining healthy bones and teeth • High in vitamin B1, B2, B5, B12 • High in Protein • Lactose and Gluten free",
+          "Replace Junior is a Proud South African Product. So lekker coz its Local!",
+          "WHEN TO USE REPLACE® JUNIOR Replace® Junior can be used throughout the day as a convenient meal (full serving) or snack (half serving) for school going children. Replace Junior is: • Ideal for busy mornings • Breakfast Shake on the run • Great for easy Lunch • At home when you are busy • In the car on the way to after school activities • As an any time of the day snack • A great way to shake together an easy dinner when you are working late or during load shedding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-replace-classic",
+    "slug": "replace-classic",
+    "shop": "wellness-products",
+    "name": "Replace® Classic",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Replace® Classic is a high-quality supplement designed to support overall wellness and vitality.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed6262e3dc0.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_66ed6262e3dc0.png",
+        "title": "Replace® Classic"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade588ab8cc.png",
+        "title": "Replace® Classic"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_67ade58884a2a.png",
+        "title": "Replace® Classic"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/replace-classic",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "YOUR MEAL IN A GLASS At times, your busy lifestyle and on-the-run eating habits can leave you feeling tired and weak when you are not getting sufficient levels of the right nutrients your body needs. If you have a poor appetite or cannot eat properly or at all, it is also difficult to get the right balance of nutrients your body needs. We’re all looking for convenient solutions that simplify our lives and help us to stay healthy and on top of our game.",
+          "Replace ® is your convenient meal in a glass nutritional supplement. That helps you be proactive about your wellbeing. Replace ® is a meal replacement or a nutritional supplement and is a great, tasty way to get the energy and strength that you need to live a healthy lifestyle. Restoring and maintaining essential nutrients in the right amounts, is now quick and easy with Replace ® .",
+          "Replace ® Classic is: • High in Energy • High in Protein • High in Omega-3 fatty acids • Contains 26 Vitamins & Minerals • Source of Fibre as packed • Lactose & Gluten Free • Cholesterol Free Replace ® Your Meal in a Glass to stay ON-THE-GO!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nutricost-soy-isoflavones-150-mg-180-capsules",
+    "slug": "nutricost-soy-isoflavones-150-mg-180-capsules",
+    "shop": "wellness-products",
+    "name": "Nutricost, Soy Isoflavones, 150 mg, 180 Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 6500.0,
+    "currency": "KES",
+    "description": "Boost your nutritional intake with Nutricost, Soy Isoflavones, 150 mg, 180 Capsules. This supplement is rich in isoflavones derived from soy, offering potential benefits for heart health, bone density, and menopausal support. Each easy-to-swallow capsule is formulated to deliver optimal potency and effectiveness, ensuring you get the most out of every dose.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_66fbd6c5e48ae.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_66fbd6c5e48ae.png",
+        "title": "Nutricost, Soy Isoflavones, 150 mg, 180 Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_66fbd6c7053f6.png",
+        "title": "Nutricost, Soy Isoflavones, 150 mg, 180 Capsules"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nutricost-soy-isoflavones-150-mg-180-capsules",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "40% Isoflavones",
+          "150 mg Per Serving",
+          "Dietary Supplement",
+          "Nutricost Quality Guaranteed",
+          "Vegetarian Product",
+          "GMP Compliant Facility",
+          "Non-GMO Product",
+          "Third Party Tested",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As a dietary supplement, take 1 capsule daily with 8-12 oz of water or as directed by your healthcare professional."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Rice flour, hypromellose (cellulose) capsule.",
+          "Contains: Soy."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "For healthy individuals 18 years and older. Consult a healthcare professional prior to use if you are pregnant or nursing, taking medication, or have a medical condition. Keep out of reach of children. Do not use if safety seal is broken or missing.",
+          "Store in a cool, dry place."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-21st-century-cinnamon-plus-chromium-2-000-mg-120-vegetarian-capsules-500-mg-per-capsule",
+    "slug": "21st-century-cinnamon-plus-chromium-2-000-mg-120-vegetarian-capsules-500-mg-per-capsule",
+    "shop": "wellness-products",
+    "name": "21st Century, Cinnamon Plus Chromium, 2,000 mg, 120 Vegetarian Capsules (500 mg per Capsule)",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2500.0,
+    "currency": "KES",
+    "description": "Support your blood sugar levels with 21st Century Cinnamon Plus Chromium capsules. Maintain healthy metabolism.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_671226df0c15e.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_671226df0c15e.png",
+        "title": "21st Century, Cinnamon Plus Chromium, 2,000 mg, 120 Vegetarian Capsules (500 mg per Capsule)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_671226df8f6a3.png",
+        "title": "21st Century, Cinnamon Plus Chromium, 2,000 mg, 120 Vegetarian Capsules (500 mg per Capsule)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_671226df95bee.png",
+        "title": "21st Century, Cinnamon Plus Chromium, 2,000 mg, 120 Vegetarian Capsules (500 mg per Capsule)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_671226dfcf7c7.png",
+        "title": "21st Century, Cinnamon Plus Chromium, 2,000 mg, 120 Vegetarian Capsules (500 mg per Capsule)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_671226e053e64.png",
+        "title": "21st Century, Cinnamon Plus Chromium, 2,000 mg, 120 Vegetarian Capsules (500 mg per Capsule)"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/21st-century-cinnamon-plus-chromium-2-000-mg-120-vegetarian-capsules-500-mg-per-capsule",
+    "detailSections": [
+      {
+        "title": "Description",
+        "items": [
+          "Metabolism Support",
+          "2,000 mg Per Serving",
+          "Dietary Supplement",
+          "Gluten Free",
+          "Guaranteed Quality - Laboratory Tested",
+          "Cinnamon and Chromium Picolinate both support normal sugar and carbohydrate metabolism when combined with a healthy diet and exercise program."
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As a dietary supplement, adults take four (4) capsules with any meal, twice daily - two (2) in the morning and two (2) in the evening, or as directed by a healthcare provider. Do not exceed recommended dosage. Individual results may vary."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Cellulose, oat fiber, rice bran, magnesium silicate, magnesium stearate, silicon dioxide.",
+          "No added sugar, salt, yeast, preservatives or artificial flavors."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Consult a healthcare provider prior to use if pregnant, nursing, on medications, have a medical condition or are planning a medical procedure. Stop use and contact a physician if adverse reactions occur.",
+          "Keep out of reach of children. Do not use if product appears to be tampered with or seal is broken. Store at room temperature."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-lifegain-junior-advanced-nutritional-supplement-shake",
+    "slug": "lifegain-junior-advanced-nutritional-supplement-shake",
+    "shop": "wellness-products",
+    "name": "Lifegain® Junior Advanced Nutritional Supplement Shake",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3400.0,
+    "currency": "KES",
+    "description": "Lifegain® Junior is an Advanced Nutritional Supplement with key nutrients that assist in building and regaining children’s physical strength. Lifegain® Junior is easy to digest and ideal for children who have a poor appetite or are picky eaters.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_687e289ab100e.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_687e289ab100e.jpg",
+        "title": "Lifegain® Junior Advanced Nutritional Supplement Shake"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_687e28dac1f3f.png",
+        "title": "Lifegain® Junior Advanced Nutritional Supplement Shake"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/lifegain-junior-advanced-nutritional-supplement-shake",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Lifegain ® Junior’s Non-GMO soy-based formula provides:",
+          "Triple protein blend naturally rich in amino acids to support normal growth.",
+          "Calcium and magnesium for the maintenance of healthy bones and teeth we well as healthy muscle function.",
+          "Vitamin D3, Vitamin C, iron and Zinc for a normal healthy immune system.",
+          "24 vitamins and minerals, fibre and essential fatty acids for maintenance of good health and wellbeing.",
+          "Lifegain ® Junior is*: • High in protein, energy, omega-3 fatty acids, 12 vitamins and 8 minerals • Gluten, lactose, cholesterol, trans fat and preservative free • Contains no added sugar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-lifegain-adult-advanced-nutritional-supplement-shake",
+    "slug": "lifegain-adult-advanced-nutritional-supplement-shake",
     "shop": "wellness-products",
     "name": "Lifegain® Adult Advanced Nutritional Supplement Shake",
     "kind": "product",
-    "unitLabel": "per tub",
-    "price": 26.0,
-    "currency": "USD",
-    "description": "A complete, balanced nutritional supplement shake for adults, supporting energy and recovery alongside a normal diet.",
-    "image": "/products/lifegain-main.jpg",
+    "unitLabel": "per item",
+    "price": 3400.0,
+    "currency": "KES",
+    "description": "ALL-IN-ONE ADVANCED NUTRITIONAL SUPPLEMENT\r\n\r\nThere are times when our bodies simply need more than usual nutritional assistance to support our physical and emotional wellbeing.\r\n\r\nLifegain is an All-IN-ONE Advanced Nutritional Supplement that offers beyond everyday nutrition when you need specialised support. Lifegain’s scientific formula contains a unique triple protein blend and 50 quality nutrients that assists with maintaining and replenishing your body’s nutrient levels to regain physical strength &amp; enhance quality of life.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_687e2bb749ee4.jpg",
     "imageGallery": [
-      { "url": "/products/lifegain-main.jpg", "title": "Lifegain Adult Nutritional Supplement Shake" },
-      { "url": "/products/lifegain-1.jpg", "title": "Lifegain vanilla 300g" }
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_687e2bb749ee4.jpg",
+        "title": "Lifegain® Adult Advanced Nutritional Supplement Shake"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_687e2bc14d592.png",
+        "title": "Lifegain® Adult Advanced Nutritional Supplement Shake"
+      }
     ],
-    "tags": ["new", "popular", "weight-management"],
+    "tags": [
+      "supplements"
+    ],
     "stockStatus": "in-stock",
     "domain": "wellness",
-    "featured": false
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/lifegain-adult-advanced-nutritional-supplement-shake",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Lifegain® is an Advanced Nutritional Supplement containing essential nutrients that can provide support to those who are: • Maintaining health and wellbeing • Managing the effects of age • Managing illness • Recovering from surgery, injury or hospitalisation",
+          "Lifegain’s® unique Non-GMO soy-based formula provides the benefits of essential nutrients: • A unique triple protein blend to support growth and maintenance of muscle mass. • High in energy • Immune and digestive health • Glutamine, vitamin D3, vitamin C, iron and zinc for Immune Support • Source of fibre as packed • 24 Vitamins and Minerals for maintenance of good health and wellbeing • High in Omega-3 fatty acids • Diabetic Friendly* • Trans fat free • Lactose & Gluten free • No added sugar • Low in Carbohydrates (No refined Carbohydrates) • Cholesterol free • Lacto-Vegetarian Friendly",
+          "*Suitable for people with diabetes without impaired renal function. Not suitable for people with soy and milk protein allergy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-panplus-gold-capsules",
+    "slug": "panplus-gold-capsules",
+    "shop": "wellness-products",
+    "name": "PanPlus® Gold Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3800.0,
+    "currency": "KES",
+    "description": "PanPlus® Gold Capsules are a premium hair supplement designed to support healthy hair growth, strength, and shine from within. Take daily as directed to nourish follicles, reduce breakage, and promote fuller-looking hair. Great value for consistent, long-term support.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b1635b9c45.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b1635b9c45.png",
+        "title": "PanPlus® Gold Capsules"
+      }
+    ],
+    "tags": [
+      "supplements",
+      "hair-growth-anti-hair-loss"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/panplus-gold-capsules",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-21st-century-soy-isoflavones-extract-standardized-60-vegetarian-capsules-50-mg-per-capsules",
+    "slug": "21st-century-soy-isoflavones-extract-standardized-60-vegetarian-capsules-50-mg-per-capsules",
+    "shop": "wellness-products",
+    "name": "21st Century, Soy Isoflavones Extract, Standardized, 60 Vegetarian Capsules (50 mg per Capsules)",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2300.0,
+    "currency": "KES",
+    "description": "Designed for women’s wellness and everyday hair-support goals, these Soy Isoflavones capsules provide a consistent 50 mg standardized extract per serving. Easy to use at home or on the go, offering reliable quality and value in every bottle.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2a89915cd.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2a89915cd.png",
+        "title": "21st Century, Soy Isoflavones Extract, Standardized, 60 Vegetarian Capsules (50 mg per Capsules)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2a89934ba.png",
+        "title": "21st Century, Soy Isoflavones Extract, Standardized, 60 Vegetarian Capsules (50 mg per Capsules)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2a8994ab9.png",
+        "title": "21st Century, Soy Isoflavones Extract, Standardized, 60 Vegetarian Capsules (50 mg per Capsules)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2a899619f.png",
+        "title": "21st Century, Soy Isoflavones Extract, Standardized, 60 Vegetarian Capsules (50 mg per Capsules)"
+      }
+    ],
+    "tags": [
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/21st-century-soy-isoflavones-extract-standardized-60-vegetarian-capsules-50-mg-per-capsules",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "Women's Health Support",
+          "Herbal Supplement",
+          "Gluten Free",
+          "Non-GMO",
+          "Suitable For Vegans",
+          "Guaranteed Quality",
+          "Laboratory Tested",
+          "Trusted Quality For Over 30 Years",
+          "Soy Isoflavones support women's health especially during midlife years."
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 05/2012",
+          "Shipping weight: 0.07 kg",
+          "Product code: CEN-22306",
+          "UPC: 740985223062",
+          "Package quantity: 60 count",
+          "Dimensions: 4.6 x 6.1 x 9.4 cm, 0.07 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As an herbal supplement, adults take two (2) capsules daily with any meal or as directed by a healthcare provider. Do not exceed recommended dosage."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Oat fiber, rice bran, cellulose, silicon dioxide. Contains <2% of: Magnesium silicate, magnesium stearate.",
+          "Contains soy.",
+          "No added sugar, salt, yeast, preservatives or artificial flavors."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Individual results may vary.",
+          "Consult a healthcare provider prior to use if pregnant, nursing, on medications, have a medical condition or are planning a medical procedure. Stop use and contact a physician if adverse reactions occur.",
+          "Keep out of reach of children. Do not use if product appears to be tampered with or seal is broken. Store at room temperature."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-21st-century-dhea-25mg-90-capsules",
+    "slug": "21st-century-dhea-25mg-90-capsules",
+    "shop": "wellness-products",
+    "name": "21st Century, DHEA 25mg, 90 Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 2200.0,
+    "currency": "KES",
+    "description": "Boost your wellness plan with DHEA 25mg capsules designed to support hormonal balance and energy levels. Easy-to-swallow capsules fit seamlessly into daily use. Great value with 90 servings per bottle for long-term supplementation.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2be661199.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2be661199.png",
+        "title": "21st Century, DHEA 25mg, 90 Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2be66320a.png",
+        "title": "21st Century, DHEA 25mg, 90 Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2be664a88.png",
+        "title": "21st Century, DHEA 25mg, 90 Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2be666ce3.png",
+        "title": "21st Century, DHEA 25mg, 90 Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2be668381.png",
+        "title": "21st Century, DHEA 25mg, 90 Capsules"
+      }
+    ],
+    "tags": [
+      "sleep-relaxation",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/21st-century-dhea-25mg-90-capsules",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "For Health & Lifestyle",
+          "25 mg",
+          "Dietary Supplement",
+          "Gluten Free",
+          "Non GMO",
+          "Trusted Quality For Over 30 Years",
+          "Guaranteed Quality",
+          "Laboratory Tested",
+          "DHEA (Dehydroepiandrosterone) is a hormone produced by the adrenal gland that supports hormone balance in the body."
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 08/2008",
+          "Shipping weight: 0.08 kg",
+          "Product code: CEN-21177",
+          "UPC: 740985211779",
+          "Package quantity: 90 count",
+          "Dimensions: 9.4 x 6.4 x 4.6 cm, 0.08 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As a dietary supplement, adults take one (1) capsule with any meal, twice daily - one (1) in the morning and one (1) in the afternoon or as directed by a healthcare provider. Do not exceed recommended dosage. Individual results may vary."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Oat fiber, gelatin, cellulose, magnesium stearate, magnesium silicate, silicon dioxide.",
+          "Contains <2% of: Gum Acacia.",
+          "No added sugar, salt, yeast, preservatives, or artificial flavors."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Not for use by those under age 18.",
+          "Consult a healthcare provider prior to use if pregnant, nursing, on medications, have a medical condition or are planning a medical procedure. Stop use and contact a physician if adverse reactions occur.",
+          "Keep out of reach of children. Do not use if product appears to be tampered with or seal is broken. Store at room temperature."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nutricost-dhea-50-mg-120-capsules",
+    "slug": "nutricost-dhea-50-mg-120-capsules",
+    "shop": "wellness-products",
+    "name": "Nutricost, DHEA, 50 mg, 120 Capsules",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3500.0,
+    "currency": "KES",
+    "description": "Support your wellness goals with Nutricost DHEA 50 mg. Simple-to-use capsules fit into your daily supplement plan and may promote energy, mood, and healthy aging. Great value with 120 servings, available at www.prodigyhealthcare.co.ke.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2cd936493.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2cd936493.png",
+        "title": "Nutricost, DHEA, 50 mg, 120 Capsules"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c2cd9398a9.png",
+        "title": "Nutricost, DHEA, 50 mg, 120 Capsules"
+      }
+    ],
+    "tags": [
+      "sleep-relaxation",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nutricost-dhea-50-mg-120-capsules",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "Dehydroepiandrosterone",
+          "Dietary Supplement",
+          "Vegetarian Product",
+          "Nutricost® Quality Guaranteed",
+          "GMP Compliant Facility",
+          "Non-GMO Product"
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 10/2023",
+          "Shipping weight: 0.09 kg",
+          "Product code: NCS-67184",
+          "UPC: 810014671840",
+          "Package quantity: 120 count",
+          "Dimensions: 11 x 6 x 5.8 cm, 0.09 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As a dietary supplement, take 1 capsule daily with 8-12 oz of water or as directed by your healthcare professional."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Rice flour, hypromellose (cellulose) capsule.",
+          "Made and quality tested in the USA with globally sourced ingredients."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "Not for use by individuals under the age of 18 years. Do not use if pregnant or nursing. Consult a physician or licensed qualified healthcare professional before using this product if you have, or have a family history of, prostate cancer, prostate enlargement, heart disease, low good\" cholesterol (HDL), or if you are using any other dietary supplement, prescription drug, or over-the-counter drug. Do not exceed recommended serving. Exceeding recommended serving may cause serious adverse health effects. Possible side effects include acne, hair loss, hair growth on the face (in women), aggressiveness, irritability, and increased levels of estrogen. Discontinue use and call a physician or licensed qualified healthcare professional immediately if you experience rapid heartbeat, dizziness, blurred vision, or other similar symptoms. Keep out of reach of children.",
+          "Store in a cool, dry place."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-nutricost-berberine-60-capsules-600-mg-per-capsule",
+    "slug": "nutricost-berberine-60-capsules-600-mg-per-capsule",
+    "shop": "wellness-products",
+    "name": "Nutricost, Berberine, 60 Capsules (600 mg per Capsule)",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 4900.0,
+    "currency": "KES",
+    "description": "Support your wellness goals with Nutricost Berberine, 60 capsules at 600 mg each. Designed for consistent daily use, it helps promote healthy metabolism and overall vitality. A cost-effective supplement option for customers shopping quality on ONLINE SHOP.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c324c5248c.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c324c5248c.png",
+        "title": "Nutricost, Berberine, 60 Capsules (600 mg per Capsule)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c324c54228.png",
+        "title": "Nutricost, Berberine, 60 Capsules (600 mg per Capsule)"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c324c55618.png",
+        "title": "Nutricost, Berberine, 60 Capsules (600 mg per Capsule)"
+      }
+    ],
+    "tags": [
+      "diabetes-care",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "diabetes",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/nutricost-berberine-60-capsules-600-mg-per-capsule",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "1,200 mg Berberine HCl Per Serving",
+          "Dietary Supplement",
+          "Nutricost® Quality Guaranteed",
+          "Vegetarian Product",
+          "GMP Compliant Facility",
+          "Non-GMO Product",
+          "Third Party Tested",
+          "Gluten Free",
+          "Berberine is a bioactive alkaloid renowned for its ability to lower blood sugar. After consumption, berberine is transported through the bloodstream to the cells where it binds to several “molecular targets” and changes their function. In particular, berberine is able to decrease insulin resistance, boost glycolysis, and decrease sugar production in the liver.",
+          "The last few decades have seen instances of type 2 diabetes skyrocket. Tens of millions of people around the world struggle to manage their blood sugar levels. Berberine may be the natural supplement that so many have been looking for. Try it today, and see what berberine can do for you!"
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 05/2024",
+          "Shipping weight: 0.07 kg",
+          "Product code: NCS-57287",
+          "UPC: 810139572879",
+          "Package quantity: 60 count",
+          "Dimensions: 10.2 x 5.5 x 5.5 cm, 0.07 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As a dietary supplement, take 2 capsules daily with 8-12 oz of water or as directed by your healthcare professional."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Hypromellose (cellulose) capsule, rice flour, silica, pure olive oil, magnesium stearate (vegetable source), microcrystalline cellulose.",
+          "Made and quality tested in the USA with globally sourced ingredients."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "For healthy individuals 18 years and older. Consult a healthcare professional prior to use if you are pregnant or nursing, taking medication, or have a medical condition. Keep out of reach of children. Do not use if safety seal is broken or missing.",
+          "Notice: Store in a cool, dry place."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-pro360-nefro-hp-400g-dialysis-care-nutritional-supplement-powder",
+    "slug": "pro360-nefro-hp-400g-dialysis-care-nutritional-supplement-powder",
+    "shop": "wellness-products",
+    "name": "Pro360 Nefro HP 400g - Dialysis Care Nutritional Supplement Powder",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Pro360 Nefro HP is a specialized nutritional supplement powder designed to support dialysis care. Helps boost daily protein and energy intake while fitting renal-friendly needs. Mix into water or beverages for convenient, consistent nutrition.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3e00f0bb4.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3e00f0bb4.png",
+        "title": "Pro360 Nefro HP 400g - Dialysis Care Nutritional Supplement Powder"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3e00f3008.jpg",
+        "title": "Pro360 Nefro HP 400g - Dialysis Care Nutritional Supplement Powder"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3e01003b5.jpg",
+        "title": "Pro360 Nefro HP 400g - Dialysis Care Nutritional Supplement Powder"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3e0101e5a.jpg",
+        "title": "Pro360 Nefro HP 400g - Dialysis Care Nutritional Supplement Powder"
+      }
+    ],
+    "tags": [
+      "dialysis-care",
+      "supplements",
+      "kidney-care"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/pro360-nefro-hp-400g-dialysis-care-nutritional-supplement-powder",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Pro360 Nefro HP is a complete renal care nutritional supplement with a sole source of nutrition. It is high in calories and protein to help the nutritional needs and replace protein lost during dialysis.",
+          "It comprises heart healthy fat blend, rich in monounsaturated fatty acids and omega-3 fatty acids to support heart health.",
+          "By replenishing the protein and other nutrients that may be lost during dialysis, Pro360 Nefro HP can help with Carb steady advanced, slow-digesting, low Glycemic Index carbohydrate complex to help manage blood sugar response. It can fit into a diabetes management plan.",
+          "Pro360 Nefro HP is a special dietary nutrition for kidney health, infuses lost nutrition and with the healthy fat formulation. High in calories and protein, with a scientifically designed kidney-friendly blend of phosphorus, potassium, and sodium helps to meet the nutrient needs of dialysis patients.",
+          "It is also suitable for patients with Pre and post-kidney transplant patients with elevated calorie and protein needs. Hospitalized patients with acute or chronic kidney disease."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-pro360-nefro-lp-400g-non-dialysis-care-nutritional-supplement-powder",
+    "slug": "pro360-nefro-lp-400g-non-dialysis-care-nutritional-supplement-powder",
+    "shop": "wellness-products",
+    "name": "Pro360 Nefro LP 400g- Non-Dialysis Care Nutritional Supplement Powder",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1900.0,
+    "currency": "KES",
+    "description": "Pro360 Nefro LP is a 400g nutritional supplement designed to support non-dialysis kidney care. Easy-to-mix powder helps manage daily nutrition with balanced energy and protein support. Ideal as a convenient meal top-up under professional guidance.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3f171b967.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3f171b967.png",
+        "title": "Pro360 Nefro LP 400g- Non-Dialysis Care Nutritional Supplement Powder"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3f171d9ad.jpg",
+        "title": "Pro360 Nefro LP 400g- Non-Dialysis Care Nutritional Supplement Powder"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c3f171f0b9.jpg",
+        "title": "Pro360 Nefro LP 400g- Non-Dialysis Care Nutritional Supplement Powder"
+      }
+    ],
+    "tags": [
+      "diabetes-care",
+      "supplements",
+      "kidney-care",
+      "dialysis-care"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "diabetes",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/pro360-nefro-lp-400g-non-dialysis-care-nutritional-supplement-powder",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Pro360 Nefro LP provides complete renal nutrition scientifically designed to meet the nutrient needs of non-dialyzed chronic kidney disease patients. It is designed with high calories and lower protein to help slow the progression of chronic kidney disease and maintain nutrition status.",
+          "Pro360 Nefro LP comprises Heart healthy lipid blend, rich in monounsaturated fatty acids (MUFA) and omega-3 fatty acids to support heart health. It also helps to manage sugar response with advanced Carb steady, slow-digesting, low GI carbohydrate complex. It can fit into a diabetes management plan."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-vitacost-melatonin-3-mg-100-tablets",
+    "slug": "vitacost-melatonin-3-mg-100-tablets",
+    "shop": "wellness-products",
+    "name": "Vitacost, Melatonin, 3 mg, 100 Tablets",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 1300.0,
+    "currency": "KES",
+    "description": "Improve your nighttime routine with Melatonin 3 mg-ideal for occasional sleeplessness, travel, and shift changes. Easy-to-swallow tablets promote healthy sleep cycles. Use nightly as needed before bed. Great value with 100 tablets per bottle.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a7ed5ac4beee.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a7ed5ac4beee.png",
+        "title": "Vitacost, Melatonin, 3 mg, 100 Tablets"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a7ed5ac4ddf8.png",
+        "title": "Vitacost, Melatonin, 3 mg, 100 Tablets"
+      }
+    ],
+    "tags": [
+      "sleep-relaxation",
+      "supplements"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/vitacost-melatonin-3-mg-100-tablets",
+    "detailSections": [
+      {
+        "title": "Overview",
+        "items": [
+          "Healthy Sleep Support",
+          "Targeted Wellness",
+          "Potency · Purity · Pride",
+          "Vegetarian",
+          "Antioxidant Support",
+          "Dietary Supplement",
+          "Natural support for healthy sleep. Also a powerful antioxidant.",
+          "What is Melatonin?",
+          "Melatonin is a hormone that’s involved in the body’s circadian rhythm and sleep cycle, as well the regulation of a variety of body functions. It’s production is triggered by darkness, with levels peaking around midnight and gradually tapering off by morning. Natural melatonin production is known to decrease with age."
+        ]
+      },
+      {
+        "title": "Specifications",
+        "items": [
+          "First available: 02/2026",
+          "Shipping weight: 0.08 kg",
+          "Product code: VCB-01727",
+          "UPC: 844197017270",
+          "Package quantity: 100 count",
+          "Dimensions: 11 x 6 x 6 cm, 0.07 kg"
+        ]
+      },
+      {
+        "title": "Suggested use",
+        "items": [
+          "As a dietary supplement for occasional sleeplessness, take 1 tablet 30 to 60 minutes before bedtime or as directed by a healthcare professional."
+        ]
+      },
+      {
+        "title": "Other ingredients",
+        "items": [
+          "Vegetable stearic acid, microcrystalline cellulose, vegetable magnesium stearate, croscarmellose sodium, hydroxypropyl methylcellulose and vegetable glycerin.",
+          "Free of: Milk, eggs, peanuts, tree nuts, crustacean shellfish, fish, soy, gluten, titanium dioxide."
+        ]
+      },
+      {
+        "title": "Warnings",
+        "items": [
+          "You may experience some residual drowsiness. If you take this product you may sleep for a full 8 hours. Not for use by those under 18 years of age. Do not take while operating machinery or driving a vehicle. Pregnant or lactating women, diabetics, hypoglycemics and people with known medical conditions (including autoimmune and depressive disorders) and/or taking drugs (including, tranquilizers, and sedatives) should consult with a licensed physician and/or pharmacist prior to taking dietary supplements. Keep out of reach of children.",
+          "Sealed with an outer shrink wrap film and an inner seal. Do not use if either seal is broken or missing. Keep dry and at room temperature (59º-86ºF [15º-30℃])."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-xylensafe-250ml",
+    "slug": "xylensafe-250ml",
+    "shop": "wellness-products",
+    "name": "Xylensafe 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 240.0,
+    "currency": "KES",
+    "description": "XylenSafe Antiseptic Liquid (4.8% Chloroxylenol) – Kills 99.9% Germs!\r\nHospital-grade disinfectant for wounds, surfaces &amp; personal hygiene. Paraben-free, fast-acting protection against bacteria, viruses &amp; fungi.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d2e35956e.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d2e35956e.png",
+        "title": "Xylensafe 250ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d518d340e.png",
+        "title": "Xylensafe 250ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/xylensafe-250ml",
+    "detailSections": [
+      {
+        "title": "Key Benefits:",
+        "items": [
+          "✔ Powerful Germ Kill – Chloroxylenol 4.8% w/v formula eliminates 99.9% of germs in 5 minutes. ✔ Versatile Use – Safe for first aid, household disinfection, laundry, and skin hygiene. ✔ Trusted Protection – Used in clinics and homes for reliable antiseptic care."
+        ]
+      },
+      {
+        "title": "How to Use:",
+        "items": [
+          "First Aid: Dilute 20ml in 1L water for cuts/wounds.",
+          "Surfaces: Mix 50ml per 1L water to disinfect floors, bathrooms, and countertops.",
+          "Laundry: Add 30ml to wash cycle for germ-free clothes."
+        ]
+      },
+      {
+        "title": "Safety & Storage:",
+        "items": [
+          "Avoid eye contact. Keep out of children’s reach.",
+          "Store in a cool, dry place below 30°C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-xylensafe-100ml",
+    "slug": "xylensafe-100ml",
+    "shop": "wellness-products",
+    "name": "Xylensafe 100ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 130.0,
+    "currency": "KES",
+    "description": "XylenSafe Antiseptic Liquid (4.8% Chloroxylenol) – Kills 99.9% Germs!\r\nHospital-grade disinfectant for wounds, surfaces &amp; personal hygiene. Paraben-free, fast-acting protection against bacteria, viruses &amp; fungi.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d3405f787.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d3405f787.png",
+        "title": "Xylensafe 100ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d4d905b62.png",
+        "title": "Xylensafe 100ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/xylensafe-100ml",
+    "detailSections": [
+      {
+        "title": "Key Benefits:",
+        "items": [
+          "✔ Powerful Germ Kill – Chloroxylenol 4.8% w/v formula eliminates 99.9% of germs in 5 minutes. ✔ Versatile Use – Safe for first aid, household disinfection, laundry, and skin hygiene. ✔ Trusted Protection – Used in clinics and homes for reliable antiseptic care."
+        ]
+      },
+      {
+        "title": "How to Use:",
+        "items": [
+          "First Aid: Dilute 20ml in 1L water for cuts/wounds.",
+          "Surfaces: Mix 50ml per 1L water to disinfect floors, bathrooms, and countertops.",
+          "Laundry: Add 30ml to wash cycle for germ-free clothes."
+        ]
+      },
+      {
+        "title": "Safety & Storage:",
+        "items": [
+          "Avoid eye contact. Keep out of children’s reach.",
+          "Store in a cool, dry place below 30°C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-xylensafe-50ml",
+    "slug": "xylensafe-50ml",
+    "shop": "wellness-products",
+    "name": "Xylensafe 50ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 70.0,
+    "currency": "KES",
+    "description": "XylenSafe Antiseptic Liquid (4.8% Chloroxylenol) – Kills 99.9% Germs!\r\nHospital-grade disinfectant for wounds, surfaces &amp; personal hygiene. Paraben-free, fast-acting protection against bacteria, viruses &amp; fungi.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d3b032573.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d3b032573.png",
+        "title": "Xylensafe 50ml"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d4b871f9c.png",
+        "title": "Xylensafe 50ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/xylensafe-50ml",
+    "detailSections": [
+      {
+        "title": "Key Benefits:",
+        "items": [
+          "✔ Powerful Germ Kill – Chloroxylenol 4.8% w/v formula eliminates 99.9% of germs in 5 minutes. ✔ Versatile Use – Safe for first aid, household disinfection, laundry, and skin hygiene. ✔ Trusted Protection – Used in clinics and homes for reliable antiseptic care."
+        ]
+      },
+      {
+        "title": "How to Use:",
+        "items": [
+          "First Aid: Dilute 20ml in 1L water for cuts/wounds.",
+          "Surfaces: Mix 50ml per 1L water to disinfect floors, bathrooms, and countertops.",
+          "Laundry: Add 30ml to wash cycle for germ-free clothes."
+        ]
+      },
+      {
+        "title": "Safety & Storage:",
+        "items": [
+          "Avoid eye contact. Keep out of children’s reach.",
+          "Store in a cool, dry place below 30°C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-surgisafe-250ml",
+    "slug": "surgisafe-250ml",
+    "shop": "wellness-products",
+    "name": "Surgisafe 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 70.0,
+    "currency": "KES",
+    "description": "SurgiSafe Surgical Spirit (70% Isopropyl Alcohol) – Sterilize skin before injections, IVs, or minor surgeries. Fast-drying, non-irritating formula.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d70672e3a.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d70672e3a.png",
+        "title": "Surgisafe 250ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/surgisafe-250ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Uses: Pre-injection skin prep, swabbing medical tools, disinfecting surfaces.",
+          "Features: No additives, evaporates quickly, USP-grade.",
+          "Safety: Flammable. Store below 25°C.",
+          "Pack Sizes: 50ml, 100ml, 250ml."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-surgisafe-100ml",
+    "slug": "surgisafe-100ml",
+    "shop": "wellness-products",
+    "name": "Surgisafe 100ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 50.0,
+    "currency": "KES",
+    "description": "SurgiSafe Surgical Spirit (70% Isopropyl Alcohol) – Sterilize skin before injections, IVs, or minor surgeries. Fast-drying, non-irritating formula.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d70672e3a.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d70672e3a.png",
+        "title": "Surgisafe 100ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/surgisafe-100ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Uses: Pre-injection skin prep, swabbing medical tools, disinfecting surfaces.",
+          "Features: No additives, evaporates quickly, USP-grade.",
+          "Safety: Flammable. Store below 25°C.",
+          "Pack Sizes: 50ml, 100ml, 250ml."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-surgisafe-50ml",
+    "slug": "surgisafe-50ml",
+    "shop": "wellness-products",
+    "name": "Surgisafe 50ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 38.0,
+    "currency": "KES",
+    "description": "SurgiSafe Surgical Spirit (70% Isopropyl Alcohol) – Sterilize skin before injections, IVs, or minor surgeries. Fast-drying, non-irritating formula.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d70672e3a.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d70672e3a.png",
+        "title": "Surgisafe 50ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/surgisafe-50ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Uses: Pre-injection skin prep, swabbing medical tools, disinfecting surfaces.",
+          "Features: No additives, evaporates quickly, USP-grade.",
+          "Safety: Flammable. Store below 25°C.",
+          "Pack Sizes: 50ml, 100ml, 250ml."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-methylsafe-250ml",
+    "slug": "methylsafe-250ml",
+    "shop": "wellness-products",
+    "name": "Methylsafe 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 70.0,
+    "currency": "KES",
+    "description": "MethylSafe 70% Alcohol Solution – Industrial-grade disinfectant for surfaces, tools, and equipment. Fast-evaporating, effective against bacteria &amp; viruses. Ideal for labs, clinics, and home use.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d874ea817.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d874ea817.png",
+        "title": "Methylsafe 250ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/methylsafe-250ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Active Ingredient: 70% Denatured Ethanol (with bitterants & purple dye for safety).",
+          "Key Uses: Disinfecting countertops, medical tools, and lab equipment. Fuel for spirit lamps and camping stoves. Cleaning electronics (safe when used sparingly).",
+          "Key Uses:",
+          "Disinfecting countertops, medical tools, and lab equipment.",
+          "Fuel for spirit lamps and camping stoves.",
+          "Cleaning electronics (safe when used sparingly).",
+          "Safety: Highly flammable – keep away from fire/heat. Ventilate when using in enclosed spaces. Avoid skin contact (dries out skin).",
+          "Safety:",
+          "Highly flammable – keep away from fire/heat.",
+          "Ventilate when using in enclosed spaces.",
+          "Avoid skin contact (dries out skin).",
+          "Pack Sizes: 50ml, 100ml, 500ml bottles."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-methylsafe-100ml",
+    "slug": "methylsafe-100ml",
+    "shop": "wellness-products",
+    "name": "Methylsafe 100ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 50.0,
+    "currency": "KES",
+    "description": "MethylSafe 70% Alcohol Solution – Industrial-grade disinfectant for surfaces, tools, and equipment. Fast-evaporating, effective against bacteria &amp; viruses. Ideal for labs, clinics, and home use.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d874ea817.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d874ea817.png",
+        "title": "Methylsafe 100ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/methylsafe-100ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Active Ingredient: 70% Denatured Ethanol (with bitterants & purple dye for safety).",
+          "Key Uses: Disinfecting countertops, medical tools, and lab equipment. Fuel for spirit lamps and camping stoves. Cleaning electronics (safe when used sparingly).",
+          "Key Uses:",
+          "Disinfecting countertops, medical tools, and lab equipment.",
+          "Fuel for spirit lamps and camping stoves.",
+          "Cleaning electronics (safe when used sparingly).",
+          "Safety: Highly flammable – keep away from fire/heat. Ventilate when using in enclosed spaces. Avoid skin contact (dries out skin).",
+          "Safety:",
+          "Highly flammable – keep away from fire/heat.",
+          "Ventilate when using in enclosed spaces.",
+          "Avoid skin contact (dries out skin).",
+          "Pack Sizes: 50ml, 100ml, 500ml bottles."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-methylsafe-50ml",
+    "slug": "methylsafe-50ml",
+    "shop": "wellness-products",
+    "name": "Methylsafe 50ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 50.0,
+    "currency": "KES",
+    "description": "MethylSafe 70% Alcohol Solution – Industrial-grade disinfectant for surfaces, tools, and equipment. Fast-evaporating, effective against bacteria &amp; viruses. Ideal for labs, clinics, and home use.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d874ea817.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853d874ea817.png",
+        "title": "Methylsafe 50ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/methylsafe-50ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Active Ingredient: 70% Denatured Ethanol (with bitterants & purple dye for safety).",
+          "Key Uses: Disinfecting countertops, medical tools, and lab equipment. Fuel for spirit lamps and camping stoves. Cleaning electronics (safe when used sparingly).",
+          "Key Uses:",
+          "Disinfecting countertops, medical tools, and lab equipment.",
+          "Fuel for spirit lamps and camping stoves.",
+          "Cleaning electronics (safe when used sparingly).",
+          "Safety: Highly flammable – keep away from fire/heat. Ventilate when using in enclosed spaces. Avoid skin contact (dries out skin).",
+          "Safety:",
+          "Highly flammable – keep away from fire/heat.",
+          "Ventilate when using in enclosed spaces.",
+          "Avoid skin contact (dries out skin).",
+          "Pack Sizes: 50ml, 100ml, 500ml bottles."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-safecet-250ml",
+    "slug": "safecet-250ml",
+    "shop": "wellness-products",
+    "name": "Safecet 250ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 119.0,
+    "currency": "KES",
+    "description": "SafeCet Antiseptic Solution (3% Cetrimide + 0.3% Chlorhexidine) – Hospital-grade infection control for wounds, burns, and pre-surgical skin prep. Kills 99.9% bacteria and fungi.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853da7b0e020.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853da7b0e020.png",
+        "title": "Safecet 250ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/safecet-250ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Uses: Wound cleaning, hand sanitization, medical equipment disinfection.",
+          "Dilution: 10ml per 1L water for wounds; 50ml per 1L for surfaces.",
+          "Safety: Paraben-free, non-stinging. Avoid eyes.",
+          "Pack Sizes: 50ml, 100ml, 250ml."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-safecet-50ml",
+    "slug": "safecet-50ml",
+    "shop": "wellness-products",
+    "name": "Safecet 50ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 45.0,
+    "currency": "KES",
+    "description": "SafeCet Antiseptic Solution (3% Cetrimide + 0.3% Chlorhexidine) – Hospital-grade infection control for wounds, burns, and pre-surgical skin prep. Kills 99.9% bacteria and fungi.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853da7b0e020.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853da7b0e020.png",
+        "title": "Safecet 50ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/safecet-50ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Uses: Wound cleaning, hand sanitization, medical equipment disinfection.",
+          "Dilution: 10ml per 1L water for wounds; 50ml per 1L for surfaces.",
+          "Safety: Paraben-free, non-stinging. Avoid eyes.",
+          "Pack Sizes: 50ml, 100ml, 250ml."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-safecet-100ml",
+    "slug": "safecet-100ml",
+    "shop": "wellness-products",
+    "name": "Safecet 100ml",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 75.0,
+    "currency": "KES",
+    "description": "SafeCet Antiseptic Solution (3% Cetrimide + 0.3% Chlorhexidine) – Hospital-grade infection control for wounds, burns, and pre-surgical skin prep. Kills 99.9% bacteria and fungi.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6853da7b0e020.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6853da7b0e020.png",
+        "title": "Safecet 100ml"
+      }
+    ],
+    "tags": [
+      "antiseptics-disinfectants"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/safecet-100ml",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Uses: Wound cleaning, hand sanitization, medical equipment disinfection.",
+          "Dilution: 10ml per 1L water for wounds; 50ml per 1L for surfaces.",
+          "Safety: Paraben-free, non-stinging. Avoid eyes.",
+          "Pack Sizes: 50ml, 100ml, 250ml."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-vitilsi-gel-40g",
+    "slug": "vitilsi-gel-40g",
+    "shop": "wellness-products",
+    "name": "VITILSI Gel 40g",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 5600.0,
+    "currency": "KES",
+    "description": "Vitilsi is a new and innovative concept in the management of vitiligo.\r\nFor this reason it is patented. Vitilsi features a topical gel exclusively based on standardized vegetal active ingredients. More precisely, this is a combination of two vegetal extracts, from coleus forskohlii and cassia alata.\r\nThese two active ingredients have been widely investigated and they are the object of numerous scientific reports. In particular their lack of toxicity was proven and Vitilsi may be used with complete safety.\r\nIt was tested by famous dermatologists known as specialists in the management of vitiligo in order to assess its efficacy but also the absence of side effects when using it. Vitilsi very often permits a complete or almost complete repigmentation in a short period of time (a few weeks).",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2a5a6ac9c0.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2a5a6ac9c0.jpg",
+        "title": "VITILSI Gel 40g"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2adeabdcc5.png",
+        "title": "VITILSI Gel 40g"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2ad0cd3a26.png",
+        "title": "VITILSI Gel 40g"
+      }
+    ],
+    "tags": [
+      "vitiligo"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/vitilsi-gel-40g",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Active ingredients: A combination of: • Coleus forskohlii root extract • Cassia alata pod extract • A pH of 6.8, ideal for stimulating melanogenesis.",
+          "Indications:",
+          "VITILSI® Gel is characterized by its mechanism of action that allows it to act at various levels of skin pigmentation. It stimulates the production and development of epidermal cells (melanocytes and keratinocytes) and then stimulates the production of pigment by melanocytes. It favors the repigmentation of the depigmented or less pigmented areas. The composition of VITILSI® Gel is based exclusively on plant components.",
+          "Properties:",
+          "– Increase the expression of SCF. – Increase the expression of bFGF. – Increase the number of keratinocytes and/or their stimulation. – Stimulate the Wnt/β catenin pathway. – Reduce the levels of TGF-β. – Reduce the levels of TNF-α. – Reduce in vivo the levels of IFN-γ. – Decrease the levels of proinflammatorycytokines. – Inhibit Nitric Oxide Synthase. – Increase the expression of MC1R. – Stimulate the cAMP pathway. – Have a pH as close as possible to 6.8. – Restore the physiological levels of MITF.",
+          "Directions for use: SODERMIX® should be applied twice a day on the affected areas. After It is recommended to apply VITILSI® Gel once a day on the required area by performing a light massage to let the product penetrate in an appropriate way. To achieve optimal results, a moderate sun exposure is recommended. It is possible to apply a cream or make-up after complete absorption of the product."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-vitilsi-gel-15g",
+    "slug": "vitilsi-gel-15g",
+    "shop": "wellness-products",
+    "name": "VITILSI Gel 15g",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3200.0,
+    "currency": "KES",
+    "description": "Vitilsi is a new and innovative concept in the management of vitiligo.\r\nFor this reason it is patented. Vitilsi features a topical gel exclusively based on standardized vegetal active ingredients. More precisely, this is a combination of two vegetal extracts, from coleus forskohlii and cassia alata.\r\nThese two active ingredients have been widely investigated and they are the object of numerous scientific reports. In particular their lack of toxicity was proven and Vitilsi may be used with complete safety.\r\nIt was tested by famous dermatologists known as specialists in the management of vitiligo in order to assess its efficacy but also the absence of side effects when using it. Vitilsi very often permits a complete or almost complete repigmentation in a short period of time (a few weeks).",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2a5a6ac9c0.jpg",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2a5a6ac9c0.jpg",
+        "title": "VITILSI Gel 15g"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2ae043f673.png",
+        "title": "VITILSI Gel 15g"
+      },
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_68c2ad39388ea.png",
+        "title": "VITILSI Gel 15g"
+      }
+    ],
+    "tags": [
+      "vitiligo"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/vitilsi-gel-15g",
+    "detailSections": [
+      {
+        "title": "Product information",
+        "items": [
+          "Active ingredients: A combination of: • Coleus forskohlii root extract • Cassia alata pod extract • A pH of 6.8, ideal for stimulating melanogenesis.",
+          "Indications:",
+          "VITILSI® Gel is characterized by its mechanism of action that allows it to act at various levels of skin pigmentation. It stimulates the production and development of epidermal cells (melanocytes and keratinocytes) and then stimulates the production of pigment by melanocytes. It favors the repigmentation of the depigmented or less pigmented areas. The composition of VITILSI® Gel is based exclusively on plant components.",
+          "Properties:",
+          "– Increase the expression of SCF. – Increase the expression of bFGF. – Increase the number of keratinocytes and/or their stimulation. – Stimulate the Wnt/β catenin pathway. – Reduce the levels of TGF-β. – Reduce the levels of TNF-α. – Reduce in vivo the levels of IFN-γ. – Decrease the levels of proinflammatorycytokines. – Inhibit Nitric Oxide Synthase. – Increase the expression of MC1R. – Stimulate the cAMP pathway. – Have a pH as close as possible to 6.8. – Restore the physiological levels of MITF.",
+          "Directions for use: SODERMIX® should be applied twice a day on the affected areas. After It is recommended to apply VITILSI® Gel once a day on the required area by performing a light massage to let the product penetrate in an appropriate way. To achieve optimal results, a moderate sun exposure is recommended. It is possible to apply a cream or make-up after complete absorption of the product."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wellness-panplus-gold-shampoo",
+    "slug": "panplus-gold-shampoo",
+    "shop": "wellness-products",
+    "name": "PanPlus® Gold Shampoo",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3000.0,
+    "currency": "KES",
+    "description": "Designed for Hair Growth Anti Hair Loss care, PanPlus® Gold Shampoo strengthens the feel of hair and improves manageability while keeping the scalp fresh. Apply to wet hair, lather, leave briefly, and rinse. Ideal companion to hair supplements.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b19d3e4e24.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6b19d3e4e24.png",
+        "title": "PanPlus® Gold Shampoo"
+      }
+    ],
+    "tags": [
+      "hair-growth-anti-hair-loss"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/panplus-gold-shampoo",
+    "detailSections": []
+  },
+  {
+    "id": "wellness-panplus-gold-hair-lotion",
+    "slug": "panplus-gold-hair-lotion",
+    "shop": "wellness-products",
+    "name": "PanPlus® Gold Hair Lotion",
+    "kind": "product",
+    "unitLabel": "per item",
+    "price": 3000.0,
+    "currency": "KES",
+    "description": "Strengthen your hair from the roots with PanPlus® Gold Hair Lotion, designed for hair growth and anti-hair loss support. Use on clean scalp, section hair, apply a small amount, and massage. A practical, cost-effective solution for ongoing scalp care.",
+    "image": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c23afcc640.png",
+    "imageGallery": [
+      {
+        "url": "https://files.cdn-files-a.com/uploads/7631520/normal_6a6c23afcc640.png",
+        "title": "PanPlus® Gold Hair Lotion"
+      }
+    ],
+    "tags": [
+      "hair-growth-anti-hair-loss"
+    ],
+    "stockStatus": "in-stock",
+    "domain": "wellness",
+    "featured": false,
+    "sourceUrl": "https://www.prodigyhealthcare.co.ke/online-shop/panplus-gold-hair-lotion",
+    "detailSections": []
   }
 ]
-

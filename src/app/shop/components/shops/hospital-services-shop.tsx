@@ -1,14 +1,5 @@
 "use client"
 
-import {
-  Droplets,
-  HeartPulse,
-  ShieldCheck,
-  Sparkles,
-  Syringe,
-  Waves,
-  type LucideIcon,
-} from "lucide-react"
 import { ShopPromoBanner } from "@/components/commerce-ui/shop-promo-banner"
 import { assetUrl, cn, getAppUrl } from "@/lib/utils"
 import { ShopCommonLayout, type ShopCategoryFilter } from "./shop-common"
@@ -21,61 +12,61 @@ interface HospitalServicesShopProps {
 
 interface HospitalCategoryBanner extends ShopCategoryFilter {
   description: string
-  icon: LucideIcon
-  className: string
   image: string
+  /** CSS object-position: keeps the subject in frame on the wide card */
+  position?: string
 }
 
-const hospitalCategoryBanners: HospitalCategoryBanner[] = [
+// Merged categories: each card covers the original product tags listed in `matches`,
+// so old links such as ?category=antiseptics still open the right card.
+export const hospitalCategoryBanners: HospitalCategoryBanner[] = [
   {
-    value: "dialysis-consumables",
-    label: "Dialysis Consumables",
-    description: "Concentrates, machine care supplies, and dialysis-center essentials.",
-    icon: Waves,
-    className: "from-cyan-600 to-sky-500",
-    image: assetUrl("/dialysis1.jpg"),
+    value: "dialysis",
+    label: "Dialysis",
+    description: "Dialysis concentrates, machine cleaners and haemodialysis system disinfectants.",
+    image: "/images/cat-dialysis.webp",
+    matches: ["dialysis-consumables", "hemodialysis-systems-disinfectants"],
   },
   {
-    value: "high-level-disinfectants",
-    label: "High Level Disinfectants",
-    description: "Validated formulas for heat-sensitive devices and clinical equipment.",
-    icon: ShieldCheck,
-    className: "from-emerald-600 to-teal-500",
-    image: assetUrl("/disinfect.webp"),
+    value: "high-level-disinfection",
+    label: "High-Level Disinfection & Instrument Care",
+    description: "High-level disinfectants and enzymatic pre-cleaners for instruments and endoscopes.",
+    image: "/images/cat-high-level-disinfection.webp",
+    matches: ["high-level-disinfectants", "instrument-pre-cleaning"],
   },
   {
-    value: "vascular-access-icu",
-    label: "Vascular Access & ICU",
-    description: "Access kits and specialty devices for critical-care teams.",
-    icon: Syringe,
-    className: "from-blue-700 to-indigo-500",
-    image: assetUrl("/icu1.webp"),
+    value: "surface-disinfection",
+    label: "Surface Disinfection & Wipes",
+    description: "Ready-to-use sprays, hospital-grade surface cleaners and disinfectant wipes.",
+    image: "/images/cat-surface-disinfection.webp",
+    matches: [
+      "ready-to-use-surface-disinfectants",
+      "hospital-surface-disinfectants-cleaners",
+      "hospital-disinfectant-and-antiseptic-wipes",
+    ],
   },
   {
-    value: "antiseptics",
-    label: "Antiseptics",
-    description: "Skin-preparation and wound-antisepsis products for clinical use.",
-    icon: Sparkles,
-    className: "from-amber-500 to-orange-500",
-    image: assetUrl("/antiseptic.webp"),
+    value: "antiseptics-hand-hygiene",
+    label: "Antiseptics & Hand Hygiene",
+    description: "Skin antiseptics, surgical scrubs, hand rubs and clinical soaps.",
+    image: "/images/cards/hand-hygiene.webp",
+    position: "center 45%",
+    matches: ["antiseptics", "liquids-gels-soaps"],
   },
   {
     value: "wound-care",
     label: "Wound Care",
-    description: "Dressings and pads for post-operative protection and healing.",
-    icon: HeartPulse,
-    className: "from-rose-600 to-pink-500",
-    image: assetUrl("/wound.jpg"),
+    description: "Post-operative dressings, IV cannula dressings and medical tapes.",
+    image: "/images/pin/wound-care.webp",
   },
   {
-    value: "liquids-gels-soaps",
-    label: "Liquids, Gels, Soaps",
-    description: "Hand hygiene liquids and rubs for everyday hospital workflows.",
-    icon: Droplets,
-    className: "from-lime-600 to-emerald-500",
-    image: assetUrl("/liquidsgel.png"),
+    value: "vascular-access-icu",
+    label: "Vascular Access & ICU",
+    description: "Central venous catheter kits, ports, infusion sets and critical-care supplies.",
+    image: "/images/cards/icu.webp",
+    position: "center 55%",
   },
-]
+].map((category) => ({ ...category, image: assetUrl(category.image) }))
 
 function HospitalCategoryShowcase({
   selectedCategory,
@@ -99,9 +90,8 @@ function HospitalCategoryShowcase({
         </a>
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+      <div className="grid gap-4 md:grid-cols-3">
         {hospitalCategoryBanners.map((category) => {
-          const Icon = category.icon
           const isActive = selectedCategory === category.value
 
           return (
@@ -113,16 +103,15 @@ function HospitalCategoryShowcase({
                 onSelectCategory(category.value)
               }}
               className={cn(
-                "group relative min-h-44 overflow-hidden rounded-lg p-5 text-white shadow-lg transition duration-300 hover:-translate-y-0.5 hover:shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300",
-                `bg-gradient-to-br ${category.className}`,
-                isActive && "ring-4 ring-sky-200"
+                "group relative min-h-44 overflow-hidden rounded-lg bg-neutral-800 p-5 text-white shadow-lg transition duration-300 hover:-translate-y-0.5 hover:shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-neutral-400",
+                isActive && "ring-4 ring-neutral-400"
               )}
               aria-current={isActive ? "true" : undefined}
             >
               {category.image.endsWith(".mp4") ? (
                 <video
                   aria-hidden="true"
-                  className="absolute inset-0 h-full w-full object-cover opacity-55 transition duration-500 group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
                   autoPlay
                   loop
                   muted
@@ -133,21 +122,12 @@ function HospitalCategoryShowcase({
                 <img
                   src={category.image}
                   alt=""
-                  className="absolute inset-0 h-full w-full object-cover opacity-55 transition duration-500 group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                  style={{ objectPosition: category.position }}
                 />
               )}
-              <div className={cn("absolute inset-0 bg-gradient-to-br opacity-80", category.className)} />
-              <div className="absolute inset-0 bg-black/28" />
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.28),transparent_34%)]" />
-              <div className="relative flex h-full flex-col justify-between gap-6">
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-white/18 text-white backdrop-blur">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
-                  </div>
-                  <span className="rounded-full bg-white/18 px-3 py-1 text-xs font-semibold uppercase tracking-wider">
-                    Shop
-                  </span>
-                </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/5" />
+              <div className="relative flex min-h-36 h-full flex-col justify-end">
                 <div className="space-y-2">
                   <h3 className="text-xl font-bold leading-tight">{category.label}</h3>
                   <p className="text-sm leading-6 text-white/86">{category.description}</p>
@@ -161,8 +141,17 @@ function HospitalCategoryShowcase({
   )
 }
 
+// Hand-picked products shown under "Featured Supplies" (edit to change)
+const FEATURED_SLUGS = [
+  "hospital-disinfectant-and-antiseptic-wipes-cliniswipes-high-level-disinfectant-wipes",
+  "dermasafe-500ml",
+  "high-level-disinfectants-cidesafe-opa",
+]
+
 export function HospitalServicesShop({ shop, inventory }: HospitalServicesShopProps) {
-  const featuredItems = inventory.filter((item) => item.tags.includes("featured") || item.tags.includes("popular"))
+  const featuredItems = FEATURED_SLUGS.map((slug) => inventory.find((item) => item.slug === slug)).filter(
+    (item): item is ShopItem => Boolean(item)
+  )
   const newItems = inventory.filter((item) => item.tags.includes("new"))
 
   return (
@@ -178,7 +167,7 @@ export function HospitalServicesShop({ shop, inventory }: HospitalServicesShopPr
           accentClass="text-sky-700"
         />
       }
-      categoryFilters={hospitalCategoryBanners.map(({ value, label }) => ({ value, label }))}
+      categoryFilters={hospitalCategoryBanners.map(({ value, label, matches }) => ({ value, label, matches }))}
       categoryShowcase={(props) => <HospitalCategoryShowcase {...props} />}
       featuredItems={featuredItems}
       featuredTitle="Featured Supplies"

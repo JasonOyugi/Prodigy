@@ -4,6 +4,9 @@ import { useParams, Navigate } from "react-router-dom"
 import { BaseLayout } from "@/components/layouts/base-layout"
 import { ProductPage } from "@/components/commerce-ui/product-page"
 import { shopInventoryMap } from "./config/shops"
+import originalHospitalInventory from "./data/hospital-services.json"
+import { resolveHospitalProductSlug } from "./data/hospital-catalog"
+import type { ShopItem } from "./types"
 import { useShopStore } from "@/stores/shop-store"
 
 export default function ShopProductPage() {
@@ -26,7 +29,13 @@ export default function ShopProductPage() {
     return <Navigate to="/errors/not-found" replace />
   }
 
-  const product = inventory.find(item => item.slug === productSlug)
+  const resolvedSlug = shopSlug === "hospital-services"
+    ? resolveHospitalProductSlug(productSlug, originalHospitalInventory as ShopItem[], inventory)
+    : productSlug
+  if (resolvedSlug && resolvedSlug !== productSlug) {
+    return <Navigate to={`/shop/${shopSlug}/${resolvedSlug}`} replace />
+  }
+  const product = inventory.find(item => item.slug === resolvedSlug)
   if (!product) {
     return <Navigate to="/errors/not-found" replace />
   }

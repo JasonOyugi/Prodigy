@@ -21,7 +21,6 @@ import {
 } from "./landing-shared"
 import { useEmblaWheelNavigation } from "./use-embla-wheel-navigation"
 
-const prodigyBlogHref = "https://www.prodigyhealthcare.co.ke/blog"
 
 type ActionCard = {
   title: string
@@ -78,16 +77,16 @@ const careSections: CareSection[] = [
         category: "Nutrition",
         description:
           "Simple food and supplement habits that can support digestive comfort, energy, and routine.",
-        image: "/nutritionist1.jpg",
-        href: prodigyBlogHref,
+        image: "/library/gut-health-hero.webp",
+        href: "/health-library/gut-health-and-mood",
       },
       {
         title: "Using meal replacement shakes well",
         category: "Nutrition",
         description:
           "How to fit balanced shakes into a practical weight-management or recovery plan.",
-        image: "/mealplan.jpg",
-        href: prodigyBlogHref,
+        image: "/images/article-meal-shakes.webp",
+        href: "/health-library/meal-replacement-shakes",
       },
     ],
   },
@@ -120,16 +119,16 @@ const careSections: CareSection[] = [
         category: "Skin care",
         description:
           "A simple, repeatable routine for cleansing, treatment, moisture, and sun protection.",
-        image: "/skin2.jpg",
-        href: prodigyBlogHref,
+        image: "/images/article-oily-skin.webp",
+        href: "/health-library/pimples-and-oily-skin-routine",
       },
       {
         title: "Dark spots, scars, and uneven tone",
         category: "Skin care",
         description:
           "What to consider when building a product routine for visible skin tone goals.",
-        image: "/skin4.jpg",
-        href: prodigyBlogHref,
+        image: "/skin2.jpg",
+        href: "/health-library/dark-spots-scars-uneven-tone",
       },
     ],
   },
@@ -172,7 +171,7 @@ function ActionBentoCard({ card }: { card: ActionCard }) {
 function ArticleCard({ article }: { article: Article }) {
   return (
     <BentoTilt className="h-full">
-      <a href={article.href} target="_blank" rel="noopener noreferrer" className="group block h-full">
+      <a href={article.href} className="group block h-full">
         <Card className="h-full overflow-hidden py-0">
           <CardContent className="grid h-full gap-0 p-0 sm:grid-cols-[180px_minmax(0,1fr)]">
             <div className="relative min-h-[180px] overflow-hidden">

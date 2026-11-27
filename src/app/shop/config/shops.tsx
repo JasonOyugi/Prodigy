@@ -1,5 +1,10 @@
 import wellnessProductsInventory from "../data/wellness-products.json"
 import hospitalServicesInventory from "../data/hospital-services.json"
+import hospitalPriceList from "../data/hospital-price-list.json"
+import { buildHospitalCatalog } from "../data/hospital-catalog"
+// Original image URL -> local copy. Packshots have their background removed (uniform white);
+// infographics, brochures and lifestyle shots are kept as-is. All are served from /public/products.
+import productImageMap from "../data/product-image-map.json"
 import type { ShopDefinition, ShopItem, ShopSlug } from "../types"
 
 export const shopDefinitions: Record<ShopSlug, ShopDefinition> = {
@@ -35,9 +40,20 @@ export const shopDefinitions: Record<ShopSlug, ShopDefinition> = {
   },
 }
 
+const imageMap = productImageMap as Record<string, string>
+const localImage = (url: string) => imageMap[url] ?? url
+
+function withLocalImages(items: ShopItem[]): ShopItem[] {
+  return items.map((item) => ({
+    ...item,
+    image: localImage(item.image),
+    imageGallery: item.imageGallery?.map((entry) => ({ ...entry, url: localImage(entry.url) })),
+  }))
+}
+
 export const shopInventoryMap: Record<ShopSlug, ShopItem[]> = {
-  "wellness-products": wellnessProductsInventory as ShopItem[],
-  "hospital-services": hospitalServicesInventory as ShopItem[],
+  "wellness-products": withLocalImages(wellnessProductsInventory as ShopItem[]),
+  "hospital-services": withLocalImages(buildHospitalCatalog(hospitalServicesInventory as ShopItem[], hospitalPriceList)),
 }
 
 export const shopList = Object.values(shopDefinitions)

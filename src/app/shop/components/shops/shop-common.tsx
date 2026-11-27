@@ -14,6 +14,12 @@ export type FeaturedTheme = "wellness-products" | "hospital-services" | "diabete
 export interface ShopCategoryFilter {
   value: string
   label: string
+  /** Product tags this category covers (for merged categories). Defaults to [value]. */
+  matches?: readonly string[]
+}
+
+function categoryTags(option: ShopCategoryFilter) {
+  return option.matches ?? [option.value]
 }
 
 const emptyQuantities: Record<string, number> = {}
@@ -68,9 +74,11 @@ export function ShopCommonLayout({
   const search = searchParams.get("q") ?? ""
   const categoryOptions = useMemo(() => categoryFilters, [categoryFilters])
   const requestedCategory = searchParams.get("category") ?? "all"
-  const selectedCategory = categoryOptions.some((option) => option.value === requestedCategory)
-    ? requestedCategory
-    : "all"
+  // Accept current category values and older (pre-merge) tag values, e.g. ?category=acne-pimples
+  const selectedOption =
+    categoryOptions.find((option) => option.value === requestedCategory) ??
+    categoryOptions.find((option) => categoryTags(option).includes(requestedCategory))
+  const selectedCategory = selectedOption?.value ?? "all"
 
   const [sortOrder, setSortOrder] = useState("none")
 
@@ -79,8 +87,9 @@ export function ShopCommonLayout({
 
     return inventory
       .filter((item) => {
-        if (selectedCategory !== "all") {
-          return item.tags.includes(selectedCategory)
+        if (selectedOption) {
+          const tags = categoryTags(selectedOption)
+          return item.tags.some((tag) => tags.includes(tag))
         }
 
         return true
@@ -112,7 +121,7 @@ export function ShopCommonLayout({
         }
         return 0
       })
-  }, [inventory, search, selectedCategory, sortOrder])
+  }, [inventory, search, selectedOption, sortOrder])
 
   const handleProductClick = (item: ShopItem) => {
     navigate(`/shop/${shop.slug}/${item.slug}`)

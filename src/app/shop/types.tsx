@@ -76,6 +76,7 @@ export interface ShopDefinition {
 export interface ShopItem {
   id: string
   slug: string
+  sourceUrl?: string
   shop: ShopSlug
   name: string
   species?: string

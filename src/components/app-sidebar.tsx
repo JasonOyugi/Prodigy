@@ -6,7 +6,6 @@ import {
 } from "lucide-react"
 import { Link } from "react-router-dom"
 import { Logo } from "@/components/logo"
-import { SidebarNotification } from "@/components/sidebar-notification"
 
 import { NavMain } from "@/components/nav-main"
 import { NavUser } from "@/components/nav-user"
@@ -22,8 +21,8 @@ import {
 
 const data = {
   user: {
-    name: "Prodigy",
-    email: "care@prodigy.health",
+    name: "Prodigy Healthcare",
+    email: "info@prodigyhealthcare.co.ke",
     avatar: "",
   },
   navGroups: [
@@ -59,7 +58,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
             <SidebarMenuButton size="lg" asChild>
               <Link to="/landing">
                 <div className="flex aspect-square size-8 items-center justify-center rounded-lg text-primary-foreground">
-                  <Logo size={24} className="text-current" />
+                  <Logo size={28} />
                 </div>
                 <div className="grid flex-1 text-left text-sm leading-tight">
                   <span className="truncate font-medium">Prodigy</span>
@@ -81,7 +80,6 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         ))}
       </SidebarContent>
       <SidebarFooter>
-        <SidebarNotification />
         <NavUser user={data.user} />
       </SidebarFooter>
     </Sidebar>

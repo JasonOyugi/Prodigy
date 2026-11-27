@@ -2548,3 +2548,15 @@ html {
 .group:focus-within .motion-paused {
   animation-play-state: running;
 }
+
+/* Article hero: slow settle-in zoom */
+@keyframes article-hero-zoom {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+.article-hero-zoom {
+  animation: article-hero-zoom 2.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .article-hero-zoom { animation: none; }
+}

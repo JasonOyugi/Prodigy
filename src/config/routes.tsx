@@ -6,6 +6,10 @@ const ShopIndex = lazy(() => import("@/app/shop/page"))
 const ShopPage = lazy(() => import("@/app/shop/shop-page"))
 const ShopProductPage = lazy(() => import("@/app/shop/product-page"))
 const NotFound = lazy(() => import('@/app/errors/not-found/page'))
+const LibraryPage = lazy(() => import("@/app/library/library-page"))
+const ArticlePage = lazy(() => import("@/app/library/article-page"))
+const PrivacyPage = lazy(() => import("@/app/library/privacy-page"))
+const CreditsPage = lazy(() => import("@/app/library/credits-page"))
 
 export interface RouteConfig {
   path: string
@@ -33,6 +37,22 @@ export const routes: RouteConfig[] = [
   {
     path: "/shop/:shopSlug/:productSlug",
     element: <ShopProductPage />
+  },
+  {
+    path: "/health-library",
+    element: <LibraryPage />
+  },
+  {
+    path: "/health-library/:slug",
+    element: <ArticlePage />
+  },
+  {
+    path: "/privacy",
+    element: <PrivacyPage />
+  },
+  {
+    path: "/credits",
+    element: <CreditsPage />
   },
   {
     path: "/errors/not-found",

@@ -146,7 +146,7 @@ export function HeroSection() {
             />
             
             <HeroFeatureCard
-              href="#contact"
+              href="/health-library"
               image="/healthws.jpg"
               video=""
               icon={BookOpen}

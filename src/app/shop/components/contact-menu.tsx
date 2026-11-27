@@ -5,30 +5,25 @@ import { FaWhatsapp } from "react-icons/fa6"
 import { Button } from "@/components/ui/button"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { cn } from "@/lib/utils"
+import { CONTACT } from "@/lib/contact"
 
 const contactOptions = [
   {
-    label: "Switchboard 1",
-    value: "+254 733 342 820",
-    href: "tel:+254733342820",
-    icon: PhoneCall,
-  },
-  {
-    label: "Switchboard 2",
-    value: "+254 700 709 066",
-    href: "tel:+254700709066",
+    label: "Call",
+    value: CONTACT.phoneDisplay,
+    href: CONTACT.telHref,
     icon: PhoneCall,
   },
   {
     label: "WhatsApp",
-    value: "+254 700 709 066",
-    href: "https://wa.me/254700709066",
+    value: CONTACT.phoneDisplay,
+    href: CONTACT.whatsappHref,
     icon: FaWhatsapp,
   },
   {
     label: "Email",
-    value: "info@prodigyhealthcare.co.ke",
-    href: "mailto:info@prodigyhealthcare.co.ke",
+    value: CONTACT.email,
+    href: CONTACT.emailHref,
     icon: Mail,
   },
 ] as const

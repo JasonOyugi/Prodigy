@@ -12,7 +12,6 @@ import {
 import { formatCurrency } from "@/app/shop/lib/format";
 import { ArrowUpRight, Heart } from "lucide-react";
 import { cn } from "@/lib/utils";
-import StarRatingFractions from "@/components/commerce-ui/star-rating-fractions";
 import { ContactMenu } from "@/app/shop/components/contact-menu";
 import type { ShopItem } from "@/app/shop/types";
 
@@ -33,14 +32,6 @@ interface EnhancedProductCardProps {
   className?: string;
 }
 
-function deriveRatingFromId(id: string) {
-  const hash = Array.from(id).reduce((acc, char) => acc + char.charCodeAt(0), 0)
-  const rating = 4 + (hash % 5) * 0.25
-  const reviewCount = 18 + (hash % 73)
-
-  return { rating, reviewCount }
-}
-
 export function EnhancedProductCard({
   item,
   onFavorite,
@@ -59,7 +50,6 @@ export function EnhancedProductCard({
 
   const startingVariant = item.variants?.[0] ?? defaultVariant
   const activeVariant = item.variants?.find((variant) => variant.id === selectedVariant) ?? defaultVariant
-  const { rating, reviewCount } = React.useMemo(() => deriveRatingFromId(item.id), [item.id])
 
   // Define theme styles and extract colors early for use in variant shade functions
   const themeStyles = {
@@ -76,7 +66,7 @@ export function EnhancedProductCard({
       bodyClass: "text-white/92",
       metaClass: "text-white/82",
       overlayClass:
-        "bg-[linear-gradient(to_bottom,rgba(6,14,10,0.12)_0%,rgba(6,14,10,0.22)_20%,rgba(5,24,16,0.42)_42%,rgba(4,28,18,0.68)_66%,rgba(3,20,13,0.88)_84%,rgba(2,12,8,0.96)_100%)]",
+        "bg-[linear-gradient(to_bottom,rgba(0,0,0,0)_0%,rgba(0,0,0,0.88)_100%)]",
       footerSurfaceClass: "border-white/18 bg-emerald-950/40",
       featuredBadgeClass: "bg-emerald-50/92 text-emerald-950",
     },
@@ -93,7 +83,7 @@ export function EnhancedProductCard({
       bodyClass: "text-white/92",
       metaClass: "text-white/82",
       overlayClass:
-        "bg-[linear-gradient(to_bottom,rgba(4,10,18,0.08)_0%,rgba(4,10,18,0.16)_18%,rgba(4,10,18,0.34)_40%,rgba(4,10,18,0.62)_64%,rgba(4,10,18,0.84)_82%,rgba(4,10,18,0.94)_100%)]",
+        "bg-[linear-gradient(to_bottom,rgba(0,0,0,0)_0%,rgba(0,0,0,0.88)_100%)]",
       footerSurfaceClass: "border-primary-foreground/18 bg-primary/55",
       featuredBadgeClass: "bg-primary-foreground/92 text-primary",
     },
@@ -105,13 +95,13 @@ export function EnhancedProductCard({
       footerButtonClass: "bg-primary text-primary-foreground hover:bg-primary/90 theme-primary-border-hover",
       variantButtonSelected: "border-primary bg-primary/10 text-primary",
       accentClass: "text-primary",
-      shellClass: "from-card via-primary/5 to-primary/10",
+      shellClass: "bg-neutral-900",
       titleClass: "text-white",
       bodyClass: "text-white/92",
       metaClass: "text-white/82",
       overlayClass:
-        "bg-[linear-gradient(to_bottom,rgba(4,10,18,0.08)_0%,rgba(4,10,18,0.16)_18%,rgba(4,10,18,0.34)_40%,rgba(4,10,18,0.62)_64%,rgba(4,10,18,0.84)_82%,rgba(4,10,18,0.94)_100%)]",
-      footerSurfaceClass: "border-primary-foreground/18 bg-primary/55",
+        "bg-[linear-gradient(to_bottom,rgba(0,0,0,0)_0%,rgba(0,0,0,0.88)_100%)]",
+      footerSurfaceClass: "border-white/18 bg-neutral-950/60",
       featuredBadgeClass: "bg-primary-foreground/92 text-primary",
     },
     default: {
@@ -127,7 +117,7 @@ export function EnhancedProductCard({
       bodyClass: "text-white/95",
       metaClass: "text-white/88",
       overlayClass:
-        "bg-[linear-gradient(to_bottom,rgba(4,10,18,0.08)_0%,rgba(4,10,18,0.14)_16%,rgba(4,10,18,0.24)_32%,rgba(4,10,18,0.38)_52%,rgba(4,10,18,0.58)_72%,rgba(4,10,18,0.82)_88%,rgba(4,10,18,0.94)_100%)]",
+        "bg-[linear-gradient(to_bottom,rgba(0,0,0,0)_0%,rgba(0,0,0,0.88)_100%)]",
       footerSurfaceClass: "border-white/12 bg-black/18",
       featuredBadgeClass: "bg-black/80 text-white",
     },
@@ -169,7 +159,6 @@ export function EnhancedProductCard({
       : "bg-slate-700"
 
   const stockBadgeClass = activeTheme.stockBadgeClass
-  const starActiveClass = activeTheme.starActiveClass
   const themeCardClass = activeTheme.themeCardClass
   const footerButtonClass = activeTheme.footerButtonClass
   const shellClass = activeTheme.shellClass
@@ -181,10 +170,12 @@ export function EnhancedProductCard({
   const featuredBadgeClass = activeTheme.featuredBadgeClass
 
   const footerFallbackText = item.domain ? item.domain.replace(/(^|\s)\S/g, (match) => match.toUpperCase()) : item.kind === "service" ? "Service" : "Product"
-  const startingPrice = formatCurrency(
-    featuredStyleCard ? startingVariant?.price ?? item.price : activeVariant?.price ?? item.price,
-    item.currency
-  )
+  const startingPrice = item.stockStatus === "quote" && item.price <= 0
+    ? "Contact for a quote"
+    : formatCurrency(
+        featuredStyleCard ? startingVariant?.price ?? item.price : activeVariant?.price ?? item.price,
+        item.currency
+      )
   const startingUnitLabel =
     startingVariant?.unitLabel ??
     (startingVariant?.count ? `per ${startingVariant.count} units` : item.unitLabel)
@@ -207,7 +198,7 @@ export function EnhancedProductCard({
         <img
           src={item.image}
           alt=""
-          className="size-full bg-white/95 object-contain object-center p-3 transition-transform duration-300 group-hover:scale-[1.03] [filter:brightness(0.8)_saturate(0.95)_contrast(1.02)]"
+          className="size-full bg-white object-contain object-center p-3 transition-transform duration-300 group-hover:scale-[1.03]"
           loading="lazy"
           decoding="async"
         />
@@ -279,33 +270,6 @@ export function EnhancedProductCard({
                 {item.description}
               </CardDescription>
             ) : null}
-
-            <div className="flex items-center gap-2">
-              <StarRatingFractions
-                value={rating}
-                readOnly
-                iconSize={featuredStyleCard ? 16 : compact ? 12 : 14}
-                className={cn("gap-x-0.5", starActiveClass)}
-              />
-              <span
-                className={cn(
-                  "drop-shadow-[0_1px_8px_rgba(0,0,0,0.35)]",
-                  bodyClass,
-                  featuredStyleCard ? "text-sm" : compact ? "text-xs" : "text-sm"
-                )}
-              >
-                {rating.toFixed(2)}/5
-              </span>
-              <span
-                className={cn(
-                  "drop-shadow-[0_1px_8px_rgba(0,0,0,0.35)]",
-                  metaClass,
-                  featuredStyleCard ? "text-sm" : "text-xs"
-                )}
-              >
-                ({reviewCount})
-              </span>
-            </div>
 
             {showVariants && !compact && item.variants?.length ? (
               <div className="space-y-2">

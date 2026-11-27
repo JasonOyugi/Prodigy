@@ -1,6 +1,7 @@
 "use client"
 
 import { zodResolver } from "@hookform/resolvers/zod"
+import { useRef, useState } from "react"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
 import { Button } from '@/components/ui/button'
@@ -16,7 +17,10 @@ import {
   FormLabel,
   FormMessage,
 } from "@/components/ui/form"
-import { Mail, MessageCircle, Phone, BookOpen } from 'lucide-react'
+import { Mail, Phone, BookOpen } from 'lucide-react'
+import { FaWhatsapp } from 'react-icons/fa6'
+import { FlipContactButton } from '@/components/flip-contact-button'
+import { CONTACT, whatsappLink } from '@/lib/contact'
 import {
   landingBadgeClass,
   landingContainer,
@@ -56,16 +60,34 @@ export function ContactSection() {
     },
   })
 
-  function onSubmit(values: z.infer<typeof contactFormSchema>) {
-    // Here you would typically send the form data to your backend
-    console.log(values)
-    // You could also show a success message or redirect
-    form.reset()
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
+  const [errorMessage, setErrorMessage] = useState("")
+  const honeypotRef = useRef<HTMLInputElement>(null)
+
+  async function onSubmit(values: z.infer<typeof contactFormSchema>) {
+    setStatus("sending")
+    setErrorMessage("")
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...values, website: honeypotRef.current?.value ?? "" }),
+      })
+      const result = (await response.json().catch(() => ({}))) as { ok?: boolean; error?: string }
+      if (!response.ok || !result.ok) throw new Error(result.error || "Something went wrong.")
+      setStatus("sent")
+      form.reset()
+    } catch (error) {
+      setErrorMessage(error instanceof Error ? error.message : "Something went wrong.")
+      setStatus("error")
+    }
   }
 
   return (
-    <section id="contact" className={landingSectionPadding}>
-      <div className={landingContainer}>
+    <section id="contact" className={`section-map-shell relative scroll-mt-20 overflow-hidden bg-muted/35 ${landingSectionPadding}`}>
+      <div aria-hidden="true" className="section-map-bg absolute inset-0" />
+      <div aria-hidden="true" className="section-map-tint absolute inset-0" />
+      <div className={`${landingContainer} relative z-10`}>
         <div className={landingSectionIntro}>
           <Badge variant="outline" className={landingBadgeClass}>Get In Touch</Badge>
           <h2 className={landingHeadingClass}>
@@ -79,41 +101,38 @@ export function ContactSection() {
         <div className="grid gap-4 sm:gap-6 md:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {/* Contact Options */}
           <div className="space-y-4 sm:space-y-6 order-2 lg:order-1">
-            <Card className="hover:shadow-md bg-primary/25 transition-shadow cursor-pointer">
+            <Card className="bg-primary/25">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <Phone className="h-5 w-5 text-primary" />
-                  Call Us
+                  Contact Us
                 </CardTitle>
               </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-3">
-                  Speak directly with our care team to ask about personal care products or hospital supplies.
-                </p>
-                <Button variant="outline" size="sm" className="cursor-pointer" asChild>
-                  <a href="tel:+254733342820">
-                    Call Now
+              <CardContent className="space-y-4">
+                <div className="space-y-1.5">
+                  <a href={CONTACT.telHref} className="block text-2xl font-bold tracking-tight transition-colors hover:text-primary">
+                    {CONTACT.phoneDisplay}
                   </a>
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-md bg-secondary/50 transition-shadow cursor-pointer">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2">
-                  <MessageCircle className="h-5 w-5 text-primary" />
-                  Chat With Us
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-3">
-                  Message our support team for quick answers about appointments and orders.
-                </p>
-                <Button variant="outline" size="sm" className="cursor-pointer" asChild>
-                  <a href="https://wa.me/254700709066" target="_blank" rel="noreferrer">
-                    Start a Chat
+                  <a href={CONTACT.emailHref} className="block break-all text-sm text-muted-foreground transition-colors hover:text-primary">
+                    {CONTACT.email}
                   </a>
-                </Button>
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <FlipContactButton
+                    href={CONTACT.telHref}
+                    label="Call"
+                    icon={Phone}
+                    ariaLabel={`Call ${CONTACT.phoneDisplay}`}
+                  />
+                  <FlipContactButton
+                    href={whatsappLink("Hello Prodigy Healthcare, I have an enquiry.")}
+                    label="WhatsApp"
+                    icon={FaWhatsapp}
+                    ariaLabel={`WhatsApp ${CONTACT.phoneDisplay}`}
+                    external
+                    backClassName="bg-[#25D366] text-white"
+                  />
+                </div>
               </CardContent>
             </Card>
 
@@ -129,7 +148,7 @@ export function ContactSection() {
                   Browse our health information library for practical guidance on everyday wellness.
                 </p>
                 <Button variant="outline" size="sm" className="cursor-pointer" asChild>
-                  <a href="#blog">
+                  <a href="/health-library">
                     View Health Library
                   </a>
                 </Button>
@@ -149,6 +168,11 @@ export function ContactSection() {
               <CardContent>
                 <Form {...form}>
                   <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                    {/* Honeypot: hidden from people, filled in by spam bots */}
+                    <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+                      <label htmlFor="contact-website">Website</label>
+                      <input id="contact-website" ref={honeypotRef} type="text" name="website" tabIndex={-1} autoComplete="off" />
+                    </div>
                     <div className="grid gap-4 sm:grid-cols-2">
                       <FormField
                         control={form.control}
@@ -197,7 +221,7 @@ export function ContactSection() {
                         <FormItem>
                           <FormLabel>Subject</FormLabel>
                           <FormControl>
-                            <Input placeholder="Component request, bug report, general inquiry..." {...field} />
+                            <Input placeholder="Product enquiry, order, hospital supply quote..." {...field} />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -221,9 +245,23 @@ export function ContactSection() {
                         </FormItem>
                       )}
                     />
-                    <Button type="submit" className="w-full cursor-pointer">
-                      Send Message
+                    <Button type="submit" className="w-full cursor-pointer" disabled={status === "sending"}>
+                      {status === "sending" ? "Sending..." : "Send Message"}
                     </Button>
+                    <div aria-live="polite">
+                      {status === "sent" ? (
+                        <p className="rounded-md border border-emerald-500/40 bg-emerald-500/10 px-4 py-3 text-sm">
+                          Thank you. Your message has been sent and we'll get back to you soon.
+                        </p>
+                      ) : null}
+                      {status === "error" ? (
+                        <p className="rounded-md border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm">
+                          {errorMessage} Please call or WhatsApp us on{" "}
+                          <a href={CONTACT.telHref} className="font-semibold underline">{CONTACT.phoneDisplay}</a>, or email{" "}
+                          <a href={CONTACT.emailHref} className="font-semibold underline">{CONTACT.email}</a>.
+                        </p>
+                      ) : null}
+                    </div>
                   </form>
                 </Form>
               </CardContent>
